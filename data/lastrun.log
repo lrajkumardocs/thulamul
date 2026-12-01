@@ -1,20 +1,20 @@
 [fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 29 புதியவை
+[fetch] ET Markets: 30 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 24 புதியவை
-[fetch] Dinamani TN: 30 புதியவை
-[fetch] BBC Tamil: 6 புதியவை
-[fetch] BBC World: 28 புதியவை
+[fetch] The Hindu TN: 25 புதியவை
+[fetch] Dinamani TN: 28 புதியவை
+[fetch] BBC Tamil: 8 புதியவை
+[fetch] BBC World: 17 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 23 புதியவை
+[fetch] ESPNcricinfo: 26 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 6 புதியவை
-[fetch] Cinema Express: 26 புதியவை
-[fetch] The Hindu Tech: 9 புதியவை
-[fetch] Wired: 30 புதியவை
-[fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.employmentnews.gov.in', port=443) at 0x727473c44610>, 'Connection to www.employmentnews.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Faith: 2 புதியவை
-[fetch] The Hindu Health: 21 புதியவை
+[fetch] The Hindu Cinema: 8 புதியவை
+[fetch] Cinema Express: 28 புதியவை
+[fetch] The Hindu Tech: 10 புதியவை
+[fetch] Wired: 27 புதியவை
+[fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.employmentnews.gov.in', port=443) at 0x7f02ae158e50>, 'Connection to www.employmentnews.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 23 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
@@ -23,20 +23,20 @@
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
 [fetch] Dinamani Health: 0 புதியவை
-[fetch] TNAU Agritech: பிழை HTTPSConnectionPool(host='agritech.tnau.ac.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agritech.tnau.ac.in', port=443) at 0x727473c7b450>, 'Connection to agritech.tnau.ac.in timed out. (connect timeout=10)'))
+[fetch] TNAU Agritech: பிழை HTTPSConnectionPool(host='agritech.tnau.ac.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agritech.tnau.ac.in', port=443) at 0x7f02ae0f3510>, 'Connection to agritech.tnau.ac.in timed out. (connect timeout=10)'))
 [fetch] ICAR: 0 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
-[fetch] The Hindu Legal: 29 புதியவை
+[fetch] Bar and Bench: 23 புதியவை
+[fetch] The Hindu Legal: 30 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 29 புதியவை
+[fetch] The Hindu National: 30 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
@@ -56,85 +56,73 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x727473b2b890>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 30 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f02ae0341d0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 30 புதியவை
+[fetch] Dinamani Govt: 28 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 24 புதியவை
+[fetch] TN Police News: 25 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 698 → நிகழ்வுகள் 620
-[triage] 620 → 72 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[skip] இந்த வேலைவாய்ப்பு அறிவிப்புகள் உத்தரப் பிரதேசம் மற்றும் கோவா
-[skip] வணிக நிறுவனத்தின் (Dr. Agarwals Eye Hospitals) விளம்பரச் செய
-[skip] வெளிநாட்டுத் திரையுலக நிகழ்வு — தமிழ்நாட்டு/இந்திய சினிமாவுட
-[skip] நேபாளத்தின் உள்நாட்டு கிரிக்கெட் அணிப் பயிற்சியாளர் மாற்றம் 
-[திருத்தம்] முன்னாள் பிலிப்பைன்ஸ் அதிபர் டூடெர்டே மீ → முன்னாள் பிலிப்பைன்ஸ் அதிபர் டுடার্தே மன
-[தரம்] தமிழ் அல்லாத எழுத்து: রা্ → ஒரு திருத்தம்
-[tts-edge] bc085519309b: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] முன்னாள் பிலிப்பைன்ஸ் அதிபர் டூடெர்டே மனிதநேயக் குற்றச் சாட்டுக்கு விளக்கம் அளித்தார்.
+[run] புதியவை 720 → நிகழ்வுகள் 647
+[triage] 647 → 58 | காலி: india:4, govt:4, crime:4, tn:3, jobs:3
+[skip] இரண்டு மூலங்களும் தமிழ்நாட்டுடன் தொடர்பில்லாதவை - IISER புனே
+[skip] வெளிநாட்டுச் மருந்து ஆய்வுக் கட்டுரை — தமிழ்நாட்டு வாசகரின் 
+[skip] வெளிநாட்டுத் திரையுலக வதந்தி — James Bond பாத்திரத்தை யார் ந
+[skip] வெளிநாட்டுத் தொடரம் (நিউசிலாந்து) · இந்திய அணியின் உள் விவாத
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[திருத்தம்] முன்னாள் பிலிப்பைன்ஸ் அதிபர் டூடேர்ட்டே  → முன்னாள் பிலிப்பைன்ஸ் அதிபர் ரோட்ரிகோ டு
-[tts-edge] 6622dde81b54: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] முன்னாள் பிலிப்பைன்ஸ் அதிபர் ரோட்ரிகோ டுதேர்த்தே மீதான வரலாற்று வழக்கு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cha1odKWsvf9UGnKBUJbo'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cha1rCJhabdDY4xgAjWNK'}
-[skip] மூலத்தில் ஒரு தலைப்பு வரி மட்டுமே உள்ளது (மக்களவைத் தொகுதிகள
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cha1wY2WKqRoHVGRoHJe7'}
-[skip] தமிழ்நாட்டு அரசியல் விவாதம் என்றாலும், இது **முழுவதுமாக தேசி
-[publish] மு.க.ஸ்டாலினுக்கு மத்திய பாதுகாப்பு வழங்க பரிசீலனை
-[skip] ஸ்பெயினின் உள்ளூர் அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்
-[skip] மூலத்தில் தலைப்பும் நான்கு பெயர்களும் மட்டும் உள்ளன, செய்திய
-[skip] ஐரோப்பிய நாடுகளின் உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வாச
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb1wiFfCqHEHohdzwmmi'}
+[skip] போதிய விவரம் இல்லை - இது ஒரு நேரலை அறிவிப்பு மட்டுமே (தலைப்ப
+[skip] மூலத்தில் தலைப்பு மற்றும் நபர் பெயர் மட்டுமே உள்ளது; விசிக எ
+[skip] மூலத்தில் போதிய விவரங்கள் இல்லை (தேதி, இடம், தகுதி விவரங்கள்
+[skip] மூலத்தில் தலைப்பு மட்டுமே கிடைத்துள்ளது; திட்ட விவரம், எண், 
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; இந்திய இருப்புநிலைக் கணக்க
+[skip] தேசிய அளவிலான ஆழ்ந்த விளக்கக் கட்டுரை — செய்திக் கட்டுரை அல்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb29HVxxbKsoiRMvWci5'}
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] வெளிநாட்டுத் தூதரவல் நடவடிக்கை — தமிழ்நாட்டு/இந்திய வாசகரின்
-[image] களஞ்சியம் (3 சொல்): ஜெம் வீரமணி உள்பட மூவருக்கு முதல் 
-[publish] ஜெம் வீரமணி உள்பட மூவருக்கு முதல் வழக்கில் நீதிமன்றம் பிணை வழங்கியது
-[skip] Spain-க்கான உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வாசகரைப் ப
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரமான உள்ளடக்கம் இல்லை. 
-[skip] ஸ்பெயினின் உள்நாட்டு அரசியல். தமிழ்நாடு அல்லது இந்திய வாசகரை
-[skip] Spain-ன் உள்நாட்டு தேர்தல் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாத
-[skip] வெளிநாட்டு வணிக நীতிக் குறிப்பு — தமிழ்நாட்டு/இந்திய வாசகரின
-[தரம்] மூலத்தில் இல்லாத எண்: 49 → ஒரு திருத்தம்
-[publish] அக்டோபரில் உலக ஐபிஓ சந்தையில் இந்தியா முதலிடம் என செபி தகவல்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cha2KB24z2avyiZ7oJS32'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2F3THyyrzvGFiaatQk'}
+[skip] மூலத்தில் ஒரே தலைப்பு வரி மட்டுமே உள்ளது — யார் இறந்தார், எப
+[திருத்தம்] ரிசர்வ் வங்கி அறிவுரைக்குப் பின் ரூபாய்  → இந்திய ரிசர்வ் வங்கி அறிவுரைக்குப் பின் 
+[tts-edge] 590546e18823: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] இந்திய ரிசர்வ் வங்கி அறிவுரைக்குப் பின் ரூபாய் மதிப்பு சரிவு
+[skip] அமெரிக்காவின் உள்நாட்டு சட்ட நடவடிக்கை. தமிழ்நாட்டு/இந்திய வ
+[திருத்தம்] இந்திய ரூபாய் மதிப்பு எட்டு ஆண்டுகளில் ச → இந்திய ரூபாய் எட்டு ஆண்டுகளில் சிறந்த மா
+[tts-edge] 42b50d570b33: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[hold] இந்திய ரூபாய் எட்டு ஆண்டுகளில் சிறந்த மாத உயர்வு பதிவு, டாலருக்கு எதிராக 92க்கும் கீழே
+[skip] வெளிநாட்டுச் செய்திகள் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்க
+[தரம்] தமிழ் அல்லாத எழுத்து: రా → ஒரு திருத்தம்
+[publish] எண்ணெய் விலை வீழ்ச்சி, ரூபாய் உயர்வால் கடன் பத்திரச் சந்தை மீட்சி
+[skip] உலகச் செய்தி — தமிழ்நாடு/இந்தியத் தொடர்பு இல்லை. பொதுவான உலக
+[skip] வெளிநாட்டுக் conflict — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வ
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2Zvye51h68RBT5b2g5'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2ceQp6RVfytCUHJaPu'}
+[skip] இது ஒரு கருத்துரை/தலையங்கக் கட்டுரை - குறிப்பிட்ட நிகழ்வு, எ
+[திருத்தம்] கோவிட் காலத் திருமண தகராறுகள்: 10,023 வழ → கோவிட் காலத் திருமணத் தகராறுகள்: 10,023 
+[image] களஞ்சியம் (3 சொல்): கோவிட் காலத் திருமணத் தகராறுகள்: 1
+[publish] கோவிட் காலத் திருமணத் தகராறுகள்: 10,023 வழக்குகளுக்கு சிறப்பு ஆலோசனை உத்தரவு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2kpYEtJqTFNuuWnZL3'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2ogar4svPzG28LCTr9'}
+[image] களஞ்சியம் (3 சொல்): குடும்பச் சொத்து தகராறு: டிவிஎஸ் ந
+[hold] குடும்பச் சொத்து தகராறு: டிவிஎஸ் நிறுவனர் மகள் நீதிமன்றம் நாடினார்
+[skip] மூலத்தில் ஒரு தலைப்பு மற்றும் ஒரு குறிப்பு மட்டுமே உள்ளது; ச
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] இது ஒரு பகுப்பாய்வு/கருத்து வீடியோ பற்றிய விளக்கம்; குறிப்பி
-[skip] கேரள மாநிலத்தின் உள்ளூர் சமাজ விষயம்; தமிழ்நாட்டு வாசகரைப் ப
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: தொகுதி மறுவரையறை குறித்து திமுக நி
-[publish] தொகுதி மறுவரையறை குறித்து திமுக நிலைப்பாடு குழு பரிந்துரைக்கு மாறானது
-[skip] இது இந்திய உள்நாட்டு அரசியல் — தொகுதி மறுவரையறை. தமிழ்நாட்டு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cha2Vr2NeyB4AVhm1fV5k'}
-[skip] வெளிநாட்டுத் தொடர்பான உள்ளூர் நிகழ்வு. தமிழ்நாட்டு/இந்திய வா
-[திருத்தம்] எல்லை நிர்ணயச் சட்ட எதிர்ப்பு - கன்னியாக → எல்லை நிர்ணயச் சட்ட எதிர்ப்பு — கன்னியாக
-[publish] எல்லை நிர்ணயச் சட்ட எதிர்ப்பு — கன்னியாகுமரி திமுக செயலாளர் பதவியிலிருந்து மனோ தங்கராஜ் நீக்கம்
-[skip] வெளிநாட்டு உள்நாட்டு அரசியல். வட கொரிய-சீன உறவு தமிழ்நாட்டு/
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் (என்ன
-[skip] வெளிநாட்டுத் தொலைநோக்கு நடவடிக்கை — தமிழ்நாட்டு/இந்திய வாசகர
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரம் (யார், எ
-[skip] வெளிநாட்டுச் உள்நாட்டு விபத்து — தமிழ்நாட்டு/இந்திய வாசகரைப்
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] சেனெகால் அரசியல் — தமிழ்நாடு/இந்தியா வாசகரைப் பாதிக்காது. உள
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cha2jAzkSfg8UcqiCiK3M'}
-[editorial] பிழை 'question'
-[comic] கதை: இரவு தங்குமிடம்
-[comic] பலகை 1 தயார்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3: பலகை 2-ஐப் போலவே உள்ளது (0.81) — மீண்டும் வரைகிறேன்
-[comic] பலகை 3: பலகை 2-ஐப் போலவே உள்ளது (0.86) — மீண்டும் வரைகிறேன்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-01.png · நாள் 83
-[rasi] ராசிபலன் தயார்
-[market] தங்கம் 22K ₹11104 · சென்செக்ஸ் 85021
-[weather] புதுப்பிக்கப்பட்டது
+[திருத்தம்] முகப் பொலிவு கிரீம்கள்: தமிழகத்தில் 200  → சிறுநீரகத்தைப் பாதிக்கும் முகப் பொலிவு க
+[publish] சிறுநீரகத்தைப் பாதிக்கும் முகப் பொலிவு கிரீம்கள்: 200 மாதிரிகள் ஆய்வு
+[brief] காலை brief தயார்
+[filler] govt கட்டுரை
+[jobs] தொகுப்பு 12
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: தொகுதி மறுவரையறை: தமிழகத்துக்கு இழப்பு தவிர்க்கப்படுமா?
+[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
+[market] தங்கம் 22K ₹11270 · சென்செக்ஸ் 84483
+[weather] பிழை 'current'
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 0 · எழுதியவை 7
+[done] feed 300 · pending 2 · எழுதியவை 6
