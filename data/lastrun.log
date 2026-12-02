@@ -1,20 +1,22 @@
-[fetch] RBI: 10 புதியவை
+[expire] 42b50d570b33
+[expire] 2d3c007a2e3f
+[fetch] RBI: 9 புதியவை
 [fetch] ET Markets: 30 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 25 புதியவை
-[fetch] Dinamani TN: 28 புதியவை
-[fetch] BBC Tamil: 8 புதியவை
-[fetch] BBC World: 17 புதியவை
+[fetch] The Hindu TN: 30 புதியவை
+[fetch] Dinamani TN: 30 புதியவை
+[fetch] BBC Tamil: 11 புதியவை
+[fetch] BBC World: 25 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 26 புதியவை
+[fetch] ESPNcricinfo: 28 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 8 புதியவை
-[fetch] Cinema Express: 28 புதியவை
-[fetch] The Hindu Tech: 10 புதியவை
-[fetch] Wired: 27 புதியவை
-[fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.employmentnews.gov.in', port=443) at 0x7f02ae158e50>, 'Connection to www.employmentnews.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Cinema: 14 புதியவை
+[fetch] Cinema Express: 30 புதியவை
+[fetch] The Hindu Tech: 19 புதியவை
+[fetch] Wired: 28 புதியவை
+[fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.employmentnews.gov.in', port=443) at 0x700dab426b90>, 'Connection to www.employmentnews.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 23 புதியவை
+[fetch] The Hindu Health: 22 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
@@ -22,13 +24,13 @@
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
-[fetch] Dinamani Health: 0 புதியவை
-[fetch] TNAU Agritech: பிழை HTTPSConnectionPool(host='agritech.tnau.ac.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agritech.tnau.ac.in', port=443) at 0x7f02ae0f3510>, 'Connection to agritech.tnau.ac.in timed out. (connect timeout=10)'))
-[fetch] ICAR: 0 புதியவை
+[fetch] Dinamani Health: 1 புதியவை
+[fetch] TNAU Agritech: பிழை HTTPSConnectionPool(host='agritech.tnau.ac.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agritech.tnau.ac.in', port=443) at 0x700dab3fedd0>, 'Connection to agritech.tnau.ac.in timed out. (connect timeout=10)'))
+[fetch] ICAR: 1 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 23 புதியவை
+[fetch] Bar and Bench: 14 புதியவை
 [fetch] The Hindu Legal: 30 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
@@ -56,73 +58,77 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f02ae0341d0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x700dab3a5910>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 30 புதியவை
-[fetch] Dinamani Govt: 28 புதியவை
+[fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 25 புதியவை
+[fetch] TN Police News: 23 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 720 → நிகழ்வுகள் 647
-[triage] 647 → 58 | காலி: india:4, govt:4, crime:4, tn:3, jobs:3
-[skip] இரண்டு மூலங்களும் தமிழ்நாட்டுடன் தொடர்பில்லாதவை - IISER புனே
-[skip] வெளிநாட்டுச் மருந்து ஆய்வுக் கட்டுரை — தமிழ்நாட்டு வாசகரின் 
-[skip] வெளிநாட்டுத் திரையுலக வதந்தி — James Bond பாத்திரத்தை யார் ந
-[skip] வெளிநாட்டுத் தொடரம் (நিউசிலாந்து) · இந்திய அணியின் உள் விவாத
+[run] புதியவை 749 → நிகழ்வுகள் 685
+[triage] 685 → 99 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[tts-edge] 8fc6cfa0e928: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] அபராதம் மட்டும் கூடிய குற்றங்களில் காரணம் கூறாமல் அதிகபட்ச சிறை தண்டனை வழங்கக் கூடாது: உச்ச நீதிமன்றம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChcpdPndrERPVB7KphWs9'}
+[skip] Opinion/advocacy piece — not news. The article argues why In
+[skip] வெளிநாட்டுப் படம் — தமிழில் வெளியாகவில்லை, தமிழ்க் கலைஞர் இல
+[skip] The Hundred என்பது ஆங்கிலேயும் வெলசும் நடத்தும் பிராந்திய T2
+[திருத்தம்] உலகப் புகழ்பெற்ற முதலீட்டாளர் வாரன் பஃபே → உலகப் புகழ்பெற்ற முதலீட்டாளர் வாரன் பஃபெ
+[tts-edge] 55a1256cef8a: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] உலகப் புகழ்பெற்ற முதலீட்டாளர் வாரன் பஃபெட் 96 வயதில் காலமானார்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb1wiFfCqHEHohdzwmmi'}
-[skip] போதிய விவரம் இல்லை - இது ஒரு நேரலை அறிவிப்பு மட்டுமே (தலைப்ப
-[skip] மூலத்தில் தலைப்பு மற்றும் நபர் பெயர் மட்டுமே உள்ளது; விசிக எ
-[skip] மூலத்தில் போதிய விவரங்கள் இல்லை (தேதி, இடம், தகுதி விவரங்கள்
-[skip] மூலத்தில் தலைப்பு மட்டுமே கிடைத்துள்ளது; திட்ட விவரம், எண், 
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; இந்திய இருப்புநிலைக் கணக்க
-[skip] தேசிய அளவிலான ஆழ்ந்த விளக்கக் கட்டுரை — செய்திக் கட்டுரை அல்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb29HVxxbKsoiRMvWci5'}
+[image] களஞ்சியம் (2 சொல்): மொரிட்டானியா கடற்பகுதியில் புலம்பெ
+[publish] மொரிட்டானியா கடற்பகுதியில் புலம்பெயர்வோர் படகு கவிழ்ந்து 220-க்கும் மேற்பட்டோர் உயிரிழப்பு
+[image] களஞ்சியம் (2 சொல்): ஐநா அறிக்கையில் லெபனான் மோதலில் போ
+[publish] ஐநா அறிக்கையில் லெபனான் மோதலில் போர்க்குற்றச் சந்தேகம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChcpuXn3Rewr7SxsLYGat'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChcpxFqvVFsbmkPFBMQS1'}
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2F3THyyrzvGFiaatQk'}
-[skip] மூலத்தில் ஒரே தலைப்பு வரி மட்டுமே உள்ளது — யார் இறந்தார், எப
-[திருத்தம்] ரிசர்வ் வங்கி அறிவுரைக்குப் பின் ரூபாய்  → இந்திய ரிசர்வ் வங்கி அறிவுரைக்குப் பின் 
-[tts-edge] 590546e18823: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] இந்திய ரிசர்வ் வங்கி அறிவுரைக்குப் பின் ரூபாய் மதிப்பு சரிவு
-[skip] அமெரிக்காவின் உள்நாட்டு சட்ட நடவடிக்கை. தமிழ்நாட்டு/இந்திய வ
-[திருத்தம்] இந்திய ரூபாய் மதிப்பு எட்டு ஆண்டுகளில் ச → இந்திய ரூபாய் எட்டு ஆண்டுகளில் சிறந்த மா
-[tts-edge] 42b50d570b33: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[hold] இந்திய ரூபாய் எட்டு ஆண்டுகளில் சிறந்த மாத உயர்வு பதிவு, டாலருக்கு எதிராக 92க்கும் கீழே
-[skip] வெளிநாட்டுச் செய்திகள் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்க
-[தரம்] தமிழ் அல்லாத எழுத்து: రా → ஒரு திருத்தம்
-[publish] எண்ணெய் விலை வீழ்ச்சி, ரூபாய் உயர்வால் கடன் பத்திரச் சந்தை மீட்சி
-[skip] உலகச் செய்தி — தமிழ்நாடு/இந்தியத் தொடர்பு இல்லை. பொதுவான உலக
-[skip] வெளிநாட்டுக் conflict — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வ
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2Zvye51h68RBT5b2g5'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2ceQp6RVfytCUHJaPu'}
-[skip] இது ஒரு கருத்துரை/தலையங்கக் கட்டுரை - குறிப்பிட்ட நிகழ்வு, எ
-[திருத்தம்] கோவிட் காலத் திருமண தகராறுகள்: 10,023 வழ → கோவிட் காலத் திருமணத் தகராறுகள்: 10,023 
-[image] களஞ்சியம் (3 சொல்): கோவிட் காலத் திருமணத் தகராறுகள்: 1
-[publish] கோவிட் காலத் திருமணத் தகராறுகள்: 10,023 வழக்குகளுக்கு சிறப்பு ஆலோசனை உத்தரவு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2kpYEtJqTFNuuWnZL3'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chb2ogar4svPzG28LCTr9'}
-[image] களஞ்சியம் (3 சொல்): குடும்பச் சொத்து தகராறு: டிவிஎஸ் ந
-[hold] குடும்பச் சொத்து தகராறு: டிவிஎஸ் நிறுவனர் மகள் நீதிமன்றம் நாடினார்
-[skip] மூலத்தில் ஒரு தலைப்பு மற்றும் ஒரு குறிப்பு மட்டுமே உள்ளது; ச
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[திருத்தம்] முகப் பொலிவு கிரீம்கள்: தமிழகத்தில் 200  → சிறுநீரகத்தைப் பாதிக்கும் முகப் பொலிவு க
-[publish] சிறுநீரகத்தைப் பாதிக்கும் முகப் பொலிவு கிரீம்கள்: 200 மாதிரிகள் ஆய்வு
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChcqAS4vFQZUrk56UwJ1y'}
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] கர்நாடகா காபி தோட்டத்தில் தமிழக தொழிலாளர → கர்நாடக காபி தோட்டத்தில் தமிழக தொழிலாளர்
+[தரம்] தமிழ் அல்லாத எழுத்து: ि → ஒரு திருத்தம்
+[image] களஞ்சியம் (3 சொல்): கர்நாடக காபி தோட்டத்தில் தமிழக தொழ
+[publish] கர்நாடக காபி தோட்டத்தில் தமிழக தொழிலாளர்கள் மீது தாக்குதல் குற்றச்சாட்டு
+[திருத்தம்] அந்தமான் கடலில் காற்றழுத்த தாழ்வு, எட்டு → அந்தமான் கடல் பகுதியில் காற்றழுத்த தாழ்வ
+[image] களஞ்சியம் (3 சொல்): அந்தமான் கடல் பகுதியில் காற்றழுத்த
+[publish] அந்தமான் கடல் பகுதியில் காற்றழுத்த தாழ்வு, எட்டு மாவட்டங்களில் இன்று கனமழை
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChcqRFemidMWCLuSizzgs'}
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் இல்லை — ஐந்து வர
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] உலகப் புகழ்பெற்ற முதலீட்டாளர் வாரன் பஃபே → உலகப் புகழ்பெற்ற முதலீட்டாளர் வாரன் பஃபெ
+[நகல்] ஏற்கனவே வெளியானது: உலகப் புகழ்பெற்ற முதலீட்டாளர் வாரன் பஃபெட் 96 வயதில் காலமானா
+[publish] விண்வெளி ஆயுதம் சோதனை செய்தது சீனா என பெண்டகன் தகவல்
+[skip] மூலத்தில் ஒரே ஒரு வாக்கியம் மட்டுமே உள்ளது; இடம் சார்ந்த விவ
+[திருத்தம்] முதலீட்டு மேதை வாரன் பஃபே 96 வயதில் காலம → முதலீட்டு மேதை வாரன் பஃபெட் 96 வயதில் கா
+[நகல்] ஏற்கனவே வெளியானது: உலகப் புகழ்பெற்ற முதலீட்டாளர் வாரன் பஃபெட் 96 வயதில் காலமானா
 [brief] காலை brief தயார்
-[filler] govt கட்டுரை
+[filler] health கட்டுரை
 [jobs] தொகுப்பு 12
 [cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: தொகுதி மறுவரையறை: தமிழகத்துக்கு இழப்பு தவிர்க்கப்படுமா?
+[editorial] தராசில் இன்று: அபராதம் மட்டும் கூடிய குற்றத்திலும் அதிகபட்ச சிறை தண்டனையா?
+[comic] கதை: கோட்டை மதில்களின் கதை
+[comic] பலகை 1 தயார்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.94) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.95) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2 தயார்
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2026-12-02.png · நாள் 84
+[rasi] ராசிபலன் தயார்
 [தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
 [image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11270 · சென்செக்ஸ் 84483
-[weather] பிழை 'current'
+[market] தங்கம் 22K ₹11226 · சென்செக்ஸ் 83631
+[weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 2 · எழுதியவை 6
+[done] feed 300 · pending 0 · எழுதியவை 7
