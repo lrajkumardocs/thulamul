@@ -1,5 +1,69 @@
 [
  {
+  "headline": "சென்னை கார் விபத்தில் பெண் உயிரிழப்பு நடிகர் யோகி பாபு மனைவி கைது",
+  "lines": [
+   "சென்னையில் நடந்த ஒரு கார் விபத்தில் பெண் ஒருவர் உயிரிழந்த சம்பவம் தொடர்பாக காவல்துறை வழக்குப் பதிவு செய்துள்ளது.",
+   "விபத்தில் ஈடுபட்ட காரை ஓட்டிய நபர் காவல்துறையில் சரணடைந்தார் என தெரிகிறது.",
+   "இதே வழக்கில் நடிகர் யோகி பாபுவின் மனைவி கைது செய்யப்பட்டுள்ளார் என செய்தி வெளியாகியுள்ளது.",
+   "கைது நடைபெற்ற விதம் குறித்து பலர் கேள்வி எழுப்பியுள்ளனர்.",
+   "வழக்கு தொடர்பான முழு விவரங்களையும் காவல்துறை இதுவரை அதிகாரப்பூர்வமாக வெளியிடவில்லை."
+  ],
+  "closing": "இந்த வழக்கில் நடிகர் யோகி பாபுவின் மனைவி கைது செய்யப்பட்ட முறை குறித்த தெளிவான விளக்கம் இன்னும் வெளியாகவில்லை.",
+  "closing_type": "question",
+  "sources": [
+   {
+    "name": "Dinamani",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "சென்னை",
+   "யோகி பாபு",
+   "கார் விபத்து",
+   "காவல்துறை"
+  ],
+  "confidence": 0.35,
+  "en": {
+   "headline": "Chennai Car Accident Kills Woman, Actor Yogi Babu's Wife Arrested",
+   "lines": [
+    "Police in Chennai have registered a case after a woman died in a car accident.",
+    "The driver of the car involved in the accident reportedly surrendered to police.",
+    "It has been reported that actor Yogi Babu's wife was arrested in connection with the same case.",
+    "Several people have raised questions over the manner of the arrest.",
+    "Police have not yet officially released full details regarding the case."
+   ],
+   "closing": "A clear explanation about how actor Yogi Babu's wife was arrested in this case is yet to be made public."
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "062cc85db561",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-04T23:15+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/04/how-did-actor-yogi-babu-wife-end-up-getting-arrested"
+  ],
+  "image": {
+   "url": "data/bank/crime06.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/062cc85db561.mp3",
+  "created_ts": 1796406305.2027237,
+  "status": "published"
+ },
+ {
   "headline": "தங்க ஏற்றுமதி மோசடி வழக்கில் சென்னையில் அமலாக்கத் துறை சோதனை",
   "lines": [
    "தங்க ஏற்றுமதி மோசடி வழக்கில் அமலாக்கத் துறை அதிகாரிகள் சென்னையில் பல இடங்களில் சோதனை நடத்தினர்.",
@@ -1695,133 +1759,6 @@
   },
   "audio": "data/audio/1ffd2d8c211f.mp3",
   "created_ts": 1795262203.0494401,
-  "status": "published"
- },
- {
-  "headline": "பல்லாவரத்தில் 26 வயது இளைஞர் கொலை, ஒருவர் கைது",
-  "lines": [
-   "சென்னை பல்லாவரம் பகுதியில் இருபத்தாறு வயது இளைஞர் ஒருவர் கொலை செய்யப்பட்டுள்ளார்.",
-   "இந்தச் சம்பவத்தில் ஈடுபட்டதாகக் கருதப்படும் இருவரில் ஒருவரை காவல்துறையினர் கைது செய்துள்ளனர்.",
-   "மற்றொரு நபருக்காக காவல்துறையினர் தீவிரமாகத் தேடி வருகின்றனர்.",
-   "கொலைக்கான காரணம் தொடர்பாக காவல்துறை இதுவரை விவரம் வெளியிடவில்லை.",
-   "வழக்கு குறித்த மேலதிக விசாரணை தொடர்ந்து நடைபெற்று வருகிறது."
-  ],
-  "closing": "இந்தச் சம்பவம் தொடர்பாக பல்லாவரம் காவல் நிலையத்தில் வழக்குப் பதிவு செய்யப்பட்டு விசாரணை நடைபெறுகிறது.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "The Hindu TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "crime",
-  "entities": [
-   "பல்லாவரம்",
-   "சென்னை",
-   "காவல் துறை"
-  ],
-  "confidence": 0.65,
-  "en": {
-   "headline": "26-year-old man murdered in Pallavaram, one arrested",
-   "lines": [
-    "A 26-year-old man was murdered in the Pallavaram area of Chennai.",
-    "Police have arrested one of the two persons suspected to be involved in the incident.",
-    "Police are actively searching for the second suspect.",
-    "Authorities have not yet disclosed the reason behind the murder.",
-    "Further investigation into the case is continuing."
-   ],
-   "closing": "A case has been registered at the Pallavaram police station and investigation is underway."
-  },
-  "front_cat": "crime_major",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": false,
-  "affected": "ஊர்",
-  "flags": [
-   "single_source"
-  ],
-  "id": "71676d8a2244",
-  "topic_ta": "சட்டம் ஒழுங்கு",
-  "published_at": "2026-11-20T21:50+05:30",
-  "links": [
-   "https://www.thehindu.com/news/national/tamil-nadu/26-year-old-man-murdered-by-two-friends-in-pallavaram/article71723432.ece"
-  ],
-  "image": {
-   "url": "data/bank/crime16.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/71676d8a2244.mp3",
-  "created_ts": 1795191610.3668973,
-  "status": "published"
- },
- {
-  "headline": "மதுரையில் முன்னாள் திமுக அமைச்சர் பி.மூர்த்தியின் வீட்டில் கனிம குவாரி முறைகேடு சோதனை",
-  "lines": [
-   "மதுரையில் கனிமப் பொருட்கள் குவாரி முறைகேடு தொடர்பாக முன்னாள் திமுக அமைச்சர் பி.மூர்த்தியின் வீட்டில் காவல்துறையினர் சோதனை நடத்தினர்.",
-   "சோதனையின்போது நிலம் மற்றும் குத்தகை ஒப்பந்தங்கள் தொடர்பான ஆவணங்கள் பரிசோதிக்கப்பட்டதாகத் தெரிகிறது.",
-   "தனது நிலத்தை குத்தகைக்கு மட்டுமே விட்டதாகவும், முறைகேடுகள் குறித்து தனக்குத் தெரியாது எனவும் முன்னாள் அமைச்சர் பி.மூர்த்தி கூறினார்.",
-   "இந்த வழக்கில் காவல்துறையினர் தொடர்ந்து விசாரணை நடத்திவருவதாகத் தெரிவிக்கப்படுகிறது.",
-   "விசாரணை முடிந்த பின்னர் அடுத்த நடவடிக்கை குறித்து அதிகாரப்பூர்வ அறிவிப்பு இன்னும் வெளியிடப்படவில்லை."
-  ],
-  "closing": "இந்த முறைகேடுகளில் முன்னாள் அமைச்சரின் உண்மையான பங்கு என்ன என்பது விசாரணை முடிவுகளிலேயே தெரியவரும்.",
-  "closing_type": "question",
-  "sources": [
-   {
-    "name": "The Hindu TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "crime",
-  "entities": [
-   "மதுரை",
-   "பி.மூர்த்தி",
-   "திமுக",
-   "காவல்துறை",
-   "கனிம குவாரி"
-  ],
-  "confidence": 0.55,
-  "en": {
-   "headline": "Police search former DMK minister's house over quarry irregularities",
-   "lines": [
-    "Police conducted a search at the Madurai residence of former DMK minister P. Moorthi over irregularities in mineral quarrying.",
-    "During the search, documents related to land and lease agreements were reportedly examined.",
-    "Moorthi said he had only leased out his land and was unaware of any irregularities.",
-    "Police are reportedly continuing their investigation into the case.",
-    "No official statement has been issued yet on the next course of action after the inquiry."
-   ],
-   "closing": "The former minister's actual role in the alleged irregularities will only become clear once the investigation concludes."
-  },
-  "front_cat": "scam_expose",
-  "image_query": "illegal mining quarry site",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": false,
-  "affected": "மாவட்டம்",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "5b92cd8e032e",
-  "topic_ta": "சட்டம் ஒழுங்கு",
-  "published_at": "2026-11-20T21:48+05:30",
-  "links": [
-   "https://www.thehindu.com/news/national/tamil-nadu/irregularities-in-quarrying-minerals-police-search-former-dmk-minister-p-moorthis-house-in-madurai/article71723362.ece"
-  ],
-  "image": {
-   "url": "data/bank/crime16.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/5b92cd8e032e.mp3",
-  "created_ts": 1795191534.4640982,
   "status": "published"
  }
 ]
