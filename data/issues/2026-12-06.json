@@ -1,5 +1,615 @@
 [
  {
+  "id": "art_tech_20261206",
+  "headline": "அன்றாடத் தொழில்நுட்பத்தில் பாதுகாப்பாக இருக்க சில அடிப்படை வழிமுறைகள்",
+  "lines": [
+   "UPI பரிவர்த்தனை செய்யும்போது உங்கள் UPI பின் எண்ணை யாருடனும் பகிர வேண்டாம்.",
+   "ஆதார் எண்ணைப் பயன்படுத்தும்போது mAadhaar செயலி அல்லது UIDAI அதிகாரப்பூர்வ இணையதளத்தை மட்டுமே நம்பவும்.",
+   "தெரியாத இலக்கங்களிலிருந்து வரும் OTP அல்லது லிங்க் கோரிக்கைகளுக்கு பதிலளிக்காமல் இருப்பது மோசடியைத் தவிர்க்க உதவும்.",
+   "மொபைல் செயலிகளுக்கு தேவையற்ற அனுமதிகளை (Permissions) வழங்காமல் இருப்பது தனிப்பட்ட தரவு பாதுகாப்பை அதிகரிக்கும்.",
+   "வங்கிக் கணக்கு தொடர்பான அறிவிப்புகளை உடனுக்குடன் கண்காணிப்பது சந்தேகத்திற்குரிய பரிவர்த்தனைகளை விரைவில் கண்டறிய உதவும்."
+  ],
+  "closing": "சிறு எச்சரிக்கையே பெரிய இழப்பைத் தடுக்கும் முதல் படி.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "துலாமுள் தொகுப்பு",
+    "doc": null,
+    "date": "2026-12-06"
+   }
+  ],
+  "topic": "tech",
+  "topic_ta": "தொழில்நுட்பம்",
+  "entities": [
+   "தொழில்நுட்பம்",
+   "பாதுகாப்பு"
+  ],
+  "confidence": 0.9,
+  "flags": [],
+  "front_cat": "routine",
+  "urgent": false,
+  "affected": "",
+  "kind": "article",
+  "image": null,
+  "status": "published",
+  "published_at": "2026-12-06T19:49+05:30",
+  "created_ts": 1796566775.5379066,
+  "audio": "data/audio/art_tech_20261206.mp3"
+ },
+ {
+  "headline": "தமிழ்நாட்டில் ஆறு புதிய ஊட்டச்சத்திப் புனரமைப்பு மையங்கள் அமைக்கப்படும்",
+  "lines": [
+   "தமிழ்நாட்டில் ஆறு புதிய ஊட்டச்சத்திப் புனரமைப்பு மையங்கள் அமைக்கப்படவிருக்கின்றன. தேசிய சுகாதாரத் திட்டத் துறை இந்தத் திட்டத்தை நடைமுறைப்படுத்தும்.",
+   "ஒவ்வொரு மையத்திலும் பணிபுரியும் வகையில் பணிபுரியும் நர்சுமார், ஊட்டச்சத்து ஆலோசகர்கள், சமையற்காரர் ஆகியோரை நியமிக்கப்படும். இவர்களுக்கான சம்பளம் தேசிய சுகாதாரத் திட்ட விதிகளின்படி வழங்கப்படும்.",
+   "இந்த மையங்கள் ஊட்டச்சத்து குறைபாட்டால் பாதிக்கப்பட்ட குழந்தைகள் மற்றும் பெண்களை மீண்டும் ஆரோக்கியமாக மாற்றுவதை நோக்கமாகக் கொண்டுள்ளன.",
+   "வெவ்வேறு மாவட்டங்களில் அமைக்கப்படும் இந்த மையங்களில் சிறிய சிகிச்சை வழங்கப்படும்.",
+   "இந்த திட்டத்தின் மூலம் ஆயிரக்கணக்கான குழந்தைகள் நலப்பெறுவதை தமிழ்நாடு அரசு எதிர்பார்க்கிறது."
+  ],
+  "closing": "ஊட்டச்சத்து குறைபாடு பிரச்சனை தீர்வுக்கான இந்தத் திட்டம் வரும் மாதங்களில் முழுவதுமாக செயல்படத் தொடங்கும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu Health",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "health",
+  "entities": [
+   "தமிழ்நாடு",
+   "தேசிய சுகாதாரத் திட்டம்",
+   "ஊட்டச்சத்திப் புனரமைப்பு மையங்கள்"
+  ],
+  "confidence": 0.75,
+  "en": {
+   "headline": "Six new nutritional rehabilitation centres to be established in Tamil Nadu",
+   "lines": [
+    "Six new nutritional rehabilitation centres will be set up in Tamil Nadu. The National Health Mission will implement this initiative.",
+    "Staff nurses, nutrition counsellors, and cook-cum-caretakers will be deployed at each centre. Their salaries will be provided as per National Health Mission standards.",
+    "These centres aim to restore health to children and women affected by nutritional deficiencies through comprehensive rehabilitation.",
+    "The centres will be established across various districts and offer specialised treatment programmes.",
+    "Tamil Nadu government hopes thousands of children will benefit through this nutrition-focused initiative."
+   ],
+   "closing": "This scheme to address nutritional deficiency will become fully operational in the coming months."
+  },
+  "front_cat": "routine",
+  "image_query": "nutrition rehabilitation centre india",
+  "wiki_subject": "Nutritional rehabilitation",
+  "person_en": "",
+  "urgent": false,
+  "affected": "சிலர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "817025b8dc88",
+  "topic_ta": "சுகாதாரம்",
+  "published_at": "2026-12-06T19:49+05:30",
+  "links": [
+   "https://www.thehindu.com/news/cities/chennai/six-more-nutritional-rehabilitation-centres-to-be-set-up-in-tn/article71780945.ece"
+  ],
+  "image": {
+   "url": "data/bank/health09.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/817025b8dc88.mp3",
+  "created_ts": 1796566755.4273965,
+  "status": "published"
+ },
+ {
+  "headline": "பஹத் பாசில் நடிக்கும் 'அசரீரி' படத்தின் முதல் பார்வை போஸ்டர் வெளியானது.",
+  "lines": [
+   "மலையாள நடிகர் பஹத் பாசில் நடிக்கும் 'அசரீரி' படத்தின் முதல் பார்வை போஸ்டர் வெளியிடப்பட்டது.",
+   "இப்படம் விரைவில் திரையரங்குகளில் வெளியாக உள்ளது.",
+   "இயக்குநர் சி.பிரேம்குமார் இப்படத்தை இயக்கி வருகிறார்.",
+   "நடிகை ஷிவதா இப்படத்தில் நாயகியாக நடிக்கிறார்.",
+   "படத்தின் மேலும் விவரங்கள் விரைவில் வெளியிடப்படும் என்று தெரிகிறது."
+  ],
+  "closing": "இயக்குநர் சி.பிரேம்குமார் இதற்கு முன் தமிழில் '96' படத்தை இயக்கியவர் என்பது குறிப்பிடத்தக்கது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "The Hindu Cinema",
+    "doc": null,
+    "date": null
+   },
+   {
+    "name": "Cinema Express",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "cinema",
+  "entities": [
+   "பஹத் பாசில்",
+   "சி.பிரேம்குமார்",
+   "ஷிவதா",
+   "அசரீரி"
+  ],
+  "confidence": 0.75,
+  "en": {
+   "headline": "First look of Fahadh Faasil's next film 'Asareeri' released",
+   "lines": [
+    "The first look poster of 'Asareeri', starring Malayalam actor Fahadh Faasil, has been released.",
+    "The film is set to release in theatres on January 1, 2027.",
+    "The film is being directed by C Prem Kumar.",
+    "Actor Sshivada plays the female lead in the film.",
+    "More details about the film are expected to be released soon."
+   ],
+   "closing": "Director C Prem Kumar had earlier directed the Tamil film '96'."
+  },
+  "front_cat": "routine",
+  "image_query": "Fahadh Faasil actor",
+  "wiki_subject": "Fahadh Faasil",
+  "person_en": "Fahadh Faasil",
+  "urgent": false,
+  "affected": "சிலர்",
+  "flags": [],
+  "id": "11631d2c3652",
+  "topic_ta": "சினிமா",
+  "published_at": "2026-12-06T19:48+05:30",
+  "links": [
+   "https://www.thehindu.com/entertainment/movies/asareeri-first-look-fahadh-faasil-c-prem-kumar-sshivada/article71783342.ece",
+   "https://www.cinemaexpress.com/tamil/news/2026/Dec/05/asareeri-first-look-at-fahadh-faasil-in-c-premkumars-next-film-is-here"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Fahadh_Faasil_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · Fahadh Faasil",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Fahadh_Faasil",
+   "symbolic": false
+  },
+  "audio": "data/audio/11631d2c3652.mp3",
+  "created_ts": 1796566691.4515948,
+  "status": "published"
+ },
+ {
+  "headline": "திருப்பரங்குன்றம் முருகன் கோயிலில் பிரதமர் மோடி சாமி தரிசனம்",
+  "lines": [
+   "பிரதமர் நரேந்திர மோடி மதுரை அருகே உள்ள திருப்பரங்குன்றம் முருகன் கோயிலுக்குச் சென்று சாமி தரிசனம் செய்தார்.",
+   "அறுபடை வீடுகளில் ஒன்றான இந்தப் புகழ்பெற்ற கோயிலில் பிரதமர் சிறப்புப் பூஜையில் கலந்து கொண்டார்.",
+   "கோயில் நிர்வாகமும் உள்ளூர் அதிகாரிகளும் பிரதமருக்குப் பாரம்பரிய முறையில் வரவேற்பு அளித்தனர்.",
+   "இந்தத் தரிசனம் பிரதமரின் தமிழ்நாடு வருகையின் ஒரு பகுதியாக அமைந்ததாகத் தெரிகிறது.",
+   "பிரதமரின் அடுத்த நிகழ்ச்சி நிரல் குறித்து அதிகாரப்பூர்வ விவரங்கள் இன்னும் வெளியாகவில்லை."
+  ],
+  "closing": "திருப்பரங்குன்றம் முருகன் கோயில் ஆறு படை வீடுகளில் ஒன்றாகக் கருதப்படும் முக்கியப் புனித தலம் ஆகும்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "tn",
+  "entities": [
+   "பிரதமர் நரேந்திர மோடி",
+   "திருப்பரங்குன்றம் முருகன் கோயில்",
+   "மதுரை",
+   "தமிழ்நாடு"
+  ],
+  "confidence": 0.4,
+  "en": {
+   "headline": "PM Modi Offers Prayers at Tiruparankundram Murugan Temple",
+   "lines": [
+    "Prime Minister Narendra Modi visited the Tiruparankundram Murugan Temple near Madurai and offered prayers.",
+    "The temple, regarded as one of the six sacred abodes of Lord Murugan, hosted a special pooja attended by the Prime Minister.",
+    "Temple authorities and local officials welcomed the Prime Minister with traditional honours.",
+    "The visit appears to be part of the Prime Minister's broader trip to Tamil Nadu.",
+    "Official details about the Prime Minister's next schedule have not yet been released."
+   ],
+   "closing": "Tiruparankundram Murugan Temple is considered one of the six sacred abodes of Lord Murugan and a major pilgrimage site."
+  },
+  "front_cat": "routine",
+  "image_query": "Narendra Modi",
+  "wiki_subject": "Tiruparankundram Murugan Temple",
+  "person_en": "Narendra Modi",
+  "urgent": false,
+  "affected": "மாவட்டம்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "73d7b8e43f4a",
+  "topic_ta": "தமிழ்நாடு",
+  "published_at": "2026-12-06T19:46+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/06/pm-modi-offers-prayers-at-tirupparankundram-temple"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/The_official_portrait_of_Shri_Narendra_Modi%2C_the_Prime_Minister_of_the_Republic_of_India.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · Narendra Modi",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Narendra_Modi",
+   "symbolic": false
+  },
+  "audio": "data/audio/73d7b8e43f4a.mp3",
+  "created_ts": 1796566565.527273,
+  "status": "published"
+ },
+ {
+  "headline": "தமிழ்நாட்டில் மேலும் இரண்டு யானை தாண்டுப் பாதைகள் அறிவிக்க ஏற்பாடு",
+  "lines": [
+   "தமிழ்நாடு வனத்துறை மேலும் இரண்டு யானை தாண்டுப் பாதைகளை அறிவிக்க உள்ளது.",
+   "கடந்த ஆகஸ்ட் மாதம் மூன்று யானை தாண்டுப் பாதைகளை வனத்துறை ஏற்கெனவே அறிவித்திருந்தது.",
+   "ஜவளகிரி–உலிபண்டா–தக்கட்டி, ஜவளகிரி–பனை-அஞ்சேட்டி, பிலிக்கல்–ஜவளகிரி ஆகியவை அந்த மூன்று பாதைகள்.",
+   "யானைகளின் இயற்கையான நடமாட்டத்தைப் பாதுகாக்கும் நோக்கில் இத்தகைய தாண்டுப் பாதைகள் அறிவிக்கப்படுகின்றன.",
+   "புதிய இரண்டு பாதைகள் தொடர்பான முறையான அறிவிப்பு விரைவில் வெளிவர உள்ளது."
+  ],
+  "closing": "ஆகஸ்ட் மாதம் அறிவிக்கப்பட்ட மூன்று தாண்டுப் பாதைகளுடன் இந்த இரண்டும் சேர்க்கப்பட்டால் தமிழ்நாட்டில் யானை பாதுகாப்பு வலையமைப்பு விரிவடையும்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "tn",
+  "entities": [
+   "தமிழ்நாடு வனத்துறை",
+   "ஜவளகிரி",
+   "உலிபண்டா",
+   "தக்கட்டி",
+   "பனையாச்சேட்டி",
+   "பிலிக்கல்"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "Tamil Nadu set to notify two more elephant corridors soon",
+   "lines": [
+    "The Tamil Nadu Forest Department is set to notify two more elephant corridors.",
+    "The department had already notified three elephant corridors last August.",
+    "Jawalagiri-Ulibanda-Thaggatti, Jawalagiri-Panai-Anchetty and Bilikkal-Jawalagiri are the three existing corridors.",
+    "Such corridors are notified to protect the natural movement patterns of elephants.",
+    "A formal notification for the two new corridors is expected to be issued soon."
+   ],
+   "closing": "If the two new corridors are added to the three notified in August, Tamil Nadu's elephant protection network will expand further."
+  },
+  "front_cat": "routine",
+  "image_query": "elephant corridor forest india",
+  "wiki_subject": "Elephant corridor",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாவட்டம்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "565f2730a30c",
+  "topic_ta": "தமிழ்நாடு",
+  "published_at": "2026-12-06T19:43+05:30",
+  "links": [
+   "https://www.thehindu.com/news/cities/Coimbatore/tamil-nadu-to-notify-two-more-elephant-corridors/article71783443.ece"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Niligiris_seen_from_Bokkapuram%2CMudumalai%2CElephant_corridor%2CWestern_Ghats.jpg/1280px-Niligiris_seen_from_Bokkapuram%2CMudumalai%2CElephant_corridor%2CWestern_Ghats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "credit": "விக்கிமீடியா Commons · DRUID1962",
+   "license": "CC BY-SA 4.0",
+   "symbolic": true
+  },
+  "audio": "data/audio/565f2730a30c.mp3",
+  "created_ts": 1796566388.3264334,
+  "status": "published"
+ },
+ {
+  "headline": "காங்கோவில் வன்முறை காரணமாக எபோலா கட்டுப்பாடு கடினம் என்று எச்சரிக்கை",
+  "lines": [
+   "காங்கோ ஜனநாயகக் குடியரசில் எபோலா தொற்றுநோய் பரவலைக் கட்டுப்படுத்துவதில் வன்முறை பெரும் தடையாக உள்ளது என உலக சுகாதார நிறுவனம் தெரிவித்துள்ளது.",
+   "எபோலா பாதிப்பு பகுதிக்கு மருத்துவப் பொருட்களை எடுத்துச் சென்ற இரண்டு ஓட்டுநர்கள் ஆயுதமேந்தியோரின் தாக்குதலில் கொல்லப்பட்டனர்.",
+   "இந்தத் தாக்குதலுக்குப் பிறகு, தொற்றுநோயைக் கட்டுப்படுத்துவது கிட்டத்தட்ட சாத்தியமற்றதாக மாறியுள்ளதாக உலக சுகாதார நிறுவனத் தலைவர் தெரிவித்தார்.",
+   "பகுதியில் நீடிக்கும் ஆயுதக் குழுக்களின் மோதல்கள் மருத்துவக் குழுக்களின் பணியைப் பெரிதும் பாதிக்கின்றன.",
+   "பாதுகாப்பு நிலைமை மேம்படாவிட்டால், எபோலா பரவல் மேலும் அதிகரிக்கக் கூடும் என அதிகாரிகள் எச்சரித்துள்ளனர்."
+  ],
+  "closing": "பாதுகாப்பு நிலைமை மேம்படுமா என்பதை சர்வதேச சுகாதார அமைப்புகள் உன்னிப்பாகக் கவனித்து வருகின்றன.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "health",
+  "entities": [
+   "காங்கோ ஜனநாயகக் குடியரசு",
+   "உலக சுகாதார நிறுவனம்",
+   "எபோலா",
+   "ஆயுதமேந்திய தாக்குதல்"
+  ],
+  "confidence": 0.7,
+  "en": {
+   "headline": "WHO warns violence in Congo makes Ebola control nearly impossible",
+   "lines": [
+    "The World Health Organisation has said violence in the Democratic Republic of Congo is a major obstacle to containing the Ebola outbreak.",
+    "Two drivers transporting medical supplies to the Ebola-affected region were killed in an armed attack.",
+    "Following the attack, the WHO chief said containing the outbreak has become nearly impossible.",
+    "Ongoing clashes between armed groups in the region are severely affecting the work of medical teams.",
+    "Officials have warned that the Ebola outbreak could worsen further if the security situation does not improve."
+   ],
+   "closing": "International health agencies are closely watching whether the security situation will improve."
+  },
+  "front_cat": "health_emergency",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "நாடு",
+  "flags": [
+   "single_source"
+  ],
+  "id": "bf050da0f1a1",
+  "topic_ta": "சுகாதாரம்",
+  "published_at": "2026-12-06T19:39+05:30",
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss"
+  ],
+  "image": {
+   "url": "data/bank/health08.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/bf050da0f1a1.mp3",
+  "created_ts": 1796566193.2323248,
+  "status": "published"
+ },
+ {
+  "headline": "வண்டலூர் உயிரியல் பூங்கா மறுவாழ்வு மையத்தில் தப்பிய புலி கண்டுபிடிப்பு",
+  "lines": [
+   "சென்னை வண்டலூர் உயிரியல் பூங்காவின் மறுவாழ்வு மையத்தை ஒட்டிய பகுதியில் தப்பிய புலி ஒன்று கண்டறியப்பட்டதாக தமிழ்நாடு வனத்துறை அமைச்சர் தெரிவித்தார்.",
+   "புலி தப்பிய செய்தி வெளியானதை அடுத்து, தமிழ்நாடு வனத்துறை, காவல்துறை மற்றும் வனவிலங்கு நிபுணர்கள் இணைந்து இப்பகுதியில் பெரிய அளவிலான தேடுதல் நடவடிக்கையை தொடங்கினர்.",
+   "புலி வண்டலூர் உயிரியல் பூங்காவின் எல்லைக்குள்ளேயே இருப்பதாகவும், அதைப் பாதுகாப்பாக மீட்பதே இலக்கு எனவும் வனத்துறை அமைச்சர் அறிக்கை வெளியிட்டார்.",
+   "புலி தப்பிய சூழல் தொடர்பாக மேலும் விவரங்கள் இதுவரை வெளியிடப்படவில்லை என்பதும் குறிப்பிடத்தக்கது.",
+   "தேடுதல் நடவடிக்கை தொடர்ந்து நடைபெற்று வருவதாகவும், பொதுமக்கள் இப்பகுதியில் எச்சரிக்கையுடன் இருக்குமாறும் அதிகாரிகள் அறிவுறுத்தியுள்ளனர்."
+  ],
+  "closing": "வண்டலூர் உயிரியல் பூங்கா மறுவாழ்வு மையத்தில் நடந்த இந்தச் சம்பவத்தின் மீதான தேடுதல் பணிகள் தொடர்ந்து கண்காணிக்கப்பட வேண்டியுள்ளது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "tn",
+  "entities": [
+   "வண்டலூர் உயிரியல் பூங்கா",
+   "தமிழ்நாடு வனத்துறை",
+   "காவல் துறை",
+   "வனவிலங்கு நிபுணர்கள்",
+   "புலி"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "Escaped tiger found within Vandalur zoo rehabilitation centre: Minister",
+   "lines": [
+    "An escaped tiger has been spotted within the rehabilitation centre premises of Vandalur Zoo in Chennai, said the Tamil Nadu Forest Minister.",
+    "Following the news of the escape, the Tamil Nadu Forest Department, police, and wildlife experts launched a massive search operation in and around the area.",
+    "The minister stated that the tiger remains within the zoo's boundary and that the priority is to safely capture it.",
+    "Further details about the circumstances of the escape have not yet been released.",
+    "The search operation is ongoing, and officials have advised the public to remain cautious in the area."
+   ],
+   "closing": "Search operations following the tiger's escape within Vandalur Zoo's rehabilitation centre continue to be monitored."
+  },
+  "front_cat": "routine",
+  "image_query": "tiger zoo enclosure India",
+  "wiki_subject": "Arignar Anna Zoological Park",
+  "person_en": "",
+  "urgent": true,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "9e86d709dc29",
+  "topic_ta": "தமிழ்நாடு",
+  "published_at": "2026-12-06T19:39+05:30",
+  "links": [
+   "https://www.thehindu.com/news/cities/chennai/escaped-tiger-spotted-within-vandalur-zoos-rehabilitation-centre-premises-forest-minister/article71783099.ece"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Arignar_Anna_Zoological_park_27.jpg/3840px-Arignar_Anna_Zoological_park_27.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "விக்கிமீடியா · Arignar Anna Zoological Park",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Arignar_Anna_Zoological_Park",
+   "symbolic": false
+  },
+  "audio": "data/audio/9e86d709dc29.mp3",
+  "created_ts": 1796566143.0483422,
+  "status": "published"
+ },
+ {
+  "headline": "திருவொற்றியூரில் லாரியில் மோதி பள்ளி மாணவர் உயிரிழப்பு",
+  "lines": [
+   "சென்னை திருவொற்றியூர் பகுதியில் லாரியில் மோதியதில் பள்ளி மாணவர் ஒருவர் உயிரிழந்தார்.",
+   "இறந்தவர் கிஷோர் என்ற பன்னிரண்டாம் வகுப்பு மாணவர் என சென்னை போக்குவரத்துக் காவல் அதிகாரி தெரிவித்தார்.",
+   "அவர் நேர்குண்டம் அல்வார்திருநகர் பகுதியில் வசித்து வந்தார்.",
+   "மாணவர் உள்ளூர் தனியார் பள்ளியில் படித்து வந்தார்.",
+   "சம்பவம் தொடர்பாக காவல்துறை விசாரணை நடத்தி வருகிறது."
+  ],
+  "closing": "சாலை பாதுகாப்பு குறித்து மீண்டும் கவனம் செலுத்த வேண்டிய தேவையை இந்தச் சம்பவம் சுட்டிக் காட்டுகிறது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "திருவொற்றியூர்",
+   "சென்னை",
+   "நேர்குண்டம்",
+   "அல்வார்பேட்டை திருநகர்"
+  ],
+  "confidence": 0.6,
+  "en": {
+   "headline": "School student killed after truck accident in Tiruvottiyur",
+   "lines": [
+    "A school student died after being run over by a truck in Tiruvottiyur, Chennai.",
+    "Police said the victim was a Class 12 student studying at a local private school.",
+    "A senior city traffic police officer said the student resided in Alwar Thirunagar, Nerkundram.",
+    "Police confirmed the victim was enrolled at a private school in the locality.",
+    "Police are continuing their investigation into the incident."
+   ],
+   "closing": "The incident has renewed attention on the need for road safety measures in the area."
+  },
+  "front_cat": "routine",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "203a7c8ea9c5",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-06T19:37+05:30",
+  "links": [
+   "https://www.thehindu.com/news/cities/chennai/school-student-killed-after-being-run-over-by-truck-in-tiruvottiyur/article71783463.ece"
+  ],
+  "image": {
+   "url": "data/bank/crime02.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/203a7c8ea9c5.mp3",
+  "created_ts": 1796566052.4427235,
+  "status": "published"
+ },
+ {
+  "headline": "வண்டலூரில் காணாமல் போன புலி கண்டறியப்பட்டும் பிடிபடவில்லை",
+  "lines": [
+   "சென்னை வண்டலூர் மீட்பு மையத்தில் காணாமல் போன புலி ஜிஎஃப்டி22 ஞாயிற்றுக்கிழமை வனத்துறையினரால் நேரில் காணப்பட்டது.",
+   "92 ஹெக்டேர் பரப்பளவு கொண்ட மையத்தில், 24 மணி நேரத்திற்கும் மேலாக தேடுதல் நடந்தது.",
+   "ட்ரோன்கள், வெப்ப கேமராக்கள், தரைவழிக் குழுக்கள் என பல வழிகளில் தேடுதல் மேற்கொள்ளப்பட்டதாக வனத்துறை தெரிவித்தது.",
+   "இருப்பிடம் தெரிந்த பிறகும், புலியை பாதுகாப்பாக பிடிப்பதில் தொடர் சவால்கள் உள்ளதாக அதிகாரிகள் கூறினர்.",
+   "புலியை பாதுகாப்பாக மீட்கும் பணிகள் தொடர்வதாக வனத்துறை தெரிவித்துள்ளது."
+  ],
+  "closing": "இருப்பிடம் உறுதியான பிறகும் புலியை பாதுகாப்பாக பிடிக்க ஏன் நேரம் எடுக்கிறது என்பதே இப்போதைய கேள்வி.",
+  "closing_type": "question",
+  "sources": [
+   {
+    "name": "BBC Tamil",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "tn",
+  "entities": [
+   "வண்டலூர்",
+   "வனத்துறை",
+   "மீட்பு மையம்",
+   "சென்னை",
+   "புலி"
+  ],
+  "confidence": 0.65,
+  "en": {
+   "headline": "Missing Vandalur tiger spotted but capture remains challenging",
+   "lines": [
+    "A tiger that went missing from the rescue centre in Vandalur, Chennai was spotted by forest officials on Sunday.",
+    "Search operations had continued for over twenty four hours across the ninety two hectare facility.",
+    "Forest department said drones, thermal cameras and ground teams were used to track the animal.",
+    "Officials said locating the tiger has not eased the challenges in safely capturing it.",
+    "The forest department said efforts to safely rescue the tiger are continuing."
+   ],
+   "closing": "The key question now is why capturing the tiger is taking time even after its location was confirmed."
+  },
+  "front_cat": "routine",
+  "image_query": "tiger wildlife rescue centre",
+  "wiki_subject": "Arignar Anna Zoological Park",
+  "person_en": "",
+  "urgent": true,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "b5984b64ffaf",
+  "topic_ta": "தமிழ்நாடு",
+  "published_at": "2026-12-06T19:37+05:30",
+  "links": [
+   "https://www.bbc.com/tamil/articles/cq143m118kdpo?at_medium=RSS&at_campaign=rss"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Arignar_Anna_Zoological_park_27.jpg/3840px-Arignar_Anna_Zoological_park_27.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "விக்கிமீடியா · Arignar Anna Zoological Park",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Arignar_Anna_Zoological_Park",
+   "symbolic": false
+  },
+  "audio": "data/audio/b5984b64ffaf.mp3",
+  "created_ts": 1796566022.4524941,
+  "status": "published"
+ },
+ {
+  "headline": "மதுரையில் பிரதமர் மோடி, திருப்பரங்குன்றம் தீபப் பிரச்சினைக்கு நிரந்தரத் தீர்வு உறுதி",
+  "lines": [
+   "மதுரையில் நடைபெற்ற பொதுக் கூட்டத்தில் பிரதமர் நரேந்திர மோடி, திருப்பரங்குன்றம் தீபப் பிரச்சினைக்கு முழு ஆதரவு அளிப்பதாக உறுதியளித்தார்.",
+   "இந்தப் பிரச்சினைக்கு நிரந்தரத் தீர்வு காண மத்திய அரசு தொடர்ந்து முயற்சி மேற்கொள்ளும் என்று அவர் தெரிவித்தார்.",
+   "காங்கிரஸ் மற்றும் அதன் கூட்டணிக் கட்சிகள் மக்களின் நம்பிக்கை, பண்பாடு, அரசியலமைப்பை மதிக்கவில்லை என்று பிரதமர் மோடி குற்றம் சாட்டினார்.",
+   "திருப்பரங்குன்றம் மலையில் தீபம் ஏற்றுவது தொடர்பான கருத்து வேறுபாடு சமீப காலமாக பேசுபொருளாக உள்ளது.",
+   "இந்தப் பிரச்சினைக்கான தீர்வு குறித்து மத்திய அரசு அடுத்து என்ன நடவடிக்கை எடுக்கும் என்பது தெளிவாகத் தெரியவில்லை."
+  ],
+  "closing": "திருப்பரங்குன்றம் மலையில் தீபம் ஏற்றுதல் தொடர்பான கருத்து வேறுபாடு பல ஆண்டுகளாக பேசுபொருளாக உள்ளது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": "2026-12-06"
+   }
+  ],
+  "topic": "tn",
+  "entities": [
+   "நரேந்திர மோடி",
+   "மதுரை",
+   "திருப்பரங்குன்றம்",
+   "காங்கிரஸ்"
+  ],
+  "confidence": 0.65,
+  "en": {
+   "headline": "In Madurai, PM Modi vows permanent solution to Thirupparankundram lamp issue",
+   "lines": [
+    "At a public meeting in Madurai, Prime Minister Narendra Modi assured full support in resolving the Thirupparankundram deepam issue.",
+    "He said the central government would continue efforts to find a permanent solution to the matter.",
+    "PM Modi accused the Congress party and its allied parties of disrespecting people's faith, culture and the Constitution.",
+    "The dispute over lighting a lamp on Thirupparankundram hill has been a topic of discussion in recent times.",
+    "It remains unclear what steps the central government will take next to resolve this issue."
+   ]
+  },
+  "id": "9ece6e9a4c62",
+  "flags": [
+   "single_source"
+  ],
+  "topic_ta": "தமிழ்நாடு",
+  "published_at": "2026-12-06T19:36+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/pm-modi-in-madurai-thirupparankundram-temple-visit-live-updates-december-6-2026/article71783250.ece"
+  ],
+  "image": {
+   "url": "data/bank/politics08.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/9ece6e9a4c62.mp3",
+  "created_ts": 1796565964.705531,
+  "front_cat": "routine",
+  "image_query": "",
+  "person_en": "",
+  "wiki_subject": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
   "id": "jobs_20261206",
   "headline": "இன்றைய வேலை அறிவிப்புகள் — 9 · அரசு & தனியார்",
   "lines": [
