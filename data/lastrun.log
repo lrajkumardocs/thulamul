@@ -1,20 +1,20 @@
-[fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 27 புதியவை
+[fetch] RBI: 0 புதியவை
+[fetch] ET Markets: 28 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 12 புதியவை
+[fetch] The Hindu TN: 24 புதியவை
 [fetch] Dinamani TN: 30 புதியவை
-[fetch] BBC Tamil: 11 புதியவை
-[fetch] BBC World: 19 புதியவை
+[fetch] BBC Tamil: 9 புதியவை
+[fetch] BBC World: 14 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 21 புதியவை
+[fetch] ESPNcricinfo: 19 புதியவை
 [fetch] The Hindu Sport: 28 புதியவை
-[fetch] The Hindu Cinema: 4 புதியவை
+[fetch] The Hindu Cinema: 2 புதியவை
 [fetch] Cinema Express: 29 புதியவை
-[fetch] The Hindu Tech: 15 புதியவை
-[fetch] Wired: 21 புதியவை
+[fetch] The Hindu Tech: 18 புதியவை
+[fetch] Wired: 23 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))
-[fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 14 புதியவை
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 13 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
@@ -23,25 +23,25 @@
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
 [fetch] Dinamani Health: 0 புதியவை
-[fetch] TNAU Agritech: பிழை HTTPSConnectionPool(host='agritech.tnau.ac.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agritech.tnau.ac.in', port=443) at 0x792fe1d14210>, 'Connection to agritech.tnau.ac.in timed out. (connect timeout=10)'))
+[fetch] TNAU Agritech: பிழை HTTPSConnectionPool(host='agritech.tnau.ac.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='agritech.tnau.ac.in', port=443) at 0x770f7382b290>, 'Connection to agritech.tnau.ac.in timed out. (connect timeout=10)'))
 [fetch] ICAR: 0 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 21 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 30 புதியவை
+[fetch] Dinamani India: 28 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
@@ -57,7 +57,7 @@
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
 [fetch] TN Gov Orders: 0 புதியவை
-[fetch] The Hindu Govt Policy: 30 புதியவை
+[fetch] The Hindu Govt Policy: 29 புதியவை
 [fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
@@ -65,85 +65,68 @@
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 19 புதியவை
+[fetch] TN Police News: 27 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 684 → நிகழ்வுகள் 620
-[triage] 620 → 85 | காலி: india:4, court:3, crime:3, health:3, cinema:3
-[skip] டெல்லி உயர்நீதிமன்றத்தின் வணிக வர்த்தக முத்திரை தகராறு வழக்க
-[skip] பொதுவான கருத்து கட்டுரை — தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல
-[skip] வெளிநாட்டுத் தொடர் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ்
-[skip] இலங்கை தேசிய கிரிக்கெட் வாரியத்தின் உள் நிர்வாக மாற்றம். தமி
-[திருத்தம்] தயாநிதி மாறன் தொலைபேசி பரிமாற்ற மைய வழக் → தயாநிதி மாறன் தொலைபேசி பரிமாற்ற மைய வழக்
-[தரம்] தமிழ் அல்லாத எழுத்து: мंस → ஒரு திருத்தம்
-[tts-edge] 7246926674cc: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] தயாநிதி மாறன் தொலைபேசி பரிமாற்ற மைய வழக்கில் உச்ச நீதிமன்றம் சென்னை உயர்நீதிமன்ற உத்தரவை ரத்து செய்தது
-[திருத்தம்] பிளஸ் ஒன் அரியர் தேர்வு முறை ரத்து செய்த → பிளஸ் ஒன் அரியர் தேர்வு முறை ரத்து: தமிழ
-[image] களஞ்சியம் (4 சொல்): பிளஸ் ஒன் அரியர் தேர்வு முறை ரத்து
-[tts-edge] 5b614ba04770: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] பிளஸ் ஒன் அரியர் தேர்வு முறை ரத்து: தமிழக அரசு அரசாணை
-[skip] தமிழ்நாட்டு உள் அரசியல் — பிரதமரின் மாநில வருகை. 'world' என்
-[skip] தமிழ்நாட்டு உள்ளூர் நிகழ்வு — வண்டலூர் பூங்கா சம்பவம். இது w
-[skip] இஸ்ரேல் உள்நாட்டுக் கொள்கைக் கூட்டணிப் பேச்சு — தமிழ்நாட்டு/
-[திருத்தம்] சென்னை மன்னாடியில் சாலை ஆக்கிரமிப்பு அகற → சென்னை மன்னாடியில் சாலை ஆக்கிரமிப்பு அகற
-[publish] சென்னை மன்னாடியில் சாலை ஆக்கிரமிப்பு அகற்ற காவல் துறைக்கு உயர்நீதிமன்றம் கடும் உத்தரவு
-[skip] அமெரிக்கா-ஈரான் பதற்றம் அமெரிக்காவின் உள்நாட்டு அரசியல் முடி
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChnRgB3MXy2yCeyMKPLbh'}
-[skip] வெளிநாட்டுத் தகவல் — இসরேல்-பாலஸ்தீன மோதல் தமிழ்நாட்டு வாசகர
-[publish] வண்டலூர் மீட்பு மையத்தில் காணாமல் போன புலி கேமராவில் பதிவு
-[skip] வெளிநாட்டுச் செய்திகளில் தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல்
-[skip] இமாச்சல பிரதேசம் மற்றும் கர்நாடகா மாநிலங்களின் உள்ளூர் கிராம
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChnRnoD9HHSqH7Dadfmcc'}
-[publish] டாடா சன்ஸ் ஐபிஓ திட்டம்: குழும நிறுவனங்களின் பங்கு விற்பனை பரிசீலனை
+[run] புதியவை 663 → நிகழ்வுகள் 599
+[triage] 599 → 55 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[skip] இரண்டு வேலைவாய்ப்பு அறிவிப்புகளும் தமிழ்நாட்டிற்கு வெளியே உள
+[skip] ஆங்கில மூலத்தில் மட்டுமே தகவல் உள்ளது. ஆய்வு அறிக்கைத் தலைப்
+[skip] வெளிநாட்டுத் திரைப்படம் (ஆங்கிலப் படம்), தமிழ்நாட்டுவாசகருக்
+[skip] வெளிநாட்டுக் கிரிக்கெட் — இங்கிலாந்து விளையாட்டு. தமிழ்நாடு/
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] தமிழ்நாட்டு அரசியல் செய்தி — 'world' துறையுக்குப் பொருந்தாது
-[skip] தமிழ்நாட்டு உச்ச நீதிமன்றத் தீர்ப்பு இருந்தாலும், இது உள்ளூர
-[skip] லடாக் உள்ளாட்சித் தேர்தல் — இந்திய அரசியல் நிகழ்வு. தமிழ்நாட
-[skip] தமிழ்நாட்டுச் செய்தி — 'world' என்று குறிப்பிடப்பட்டிருக்கிற
-[skip] சினிமாச் செய்தி என்றாலும் உலக (world) குறிப்பு — தமிழ்நாட்டு
-[skip] வெளிநாட்டுத் தொழில்நுட்பக் நிறுவனத்தின் உள்நாட்டு அரசு தொடர்
-[skip] உலக விளையாட்டு / மனிதாதார விவகாரம் அல்ல; தமிழ்நாட்டு / இந்தி
-[skip] வெளிநாட்டுத் தனியார் நிறுவனங்களின் உள்நாட்டு வணிக முடிவு. தம
-[skip] வெளிநாட்டுத் தலைப்பு — அமெரிக்கா அக்ષம (Navajo) மொழிச் சரித்
-[skip] நைஜீரியாவின் எபோலா நিয়ন্த்রணம் உலக சுகாதாரக் குறிப்பாக இருந
-[skip] தென்னாப்பிரிக்கத்தின் உள்நாட்டு துறைமுக நெருக்கடி. தமிழ்நாட்
-[skip] பாக்கிஸ்தான்-இந்தியா இடையிலான இருதரப்புச் சர்ச்சை. தமிழ்நாட்
-[skip] தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பாதிக்கும் உடனடி தகவல் 
-[skip] பாகிஸ்தானின் உள்நாட்டு அரசியல் மற்றும் பாலோச்சிஸ்தான் பிரச்ச
-[skip] வெளிநாட்டுப் உள்நாட்டு அரசியல் — இஸ்ரேல்-ஈரான் மோதல் பற்றிய 
-[skip] வெளிநாட்டுப் போர் நடவடிக்கை — தமிழ்நாட்டு/இந்திய வாசகரின் அன
-[skip] வெளிநாட்டுத் தயாரிப்பு நிறுவனங்கள் மற்றும் ஐரோப்பிய ஆயுதத் த
-[skip] தாய்லாந்து பிரதமரின் உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வ
-[skip] இஸ்ரायேலின் உள்நாட்டு அரசியல் — தமிழ்நாட்டு வாசகரைப் பாதிக்க
-[skip] World stock market news not relevant to Tamil Nadu/India rea
-[skip] வெளிநாட்டுக் நிறுவனத்தின் உள்நாட்டு சைபர் தாக்குதல் — தமிழ்ந
-[skip] நேपালின் உள்ளூர் பேரிடர் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரைப
-[skip] வெளிநாட்டுப் போர்ப் பிராந்திய அரசியல் — தமிழ்நாட்டு/இந்திய வ
-[skip] ইসরায়েলের অভ্যন্তরীণ রাজনীতি — তমிழ்நாடு/இந்திய வாசকদের நேர
-[skip] இது உத்தரப் பிரதேச மாநிலத் தேர்தல் தொடர்பான உள்ளூர் அரசியல் 
-[திருத்தம்] தெலங்கானாவில் நிபா வைரஸ் வழக்குகள், மத்த → தெலங்கானாவில் நிபா வைரஸ் வழக்குகள்; மத்த
-[தரம்] தமிழ் அல்லாத எழுத்து: ্ → ஒரு திருத்தம்
-[publish] தெலங்கானாவில் நிபா வைரஸ் வழக்குகள்; மத்திய அரசு தேசிய நடவடிக்கை தொடங்கியது
-[image] களஞ்சியம் (3 சொல்): 2029க்குள் பாதுகாப்பு உற்பத்தியில்
-[publish] 2029க்குள் பாதுகாப்பு உற்பத்தியில் பெரும் இலக்கு இந்தியா
-[skip] இது கர்நாடகா மாநிலத்தின் உள்ளூர் மைசூரு எம்பி தொடர்பான இரயில
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Parents should support children in all their pur
-[publish] பொதுநிகழ்ச்சிகளில் பங்கேற்க மாட்டேன்: நீதிபதி ஜி.ஆர்.சுவாமிநாதன் அறிவிப்பு
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Crack down on encroachments in north Chennai, Ma
-[skip] Opinion piece on urban planning and mental health — no speci
-[skip] தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல்லை. தமிழ்த் திரையுலகம் அல
-[skip] வெளிনாட்டுத் தொடர் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவில்
-[skip] இது கர்நாடக உயர் நீதிமன்றத்தின் உள்ளூர் வழக்கு தொடர்பான செய்
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Jingle all the way: Follow the carol trail with 
-[skip] பிற மாநிலச் செய்தி — கோல்கத்தா, மேற்கு வங்கம். தமிழ்நாட்டு வ
-[skip] வெளிநாட்டுப் படம் — தமிழ்நாட்டு/இந்திய வாசகரின் அறிய வேண்டிய
-[skip] வெளிநாட்டுத் தொடர் — ஆங்கிலேய உபதரக் அணி மற்றும் தென்னாப்பிர
-[filler] tech கட்டுரை
-[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11590 · சென்செக்ஸ் 84200
+[image] களஞ்சியம் (2 சொல்): வண்டலூரில் புலி நடமாட்டம்: பள்ளி, 
+[tts-edge] 32b6e5812845: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] வண்டலூரில் புலி நடமாட்டம்: பள்ளி, கல்லூரிகளுக்கு இன்று விடுமுறை
+[tts-edge] 52736dff983b: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] ஈரானுடன் இனி பேச்சு தேவையில்லை என டிரம்ப் அறிக்கை
+[skip] இது அமெரிக்க உள்நாட்டு பட்ஜெட் பேச்சுவார்த்தைக் கருத்துரையாக
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChoWurJTjEVLiDg8BWrH1'}
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[publish] காவிரி நீர் கூட்டத்தில் எதிர்ப்பு அறிக்கை சமர்ப்பித்த தமிழ்நாடு அரசு
+[publish] திருப்பரங்குன்றம் தீபம் விவகாரத்தில் முதல்வர் மௌனம் குறித்து ஸ்டாலின் கேள்வி
+[skip] தமிழ்நாட்டு அரசியல் — தலைப்பு தெளிவாக தமிழ்நாட்டு சூழலை வகுக
+[திருத்தம்] துணைச் சபாநாயகர் மீது வழக்குப் பதிவு செய → துணைச் சபாநாயகர் மீது வழக்குப் பதிவு செய
+[image] களஞ்சியம் (3 சொல்): துணைச் சபாநாயகர் மீது வழக்குப் பதி
+[publish] துணைச் சபாநாயகர் மீது வழக்குப் பதிவு செய்யாததால் உயர்நீதிமன்றம் கேள்வி
+[skip] வெளிநாட்டுத் உள்நாட்டு மோதல் — தமிழ்நாட்டு/இந்திய வாசகரைப் ப
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChoXHWgNSWMzA2FtqMXMr'}
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[publish] முதல்வர் வருகையில் கூட்டக் கட்டுப்பாடு சாத்தியம் எனில் மற்ற நாட்களில் ஏன் இல்லை என உயர்நீதிமன்றம் கேள்வி
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, வழக்கு விவரங்கள், சூழல், ந
+[திருத்தம்] அதானி எண்டர்பிரைசஸ் நிறுவனம் 1,000 கோடி  → அதானி எண்டர்பிரைசஸ் 1,000 கோடி ரூபாய் கட
+[தரம்] தமிழ் அல்லாத எழுத்து: দয়া → ஒரு திருத்தம்
+[publish] அதானி எண்டர்பிரைசஸ் 1,000 கோடி ரூபாய் கடன் பத்திர வெளியீடு — 9.25% வரை வருமானம்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] தமிழ்நாட்டு வாசகரின் அறிய வேண்டிய உலகச் செய்தி அல்ல — வெளிநா
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் (என்ன
+[திருத்தம்] ஜெம் கிரானைட்ஸ் வீரமணி வழக்கு இணை குற்றம → ஜெம் கிரானைட்ஸ் வீரமணி வழக்கு: இணை குற்ற
+[image] களஞ்சியம் (3 சொல்): ஜெம் கிரானைட்ஸ் வீரமணி வழக்கு: இணை
+[publish] ஜெம் கிரானைட்ஸ் வீரமணி வழக்கு: இணை குற்றம் சாட்டப்பட்டவரின் கைது சட்டவிரோதமல்ல என உயர்நீதிமன்றம்
+[publish] ஒப்பந்தக்காரர்களிடம் கட்சி நிதி வசூல் குறித்து அமைச்சர் ஆதவ் அர்ஜுனா எச்சரிக்கை
+[திருத்தம்] கைது செய்யப்பட்ட திமுக எம்எல்ஏ மதுரையில் → கைது செய்யப்பட்ட திமுக எம்எல்ஏ வசந்தம் க
+[publish] கைது செய்யப்பட்ட திமுக எம்எல்ஏ வசந்தம் கார்த்திகேயன் மதுரையில் மருத்துவமனையில் அனுமதி
+[brief] காலை brief தயார்
+[jobs] தொகுப்பு 12
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: துணைச் சபாநாயகர் மீது வழக்கு பதியாதது ஏன்? நீதிமன்றம் கேள்வி
+[comic] கதை: கோட்டை வாயில் திறக்கிறது
+[comic] பலகை 1 தயார்
+[comic] பலகை 2 தயார்
+[comic] பலகை 3: பலகை 2-ஐப் போலவே உள்ளது (0.86) — மீண்டும் வரைகிறேன்
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2026-12-08.png · நாள் 90
+[rasi] ராசிபலன் தயார்
+[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[market] தங்கம் 22K ₹11643 · சென்செக்ஸ் 84200
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 0 · எழுதியவை 8
+[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
+[done] feed 300 · pending 0 · எழுதியவை 10
