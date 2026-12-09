@@ -1,41 +1,48 @@
 [
  {
-  "headline": "ஸ்ரீமுஷ்ணம் வெடிவிபத்து: பலியானோர் குடும்பத்துக்குத் தலா ₹4 லட்சம் நிதியுதவி",
+  "headline": "மக்கள் காவலன் படம் மூன்றாம் நாளில் வசூல் உயர்வு",
   "lines": [
-   "தஞ்சாவூர் மாவட்டம் ஸ்ரீமுஷ்ணத்தில் நடந்த வெடிவிபத்தில் பலர் உயிரிழந்தனர்.",
-   "உயிரிழந்த ஒவ்வொருவரின் குடும்பத்துக்கும் நான்கு லட்சம் ரூபாய் நிவாரணம் வழங்கப்படும் என்று அறிவிக்கப்பட்டுள்ளது.",
-   "இந்த நிதியுதவியை முதல்வர் விஜய் அறிவித்தார்.",
-   "வெடிவிபத்து எப்போது, எவ்வாறு நடந்தது என்பது குறித்த முழு விவரங்கள் இதுவரை அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை.",
-   "சம்பவம் தொடர்பான விசாரணை நடைபெற்று வருகிறது."
+   "மணிகண்டன் நடித்த மக்கள் காவலன் படம் வெளியான மூன்றாம் நாளில் வசூலில் குறிப்பிடத்தக்க உயர்வு கண்டது.",
+   "முந்தைய நாளுடன் ஒப்பிடும்போது இந்தப் படத்தின் வசூல் 25.9 சதவீதம் அதிகரித்துள்ளது.",
+   "இதே நேரத்தில் விஜய் சேதுபதி நடித்த ட்ரெயின் படம் வசூலில் முன்னிலையில் உள்ளதாக தெரிவிக்கப்படுகிறது.",
+   "இரு படங்களும் அதே காலகட்டத்தில் திரையரங்குகளில் வெளியாகி வசூல் போட்டியில் ஈடுபட்டுள்ளன.",
+   "முதல் ஞாயிற்றுக்கிழமையில் ட்ரெயின் படத்தின் வசூல் சற்று குறைவாக இருந்தது."
   ],
-  "closing": "வெடிவிபத்தின் முழு விவரங்களும் தெளிவுபடுத்தப்பட வேண்டியுள்ளது.",
-  "closing_type": "question",
+  "closing": "வசூல் விவரங்கள் படங்களின் விநியோகஸ்தர்கள் வெளியிடும் தரவுகளை அடிப்படையாகக் கொண்டவையாகும்.",
+  "closing_type": "background",
   "sources": [
    {
-    "name": "Dinamani TN",
-    "doc": null,
-    "date": "2026-12-09"
+    "name": "Cinema Express",
+    "doc": "Makkal Kaavalan vs Train box office",
+    "date": null
+   },
+   {
+    "name": "Cinema Express",
+    "doc": "Makkal Kaavalan box office day 3",
+    "date": null
    }
   ],
-  "topic": "crime",
+  "topic": "cinema",
   "entities": [
-   "ஸ்ரீமுஷ்ணம்",
-   "தஞ்சாவூர் மாவட்டம்",
-   "நிதியுதவி"
+   "மக்கள் காவலன்",
+   "ட்ரெயின்",
+   "மணிகண்டன்",
+   "விஜய் சேதுபதி",
+   "வசூல்"
   ],
-  "confidence": 0.3,
+  "confidence": 0.55,
   "en": {
-   "headline": "Srimushnam blast victims' families to get four lakh rupees each",
+   "headline": "Makkal Kaavalan Shows Box Office Jump on Day Three",
    "lines": [
-    "An explosion occurred at Srimushnam in Thanjavur district, resulting in several deaths, after which financial assistance was announced for the victims' families.",
-    "Each deceased victim's family is reported to receive four lakh rupees as relief assistance.",
-    "The source report attributes this announcement to a person named Vijay, referred to as Chief Minister.",
-    "Complete details of when and how the blast occurred have not yet been officially released.",
-    "An investigation into the incident is said to be underway, with further details expected soon."
+    "The Manikandan starrer Makkal Kaavalan recorded a notable rise in box office collections on its third day.",
+    "Compared to the previous day, the film's collections grew by twenty five point nine per cent.",
+    "Meanwhile, the Vijay Sethupathi starrer Train is reported to be leading in overall box office collections.",
+    "Both films released around the same period and are currently competing at the box office.",
+    "The theatrical run of both films continues across cinemas."
    ],
-   "closing": "Clarity is still needed on who exactly announced the relief fund and the full circumstances of the blast."
+   "closing": "The box office figures are based on data released by the films' distributors."
   },
-  "front_cat": "mass_casualty",
+  "front_cat": "routine",
   "image_query": "",
   "wiki_subject": "",
   "person_en": "",
@@ -43,24 +50,25 @@
   "affected": "ஊர்",
   "flags": [
    "numbers_conflict",
-   "single_source",
-   "unverified_claim"
+   "single_source"
   ],
-  "id": "99b4cad35345",
-  "topic_ta": "சட்டம் ஒழுங்கு",
-  "published_at": "2026-12-09T06:38+05:30",
+  "id": "7bc1202369f3",
+  "topic_ta": "சினிமா",
+  "published_at": "2026-12-09T18:16+05:30",
   "links": [
-   "https://www.dinamani.com/tamilnadu/2026/Dec/08/rs-4-lakh-financial-aid-for-each-of-the-victims-families-chief-minister-vijay-announces"
+   "https://www.cinemaexpress.com/tamil/news/2026/Dec/09/makkal-kaavalan-vs-train-vijay-sethupathi-film-leads-manikandan-starrer-in-box-office",
+   "https://www.cinemaexpress.com/tamil/news/2026/Dec/07/makkal-kaavalan-box-office-day-3-manikandan-starrer-sees-259-per-cent-jump",
+   "https://www.cinemaexpress.com/tamil/news/2026/Dec/07/train-box-office-day-3-vijay-sethupathi-starrer-sees-slight-dip-on-first-sunday"
   ],
   "image": {
-   "url": "data/bank/crime01.jpg",
+   "url": "data/bank/cinema02.jpg",
    "credit": "துலாமுள் AI ஓவியம்",
    "license": "சொந்தப் படைப்பு",
    "symbolic": true,
    "bank": true
   },
-  "audio": "data/audio/99b4cad35345.mp3",
-  "created_ts": 1796778518.599774,
+  "audio": "data/audio/7bc1202369f3.mp3",
+  "created_ts": 1796820379.0944517,
   "status": "pending"
  }
 ]
