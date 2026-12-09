@@ -1,26 +1,27 @@
+[expire] 200daaf48200
 [fetch] RBI: 9 புதியவை
-[fetch] ET Markets: 28 புதியவை
+[fetch] ET Markets: 27 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 20 புதியவை
+[fetch] The Hindu TN: 22 புதியவை
 [fetch] Dinamani TN: 30 புதியவை
-[fetch] BBC Tamil: 9 புதியவை
-[fetch] BBC World: 21 புதியவை
+[fetch] BBC Tamil: 10 புதியவை
+[fetch] BBC World: 20 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
 [fetch] ESPNcricinfo: 22 புதியவை
-[fetch] The Hindu Sport: 28 புதியவை
-[fetch] The Hindu Cinema: 14 புதியவை
+[fetch] The Hindu Sport: 30 புதியவை
+[fetch] The Hindu Cinema: 12 புதியவை
 [fetch] Cinema Express: 30 புதியவை
 [fetch] The Hindu Tech: 18 புதியவை
 [fetch] Wired: 29 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))
-[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Faith: 2 புதியவை
 [fetch] The Hindu Health: 25 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
-[fetch] ICMR: பிழை HTTPSConnectionPool(host='www.icmr.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.icmr.gov.in', port=443) at 0x793a270a9750>, 'Connection to www.icmr.gov.in timed out. (connect timeout=10)'))
+[fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
 [fetch] Dinamani Health: 0 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
@@ -28,20 +29,20 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 11 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 29 புதியவை
+[fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
@@ -57,7 +58,7 @@
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
 [fetch] TN Gov Orders: 0 புதியவை
-[fetch] The Hindu Govt Policy: 30 புதியவை
+[fetch] The Hindu Govt Policy: 29 புதியவை
 [fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
@@ -67,53 +68,61 @@
 [fetch] Dinamani Crime: 0 புதியவை
 [fetch] TN Police News: 26 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 723 → நிகழ்வுகள் 651
-[triage] 651 → 62 | காலி: india:4, govt:4, crime:4, health:3, cinema:3
-[skip] உலக காலநிலை ஆய்வு — தமிழ்நாட்டுக்கான தাৎক்ষণিக செய்திக் கூறு
-[skip] வெளிநாட்டுத் தொலைக்காட்சித் தொடர் (ப்রிட்டிஷ்) — தமிழ்நாட்டு
-[skip] வெளிநாட்டுத் தொலைபேசி செய்திக்கு தமிழ்நாட்டு வாசக பொருத்தம் 
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChpQNFDGuSg4U7ig3DvWf'}
-[tts-edge] fdbe12d6b576: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] வண்டலூர் அருகே புலியைப் பிடிக்க கும்கி யானைகள் களமிறக்கம்
-[tts-edge] 40b564cf7432: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] வண்டலூரில் புலியைப் பிடிக்க இருபத்தைந்து என்எஸ்ஜி கமாண்டோக்கள் குவிப்பு
-[skip] மூல உரையில் போதிய தகவல் இல்லை - ஒரு தலைப்பு வரி மற்றும் முழு
-[skip] மூலத்தில் தலைப்பைத் தவிர போதுமான தகவல் இல்லை — இடம், மாவட்டம
-[publish] வண்டலூர் சாலையில் புலி தோற்றம், காட்டுக்குள் திரும்பியது
-[image] களஞ்சியம் (2 சொல்): வண்டலூரில் சுற்றித் திரியும் புலிய
-[publish] வண்டலூரில் சுற்றித் திரியும் புலியைக் கொல்லக் கூடாது என உயர்நீதிமன்றம் உத்தரவு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChpQhfgDJRy6ZuVYfLNW8'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChpQkZiNSubtwKxu16Zbd'}
-[publish] வால்பாறையில் காட்டு யானைத் தாக்குதலில் ஒருவர் பலி
-[திருத்தம்] கோயம்புத்தூரில் விபத்தில் கர்ப்பிணி மனைவ → கோயம்புத்தூரில் விபத்தில் கர்ப்பிணி மனைவ
-[தரம்] மூலத்தில் இல்லாத எண்: 14416, 104 → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): கோயம்புத்தூரில் விபத்தில் கர்ப்பிண
-[publish] கோயம்புத்தூரில் விபத்தில் கர்ப்பிணி மனைவி உயிரிழப்பு; சோகத்தில் கணவர் உயிரிழப்பு
-[திருத்தம்] ஸ்ரீமுஷ்ணத்தில் வெடிவிபத்து, ஒருவர் பலி, → ஸ்ரீமுஷ்ணத்தில் வெடிவிபத்து; ஒருவர் பலி;
-[image] களஞ்சியம் (2 சொல்): ஸ்ரீமுஷ்ணத்தில் வெடிவிபத்து; ஒருவர
-[publish] ஸ்ரீமுஷ்ணத்தில் வெடிவிபத்து; ஒருவர் பலி; ஐந்துக்கும் மேற்பட்டோருக்குக் காயம்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChpR2TtaTLwJCXGZgfAb4'}
-[skip] மூலத்தில் போதிய தகவல் இல்லை — எந்த மாவட்டம், எப்போது, என்ன ச
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChpR6ab1pV8J8868ijpmb'}
-[skip] மூலத்தில் போதுமான விவரங்கள் இல்லை - தேதி, இடம், சம்பவத்தின் 
-[skip] மூலத்தில் தலைப்பு வரி மட்டுமே உள்ளது; விவரங்கள், சூழல், யார்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, இடம், காலம், சம்பவ விவரம் 
-[publish] உலகளாவிய சைபர் தாக்குதல்களால் தொழிற்சாலைகள், துறைமுகங்கள், ஐபிஓ திட்டம் பாதிப்பு
-[skip] வண்டலூர் பூங்காவிலிருந்து தப்பிய புலி பிடிபடும் நிகழ்வு தமிழ
-[skip] அமெரிக்க உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வாசகரைப் பாதி
-[skip] வெளிநாட்டுக் நிறுவனங்களின் உள்நாட்டு சட்டப்பிரிவு மற்றும் அம
-[skip] வெளிநாட்டுத் தகவல் (ஆஸ்திரேலியா) தமிழ்நாட்டு வாசகரைப் பாதிக்
-[skip] உலக அரசியல் — ஆனால் தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ்வ
-[skip] நைஜீரிய உள்நாட்டு அரசியல். தமிழ்நாடு அல்லது இந்திய வாசகரைப் 
-[skip] உலக அளவில் முக்கியமான செய்திக்கான தமிழ்நாட்டு/இந்திய வாசக வட
-[skip] லெபனான் உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக
-[திருத்தம்] திருப்பரங்குன்றம் தர்கா மனு, உச்ச நீதிமன → திருப்பரங்குன்றம் தர்கா மனு, உச்ச நீதிமன
-[hold] திருப்பரங்குன்றம் தர்கா மனு, உச்ச நீதிமன்றம் டிசம்பர் 9-ல் விசாரணை
+[run] புதியவை 712 → நிகழ்வுகள் 643
+[triage] 643 → 80 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[skip] IISER கொல்கத்தா மற்றும் RCB ஃபரிதாபாத் ஆகியவை தமிழ்நாட்டில் 
+[skip] வெளிநாட்டுச் சுகாதாரக் கட்டுரை — தமிழ்நாட்டு வாசகரின் உடனடித
+[skip] வெளிநாட்டு ஊடக நிறுவனத்தின் வணிக பரிவர்த்தனை — தமிழ்நாடு/இந்
+[skip] வெளிநாட்டுப் கிரிக்கெட் லீگ் (Australian Big Bash League) நி
+[skip] இது 1983ஆம் ஆண்டு நடந்த சம்பவம் பற்றிய பழைய காப்பக கட்டுரை; 
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChqFjZd6PbuKqJfpZ7sPU'}
+[skip] மூலத்தில் உள்ள தகவல் முரண்பாடானது மற்றும் உண்மைக்குப் பொருந்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChqFnVYMxSVnkBQkX6jPT'}
+[skip] மூலத்தில் ஒரு தலைப்பு வரி மற்றும் 't37 tiger' என்ற குறிப்பு 
+[tts-edge] c097059fedcd: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] வண்டலூர் பூங்கா டிசம்பர் 9 அன்றும் மூடல், புலியைப் பிடிக்கும் பணி தீவிரம்
+[திருத்தம்] ஸ்ரீமுஷ்ணம் வெடிவிபத்து பலியானோர் குடும் → ஸ்ரீமுஷ்ணம் வெடிவிபத்து: பலியானோர் குடும
+[tts-edge] 99b4cad35345: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[hold] ஸ்ரீமுஷ்ணம் வெடிவிபத்து: பலியானோர் குடும்பத்துக்குத் தலா ₹4 லட்சம் நிதியுதவி
+[skip] வெளிநாட்டுத் தகவல்தீர்வு சம்பந்தமான செய்திமற்றும் தமிழ்நாட்ட
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது — எந்த மையம், எங்கே, எப்போத
+[publish] எல்லை நிர்ணய மசோதாவுக்கு எதிராக சட்டப் போராட்டம் நடத்த விசிக முடிவு
+[image] களஞ்சியம் (2 சொல்): திருவண்ணாமலையில் TNSTC பேருந்து கவ
+[publish] திருவண்ணாமலையில் TNSTC பேருந்து கவிழ்ந்து பலருக்குக் காயம்
+[publish] அரசியலமைப்புத் திருத்த மசோதா ஒப்புதலுக்கு சட்டமன்றம் கூட்ட பழனிசாமி கோரிக்கை
+[publish] விஸ்வநாதன், வேலுமணி அதிமுக பொறுப்புகளில் இருந்து நீக்கம்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் முழு விவரங்கள் 
+[publish] நிபா வைரஸ் தொற்று பரவல் குறித்து பொது சுகாதாரத் துறை எச்சரிக்கை
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[filler] health கட்டுரை
-[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11611 · சென்செக்ஸ் 84539
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChqGQkXGE1APGFySxhdEs'}
+[திருத்தம்] தேனி சிறையில் கைதிகள் தாக்கப்பட்ட வழக்கு → தேனி சிறையில் கைதிகள் தாக்கப்பட்ட வழக்கு
+[publish] தேனி சிறையில் கைதிகள் தாக்கப்பட்ட வழக்கு: சென்னை உயர்நீதிமன்றம் கேள்வி
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; வழக்கு விவரங்கள், மாவட்டம்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, வழக்கின் விவரம், பின்னணி, 
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChqGdhcWDRytHbVFNaFQf'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChqGgcktY4Qhxo1v9sFEx'}
+[skip] மூலத்தில் தலைப்பு மட்டும் உள்ளது, முழு செய்தி விவரம் இல்லை —
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத் தகவல் மிகக் குறைவு - தலைப்பு மட்டுமே உள்ளது, யார் மீது
+[brief] காலை brief தயார்
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: தேனி சிறை தாக்குதல் வழக்கில் நீதிமன்றம் என்ன கேட்கிறது?
+[comic] கதை: யானை மீது வரும் பேரரசு பலம்
+[comic] பலகை 1 தயார்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.97) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.90) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2 தயார்
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2026-12-09.png · நாள் 91
+[rasi] ராசிபலன் தயார்
+[market] தங்கம் 22K ₹11524 · சென்செக்ஸ் 84539
 [weather] புதுப்பிக்கப்பட்டது
-[image] 1 குறியீட்டுப் படங்கள் சேர்க்கப்பட்டன
-[done] feed 300 · pending 1 · எழுதியவை 9
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
+  warnings.warn(message, FutureWarning)
+[push] 0 அறிவிப்புகள்
+[done] feed 300 · pending 1 · எழுதியவை 8
