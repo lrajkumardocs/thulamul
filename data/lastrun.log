@@ -1,22 +1,21 @@
-[expire] 7bc1202369f3
-[fetch] RBI: 7 புதியவை
+[fetch] RBI: 10 புதியவை
 [fetch] ET Markets: 30 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 21 புதியவை
+[fetch] The Hindu TN: 26 புதியவை
 [fetch] Dinamani TN: 30 புதியவை
 [fetch] BBC Tamil: 12 புதியவை
-[fetch] BBC World: 20 புதியவை
+[fetch] BBC World: 23 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 26 புதியவை
+[fetch] ESPNcricinfo: 27 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 21 புதியவை
-[fetch] Cinema Express: 27 புதியவை
+[fetch] The Hindu Cinema: 25 புதியவை
+[fetch] Cinema Express: 28 புதியவை
 [fetch] The Hindu Tech: 29 புதியவை
-[fetch] Wired: 27 புதியவை
+[fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))
-[fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 26 புதியவை
-[fetch] The Hindu Agriculture: 1 புதியவை
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 27 புதியவை
+[fetch] The Hindu Agriculture: 2 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
@@ -25,14 +24,14 @@
 [fetch] Times Health: 0 புதியவை
 [fetch] Dinamani Health: 0 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
-[fetch] ICAR: 0 புதியவை
+[fetch] ICAR: 1 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
+[fetch] Bar and Bench: 3 புதியவை
 [fetch] The Hindu Legal: 30 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
-[fetch] Dinamani Cinema: 27 புதியவை
+[fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 27 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
@@ -48,7 +47,7 @@
 [fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
-[fetch] Sportstar: 29 புதியவை
+[fetch] Sportstar: 30 புதியவை
 [fetch] Olympics India: பிழை HTTPSConnectionPool(host='olympics.com', port=443): Read timed out. (read timeout=20)
 [fetch] Hindu Tamil TN: 0 புதியவை
 [fetch] PIB Releases: 0 புதியவை
@@ -56,8 +55,8 @@
 [fetch] PIB Tamil Releases: 0 புதியவை
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
-[fetch] India Gov Announcements: பிழை HTTPSConnectionPool(host='www.india.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.india.gov.in', port=443) at 0x70ec06fdf8d0>, 'Connection to www.india.gov.in timed out. (connect timeout=10)'))
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x70ec070c7950>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] India Gov Announcements: பிழை HTTPSConnectionPool(host='www.india.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.india.gov.in', port=443) at 0x74bbf4503550>, 'Connection to www.india.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x74bbf4632010>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 30 புதியவை
 [fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
@@ -66,71 +65,69 @@
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 23 புதியவை
+[fetch] TN Police News: 28 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 728 → நிகழ்வுகள் 672
-[triage] 672 → 58 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: AIIMS மதுரையில் ஏழு பணியிடங்களுக்க
-[tts-edge] 8ff4b52b9e8f: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] AIIMS மதுரையில் ஏழு பணியிடங்களுக்கு விண்ணப்பிக்க வாய்ப்பு
-[skip] மகாராஷ்ட்ர மாநிலத்தின் உள்ளூர் கல்வித் திட்டம். தமிழ்நாட்டு 
-[skip] வெளிநாட்டுத் திரையிலக்கியம் — தமிழ்நாட்டு/இந்திய வாசகரின் அன
-[skip] IPL தொடரின் பிரশাসன முடிவு; தமிழ்நாட்டுக்கு நேரடித் தொடர்பு 
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] தமிழ்நாட்டுச் செய்தி என்றாலும், 'world' என்று துறை குறிப்பு 
-[tts-edge] abbb69ea7941: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] எல்லை மறுவரையறை குறித்து திமுக விளக்கக் கூட்டங்கள் டிசம்பர் 12, 13
-[skip] அமெரிக்க உள்நாட்டு பொருளாதாரக் கொள்கை — தமிழ்நாட்டு/இந்திய வ
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChsNWN2JC56kWgqA6upBZ'}
-[skip] உலக நிகழ்வு — உக்ரேன்-ரஷ்ய போர் தமிழ்நாட்டு வாசகரின் அன்றாட 
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChsNZcXm67Vn7dEyaPPUH'}
-[skip] மூலத்தில் ஒரே ஒரு வரி மட்டுமே உள்ளது; தேதி, இடம் விவரம், அதி
-[திருத்தம்] தொகுதி மறுசீரமைப்புக்குப் பின் தமிழக அமை → தொகுதி மறுசீரமைப்புக்குப் பிறகு தமிழக அம
-[image] களஞ்சியம் (2 சொல்): தொகுதி மறுசீரமைப்புக்குப் பிறகு தம
-[publish] தொகுதி மறுசீரமைப்புக்குப் பிறகு தமிழக அமைச்சர் எண்ணிக்கை 52-ஆக உயரலாம்
-[skip] மூலத்தில் தலைப்பு மற்றும் 'T37 tiger' என்ற குறிப்பு மட்டுமே 
-[skip] தமிழ்நாட்டு செய்தி அல்ல — மதுரை திருப்பரங்குன்றம் (தமிழ்நாட்
-[தரம்] மூலத்தில் இல்லாத எண்: 48 → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): காணி புயல்: இலங்கைக்கு மழை, தென் த
-[publish] காணி புயல்: இலங்கைக்கு மழை, தென் தமிழகத்துக்கு எச்சரிக்கை
-[skip] world செய்திக் கூறுக்கு பொருந்தாது — தமிழ்நாட்டு/இந்திய வாசக
-[skip] வெளிநாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
-[skip] மூலத்தில் குறிப்பிட்ட எண்கள், தேதி, இடம் அல்லது மேற்கோள்கள் 
-[skip] வெளிநாட்டுத் தயாரிப்பு நிறுவனத்தின் உள்நாட்டு சட்ட வழக்கு. ச
-[திருத்தம்] போதைப்பொருள் கும்பல்களை முறியடிக்க நடவடி → போதைப்பொருள் கும்பல்களை முறியடிக்க ஏএன்ட
+[run] புதியவை 762 → நிகழ்வுகள் 704
+[triage] 704 → 75 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChtZmJdc6dFmhPpEBuEY9'}
+[skip] TISS (மும்பை) மற்றும் NIT கோழிக்கோடு (கேரளா) ஆகியவற்றின் வேல
+[skip] வெளிநாட்டுத் தொலைநோக்குக் ஆய்வு — தமிழ்நாட்டு/இந்திய வாசகரின
 [தரம்] தமிழ் அல்லாத எழுத்து: এ → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): போதைப்பொருள் கும்பல்களை முறியடிக்க
-[publish] போதைப்பொருள் கும்பல்களை முறியடிக்க ஏஎன்டிஎஃப் பிரிவுகள் உதவும்: தலைமை இயக்குநர் அறிவிப்பு
-[skip] வெளிநாட்டு நாட்டு (எஸ்டோனியா) உள் பாதுகாப்புக் கருத்து. தமிழ
-[image] களஞ்சியம் (3 சொல்): விளாத்திகுளம் திமுக எம்எல்ஏ மார்க்
-[publish] விளாத்திகுளம் திமுக எம்எல்ஏ மார்க்கண்டேயன் மீது அச்சுறுத்தல் வழக்கு பதிவு
-[skip] 
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, சம்பவம் குறித்த விவரங்கள் 
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChsP7dgrSC9s74fymGx5M'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChsPB7LbC1KkTHqMCLTAb'}
+[tts-edge] 0e1d1886ee4e: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] ஐஎஃப்எஃப்கே 2026: முதல் படம் இயக்கும் நைனன் அன்டோ
+[skip] வெளிநாட்டுத் திரிகோணத் தொடர் — தமிழ்நாட்டு/இந்திய வாசகரக்கான
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChsPHpmP5m8HX1gwbDU6R'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChsPMHJeX67MAUWH4RgvM'}
-[திருத்தம்] மின்கட்டண உயர்வு சில பிரிவுகளுக்கு ஒத்தி → மின்கட்டண உயர்வு குறிப்பிட்ட பிரிவுகளுக்
-[publish] மின்கட்டண உயர்வு குறிப்பிட்ட பிரிவுகளுக்கு ஒத்திவைப்பு: வருவாய் இழப்பை அரசே ஈடுகட்ட மனு
-[brief] காலை brief தயார்
-[jobs] தொகுப்பு 12
-[cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: தொகுதிகள் எண்ணிக்கை மாறும்போது தமிழகத்துக்கு என்ன ஆகும்?
-[comic] கதை: யானை மேல் வரும் பிரதாபம்
+[திருத்தம்] திருப்பரங்குன்றம் உரூஸ் விழாவுக்கு உச்ச  → திருப்பரங்குன்றம் உரூஸ் விழாவுக்கு உச்ச 
+[tts-edge] 2b9e6fc48e3f: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] திருப்பரங்குன்றம் உரூஸ் விழாவுக்கு உச்ச நீதிமன்றம் அனுமதி, சர்ச்சைக்குரிய இடத்தில் கொடியேற்றத்துக்குத் தடை
+[image] களஞ்சியம் (2 சொல்): சுலூர் சிறுமி கொலை வழக்கு: ஒருவருக
+[publish] சுலூர் சிறுமி கொலை வழக்கு: ஒருவருக்கு மரண தண்டனை, இன்னொருவருக்கு ஆயுள் தண்டனை
+[திருத்தம்] திருப்பரங்குன்றம் தர்காவில் ஊர்ஸ் திருவி → திருப்பரங்குன்றம் தர்காவில் ஊர்ஸ் திருவி
+[hold] திருப்பரங்குன்றம் தர்காவில் ஊர்ஸ் திருவிழாவுக்கு உச்ச நீதிமன்றம் அனுமதி; தர்கா வளாகத்திற்கு வெளியே கொடி ஏற்றுவதற்குத் தடை
+[skip] சிறார் பாலியல் வழக்கு என்பதால் பெயர்கள் குறிப்பிட தடை உள்ளது
+[skip] மூலத்தில் தலைப்பு மற்றும் சிபிஐ என்ற குறிப்பு மட்டுமே உள்ளது
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; இடம், தேதி, பின்னணி விவரங்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியை உருவாக்கப் போதுமா
+[skip] வட இந்தியாக் கோயில் சர்ச்சை — தமிழ்நாட்டுக்கு அரசியல் முக்கி
+[skip] வட இந்தியச் சரிதிர மதக் நிகழ்வு — தமிழ்நாட்டு வாசகரின் அன்றா
+[skip] தமிழ்நாட்டுச் செய்தி — world என்ற தவறான வகை குறிக்கப்பட்டுள்
+[skip] நைஜீரியாவின் உள்நாட்டு சுরக்ষைச் சம்பவம். தமிழ்நாடு/இந்தியா 
+[skip] வெளிநாட்டுத் உள்நாட்டு குற்றச் செய்தி — ஈக்வேடரின் உள்ளூர் க
+[skip] கொலம்பியா — தென்அமெரிக்கா நாட்டின் உள்நாட்டு சம்பவம். தமிழ்ந
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChtaK7p81t3JLNgqssd4N'}
+[publish] வண்டலூர் தப்பிய புலி ஆறாம் நாளில் காட்டுக்குள் கண்டுபிடிப்பு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChtaRUw3AGvyAcARvsj5P'}
+[skip] மூலத்தில் உறுதியற்ற, சரிபார்க்க முடியாத தகவல் - 'முதல்வர் வி
+[image] களஞ்சியம் (2 சொல்): சூலூர் சிறுமி வழக்கில் குற்றவாளிகள
+[publish] சூலூர் சிறுமி வழக்கில் குற்றவாளிகளுக்கு மரண தண்டனை
+[skip] மூலத்தில் ஒரே தலைப்பு வரி மட்டுமே உள்ளது; வழக்கின் பின்னணி, 
+[skip] மூலத்தில் தலைப்பைத் தவிர வேறு எந்தத் தகவலும் இல்லை - வழக்கின
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; வழக்கு விவரம், இடம், தேதி,
+[skip] மூலத்தில் தலைப்பு மட்டுமே கிடைத்துள்ளது; வழக்கின் விவரங்கள்,
+[publish] புதுச்சேரி பல்கலைக்கழக வளாகத்தில் சிறுமி கொலை, மாணவர்கள் போராட்டம்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியை விரிவாக்க போதுமான
+[publish] பங்குதாரர் ஒப்புதலுக்குப் பின் 180 நாட்களில் பட்டியலிட டாடா சன்ஸ் உறுதி
+[skip] தமிழ்நாட்டு செய்தி — world என்று குறிப்பிட்டாலும் இது சென்னை
+[தரம்] தமிழ் அல்லாத எழுத்து: भव → ஒரு திருத்தம்
+[publish] வண்டலூர் புலி தேடுதல் ஆறாம் நாளுக்கும் தொடர்கிறது
+[comic] கதை: மீண்டும் தடுத்த காவலர்
 [comic] பலகை 1 தயார்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.89) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.95) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.96) — மீண்டும் வரைகிறேன்
 [comic] பலகை 2 தயார்
+[comic] பலகை 3: பலகை 2-ஐப் போலவே உள்ளது (0.85) — மீண்டும் வரைகிறேன்
+[comic] பலகை 3: பலகை 2-ஐப் போலவே உள்ளது (0.95) — மீண்டும் வரைகிறேன்
 [comic] பலகை 3 தயார்
 [comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-10.png · நாள் 92
+[comic] பக்கம் தயார்: 2026-12-11.png · நாள் 93
 [rasi] ராசிபலன் தயார்
-[தரம்] பழையவை: 0 திருத்தம், 1 நீக்கம்
-[market] தங்கம் 22K ₹11589 · சென்செக்ஸ் 84670
+[market] தங்கம் 22K ₹11407 · சென்செக்ஸ் 83968
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 0 · எழுதியவை 7
+[done] feed 300 · pending 1 · எழுதியவை 9

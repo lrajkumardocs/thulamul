@@ -1,5 +1,195 @@
 [
  {
+  "headline": "புதுச்சேரி பல்கலைக்கழக வளாகத்தில் சிறுமி கொலை, மாணவர்கள் போராட்டம்",
+  "lines": [
+   "புதுச்சேரி பல்கலைக்கழக வளாகத்தில் சிறுமி ஒருவர் கொலை செய்யப்பட்ட சம்பவம் பரபரப்பை ஏற்படுத்தியுள்ளது.",
+   "பதினேழு வயது சிறுவன் ஒருவரிடம் காவல் துறை விசாரணை நடத்தி வருகிறது.",
+   "சம்பவத்தைக் கண்டித்து பல்கலைக்கழக மாணவர்கள் போராட்டத்தில் ஈடுபட்டனர்.",
+   "வளாகத்தில் பாதுகாப்பு வலுப்படுத்த வேண்டும் என மாணவர்கள் கோரிக்கை வைத்துள்ளனர்.",
+   "வழக்கு தொடர்பாக காவல் துறை மேலும் விசாரணை நடத்தி வருகிறது."
+  ],
+  "closing": "சிறார் தொடர்பான வழக்காக இருப்பதால் பாதிக்கப்பட்டவர் மற்றும் குற்றம் சாட்டப்பட்டவர் விவரங்கள் வெளியிடப்படவில்லை.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "புதுச்சேரி பல்கலைக்கழகம்",
+   "மாணவர்கள்",
+   "காவல்துறை",
+   "புதுச்சேரி"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "Girl murdered on Pondicherry University campus, students protest",
+   "lines": [
+    "A young girl was murdered on the Pondicherry University campus, causing widespread concern.",
+    "Police are questioning a seventeen year old boy in connection with the case.",
+    "University students staged a protest condemning the incident.",
+    "Students have demanded that campus security be strengthened.",
+    "Police are continuing further investigation into the case."
+   ],
+   "closing": "As it involves a minor, details of the victim and the accused have not been released."
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "Pondicherry University",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "86579d59cffa",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-11T00:45+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/10/murder-of-a-young-girl-on-the-pondicherry-university-campus-students-protest"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/en/d/d0/Pondy_Univ_logo1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · Pondicherry University",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Pondicherry_University",
+   "symbolic": false
+  },
+  "audio": "data/audio/86579d59cffa.mp3",
+  "created_ts": 1796930161.36312,
+  "status": "published"
+ },
+ {
+  "headline": "சூலூர் சிறுமி வழக்கில் குற்றவாளிகளுக்கு மரண தண்டனை",
+  "lines": [
+   "சூலூர் பகுதியில் சிறுமி மீது நடத்தப்பட்ட வன்கொடுமை வழக்கில் நீதிமன்றம் தீர்ப்பு வழங்கியுள்ளது.",
+   "இந்த வழக்கில் குற்றம் சாதிக்கப்பட்டவர்களுக்கு நீதிமன்றம் மரண தண்டனை விதித்துள்ளது.",
+   "தீர்ப்புக்கு எதிராக மேல்முறையீடு செய்யப்படுமா என்பது குறித்து தற்போது கேள்வி எழுந்துள்ளது.",
+   "வழக்கில் பாதிக்கப்பட்டவருக்கு இலவச சட்ட உதவி மையம் மூலம் உதவி வழங்கப்பட்டதாகத் தெரிகிறது.",
+   "வழக்கு தொடர்பான முழு விவரங்களும் இன்னும் அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை."
+  ],
+  "closing": "இந்தத் தீர்ப்புக்கு எதிராக மேல்முறையீடு தாக்கல் செய்யப்படுமா என்பது கவனிக்கப்பட வேண்டியது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "தினமணி",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "சூலூர்",
+   "நீதிமன்றம்",
+   "இலவச சட்ட உதவி மையம்"
+  ],
+  "confidence": 0.3,
+  "en": {
+   "headline": "Death penalty for convicts in Sulur minor girl case",
+   "lines": [
+    "A court has delivered its verdict in the case involving assault on a minor girl in the Sulur area.",
+    "The court has awarded the death penalty to those convicted in the case.",
+    "Questions have arisen over whether an appeal will be filed against the verdict.",
+    "It is learnt that the victim was provided assistance through a free legal aid centre.",
+    "Complete official details regarding the case are yet to be released."
+   ],
+   "closing": "Whether an appeal will be filed against this verdict remains to be seen."
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "64b706cdfd48",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-11T00:43+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/10/death-sentence-sulur-girl-case-file-an-appeal"
+  ],
+  "image": {
+   "url": "data/bank/crime15.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/64b706cdfd48.mp3",
+  "created_ts": 1796930034.2893739,
+  "status": "published"
+ },
+ {
+  "headline": "சுலூர் சிறுமி கொலை வழக்கு: ஒருவருக்கு மரண தண்டனை, இன்னொருவருக்கு ஆயுள் தண்டனை",
+  "lines": [
+   "கோயம்புத்தூர் மாவட்டம் சுலூர் அருகே இந்த ஆண்டு மே மாதம் நடந்த பத்து வயது சிறுமி கடத்தல், பாலியல் வன்கொடுமை மற்றும் கொலை வழக்கில் நீதிமன்றம் தீர்ப்பு வழங்கியது.",
+   "வழக்கில் குற்றம் சாட்டப்பட்ட ஒருவருக்கு நீதிமன்றம் மரண தண்டனை விதித்தது; இன்னொருவருக்கு ஆயுள் தண்டனை வழங்கப்பட்டது.",
+   "சிறுமியைக் கடத்தி, பாலியல் வன்கொடுமை செய்து கொலை செய்ததாக இருவர் மீது வழக்கு பதிவு செய்யப்பட்டிருந்தது.",
+   "இந்தச் சம்பவம் நடந்தபோது சுலூர் பகுதியில் பெரும் அதிர்வு ஏற்பட்டிருந்தது.",
+   "தீர்ப்புக்கு எதிராக மேல்முறையீடு செய்யப்படுமா என்பது தொடர்பாக அடுத்த நடவடிக்கைகள் எதிர்பார்க்கப்படுகின்றன."
+  ],
+  "closing": "இந்த வழக்கு, இந்த ஆண்டு மே மாதம் சுலூர் அருகே நடந்த பத்து வயது சிறுமியின் கடத்தல், பாலியல் வன்கொடுமை மற்றும் கொலை சம்பவம் தொடர்பானது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "சுலூர்",
+   "கோயம்புத்தூர்",
+   "நீதிமன்றம்",
+   "மரண தண்டனை",
+   "ஆயுள் தண்டனை"
+  ],
+  "confidence": 0.7,
+  "en": {
+   "headline": "Sulur girl murder case: One convict gets death penalty, other life term",
+   "lines": [
+    "A court delivered its verdict in the abduction and murder case of a ten-year-old girl near Sulur in Coimbatore district, which occurred in May this year.",
+    "The court sentenced one of the convicts to death, while the other was awarded life imprisonment.",
+    "Both accused had been booked for abducting the girl, sexually assaulting her, and murdering her.",
+    "The incident had caused widespread shock in the Sulur area when it occurred.",
+    "Further steps regarding a possible appeal against the verdict are expected next."
+   ],
+   "closing": "The case relates to the abduction and murder of the ten-year-old girl near Sulur that took place in May this year."
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாவட்டம்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "4f1c049cb5ee",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-11T00:37+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/sulur-sexual-assault-and-murder-case-coimbatore-pocso-court-awards-death-sentence-to-one-convict-accomplice-gets-life-term/article71799046.ece"
+  ],
+  "image": {
+   "url": "data/bank/crime01.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/4f1c049cb5ee.mp3",
+  "created_ts": 1796929648.2689886,
+  "status": "published"
+ },
+ {
   "headline": "விளாத்திகுளம் திமுக எம்எல்ஏ மார்க்கண்டேயன் மீது அச்சுறுத்தல் வழக்கு பதிவு",
   "lines": [
    "விளாத்திகுளம் திமுக சட்டமன்ற உறுப்பினர் மார்க்கண்டேயன் மீது அச்சுறுத்தல் வழக்கு பதிவு செய்யப்பட்டுள்ளது.",
@@ -1628,70 +1818,6 @@
   },
   "audio": "data/audio/a6b3d73b7a23.mp3",
   "created_ts": 1795660869.3603842,
-  "status": "published"
- },
- {
-  "headline": "குடும்பப் பிரச்சினையில் மனைவியைக் கொலை செய்த கணவர் கைது",
-  "lines": [
-   "தமிழ்நாட்டில் குடும்பப் பிரச்சினை காரணமாக ஒரு நபர் தனது மனைவியைக் கொலை செய்ததாகக் கூறப்படுகிறது.",
-   "சம்பவம் தொடர்பாக காவல்துறையினர் குற்றம் சாட்டப்பட்ட கணவரைக் கைது செய்துள்ளனர்.",
-   "இந்தச் சம்பவம் குறித்த முழு விவரங்கள் இதுவரை அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை.",
-   "காவல்துறையினர் வழக்குப் பதிவு செய்து விசாரணையைத் தொடங்கியுள்ளனர்.",
-   "விசாரணை முடிந்த பிறகு கூடுதல் தகவல்கள் வெளியாகும் என எதிர்பார்க்கப்படுகிறது."
-  ],
-  "closing": "இந்தச் சம்பவம் தொடர்பான கூடுதல் விவரங்கள் இதுவரை அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "The Hindu TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "crime",
-  "entities": [
-   "தமிழ்நாடு",
-   "காவல்துறை",
-   "கணவர்",
-   "மனைவி"
-  ],
-  "confidence": 0.3,
-  "en": {
-   "headline": "Man arrested for killing wife over family dispute in Tamil Nadu",
-   "lines": [
-    "A man in Tamil Nadu allegedly killed his wife following a family dispute.",
-    "Police have arrested the accused husband in connection with the incident.",
-    "Full details of the incident have not yet been officially released.",
-    "Police have registered a case and begun their investigation.",
-    "Further details are expected to emerge once the investigation is complete."
-   ],
-   "closing": "Further official details about the incident have not yet been released."
-  },
-  "front_cat": "crime_major",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": false,
-  "affected": "ஊர்",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "1b3dd42ef911",
-  "topic_ta": "சட்டம் ஒழுங்கு",
-  "published_at": "2026-11-26T01:20+05:30",
-  "links": [
-   "https://www.thehindu.com/news/national/tamil-nadu/man-arrested-for-murdering-his-wife-over-family-dispute/article71742418.ece"
-  ],
-  "image": {
-   "url": "data/bank/crime01.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/1b3dd42ef911.mp3",
-  "created_ts": 1795636248.257201,
   "status": "published"
  }
 ]

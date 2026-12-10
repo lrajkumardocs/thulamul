@@ -1,5 +1,88 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "மீண்டும் தடுத்த காவலர்",
+  "book": 1,
+  "book_ta": "புது வெள்ளம்",
+  "arc": "தஞ்சைக் கோட்டைக்குள்",
+  "day": 93,
+  "file": "data/comic/2026-12-11.png",
+  "summary": "காவலர் மீண்டும் வந்தியத்தேவனை வினவி, அவனை பழுவூர் மாளிகைக்கு அழைத்துச் செல்ல முடிவெடுத்தனர்.",
+  "next_hint": "அவனை எங்கே அழைத்துச் செல்கிறார்கள்?",
+  "hidden": false,
+  "script": {
+   "title_ta": "மீண்டும் தடுத்த காவலர்",
+   "panels": [
+    {
+     "scene_en": "extreme wide shot of a bustling fort courtyard in Thanjavur, soldiers marching near an elephant procession in the background, Vandiyathevan (as in reference image) and Azhwarkadiyan (as in reference image) walking through the crowd, a group of armed guards approaching them with purpose, tension rising, daytime, low angle from ground level showing the crowd's scale",
+     "characters": [
+      "vandiyathevan",
+      "azhwarkadiyan"
+     ],
+     "caption_ta": "காவலர் குழு திரும்பவும் நெருங்கியது",
+     "bubbles": []
+    },
+    {
+     "scene_en": "wide shot inside the fort courtyard, a stern guard captain standing directly in front of Vandiyathevan (as in reference image), pointing a spear slightly, Azhwarkadiyan (as in reference image) standing beside watching with a calm expression, crowd visible in background, daytime, eye-level angle from the side",
+     "characters": [
+      "vandiyathevan",
+      "azhwarkadiyan"
+     ],
+     "caption_ta": "காவலன் கேள்வி எழுப்பினான்",
+     "bubbles": [
+      {
+       "speaker": "காவலன்",
+       "side": "L",
+       "text_ta": "யார் நீ? ஏன் இங்கு வந்தாய்?"
+      },
+      {
+       "speaker": "vandiyathevan",
+       "side": "R",
+       "text_ta": "சக்கரவர்த்திக்கு ஓலை கொண்டு வந்தேன்."
+      }
+     ]
+    },
+    {
+     "scene_en": "medium shot focusing on the guard captain's suspicious face close to Vandiyathevan (as in reference image), Azhwarkadiyan (as in reference image) stepping forward slightly with a sly smile, other guards flanking from the side, daytime, shoulder-level angle emphasizing confrontation",
+     "characters": [
+      "vandiyathevan",
+      "azhwarkadiyan"
+     ],
+     "caption_ta": "சந்தேகம் மேலோங்கியது",
+     "bubbles": [
+      {
+       "speaker": "காவலன்",
+       "side": "L",
+       "text_ta": "மோதிரம் மட்டும் போதாது, ஆதாரம் காட்டு!"
+      },
+      {
+       "speaker": "azhwarkadiyan",
+       "side": "R",
+       "text_ta": "இவன் என் தோழன், நான் உறுதி தருகிறேன்."
+      }
+     ]
+    },
+    {
+     "scene_en": "extreme close-up on the guard captain's narrowing eyes and hand gripping his sword hilt, faint reflection of Vandiyathevan (as in reference image) visible in the background slightly blurred, tense atmosphere, daytime, low angle from below emphasizing threat",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "காவலன் முடிவெடுத்தான்",
+     "bubbles": [
+      {
+       "speaker": "காவலன்",
+       "side": "L",
+       "text_ta": "என்னுடன் வா, மாளிகைக்கு அழைத்துச் செல்கிறேன்!"
+      }
+     ]
+    }
+   ],
+   "summary_ta": "காவலர் மீண்டும் வந்தியத்தேவனை வினவி, அவனை பழுவூர் மாளிகைக்கு அழைத்துச் செல்ல முடிவெடுத்தனர்.",
+   "tomorrow_ta": "அவனை எங்கே அழைத்துச் செல்கிறார்கள்?",
+   "story_so_far_ta": "கடம்பூர் சூழ்ச்சியைக் கண்ட வந்தியத்தேவன் நந்தினியின் மோதிரத்துடன் தஞ்சைக் கோட்டைக்குள் நுழைந்தான். ஆழ்வார்க்கடியான் தோழனானான். காவல் தலைவன் மோதிரம் கண்டு பழுவூர் மாளிகைக்கு செய்தி அனுப்பினான். வாயில் திறக்கப்பட்டு உள்ளே நுழைந்த வந்தியத்தேவன் பரபரப்பைக் கண்டான்; யானை மீது வரும் பெரிய பழுவேட்டரையரின் கம்பீரத்தைக் கண்டு வியந்தான். இப்போது காவலர் குழு மீண்டும் அவனை நிறுத்தி, வருகையின் காரணத்தை கடுமையாக வினவினர். ஆழ்வார்க்கடியான் சாதுரியமாக தலையிட்டு உறுதியளித்தும், காவல் தலைவன் சந்தேகம் தீராமல், வந்தியத்தேவனை தன்னுடன் அழைத்துச் செல்ல முடிவெடுத்தான். இது பழுவூர் மாளிகை நோக்கிய அவனது பயணத்தின் தொடக்கமாக அமையப்போகிறது."
+  }
+ },
+ {
   "date": "2026-12-10",
   "title": "யானை மேல் வரும் பிரதாபம்",
   "book": 1,
