@@ -1,20 +1,21 @@
-[fetch] RBI: 10 புதியவை
+[expire] d34473599beb
+[fetch] RBI: 9 புதியவை
 [fetch] ET Markets: 30 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 25 புதியவை
+[fetch] The Hindu TN: 19 புதியவை
 [fetch] Dinamani TN: 30 புதியவை
-[fetch] BBC Tamil: 10 புதியவை
-[fetch] BBC World: 24 புதியவை
+[fetch] BBC Tamil: 12 புதியவை
+[fetch] BBC World: 21 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
 [fetch] ESPNcricinfo: 27 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 27 புதியவை
+[fetch] The Hindu Cinema: 28 புதியவை
 [fetch] Cinema Express: 30 புதியவை
-[fetch] The Hindu Tech: 28 புதியவை
-[fetch] Wired: 30 புதியவை
+[fetch] The Hindu Tech: 18 புதியவை
+[fetch] Wired: 28 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))
-[fetch] The Hindu Faith: 3 புதியவை
-[fetch] The Hindu Health: 24 புதியவை
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 17 புதியவை
 [fetch] The Hindu Agriculture: 1 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
@@ -28,15 +29,15 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
-[fetch] The Hindu Legal: 28 புதியவை
+[fetch] Bar and Bench: 1 புதியவை
+[fetch] The Hindu Legal: 30 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
-[fetch] Dinamani Cinema: 28 புதியவை
+[fetch] Dinamani Cinema: 25 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 28 புதியவை
+[fetch] The Hindu National: 30 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
@@ -56,8 +57,8 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x795bf2333fd0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 28 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x71419f20d310>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 30 புதியவை
 [fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
@@ -67,65 +68,43 @@
 [fetch] Dinamani Crime: 0 புதியவை
 [fetch] TN Police News: 26 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 752 → நிகழ்வுகள் 694
-[triage] 694 → 71 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[skip] TIFR ஹைதராபாத் மற்றும் IIIT கோட்டா ஆகியவை தமிழ்நாட்டில் அமைய
-[skip] தெலங்கானாவில் நிபா வைரஸ் சம்பவம்; ஹரியாணாவில் எச்சரிக்கை மட்
-[tts-edge] b27e6db65a73: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] கலைஞர் கலக்கமுற்றவர்களைத் தேற்ற வேண்டும்: மணிகண்டன்
-[skip] வெளிநாட்டுத் தொடர் — ইংল্যান্ড vs தென்னாப்பிரிக்கா களப் பயிற
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chw5vGiWfteFvpsyru5e6'}
-[image] களஞ்சியம் (2 சொல்): ஆரணி அருகே ஆட்டோ மோதி இருசக்கர வாக
-[tts-edge] 2a29d0006578: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] ஆரணி அருகே ஆட்டோ மோதி இருசக்கர வாகன ஓட்டிகள் பலி
-[skip] உலக செய்தி என்றாலும் தமிழ்நாட்டு வாசகர்களை நேரடியாகப் பாதிக்
-[skip] மூலத்தில் தேதி இல்லை, ஒரே தரப்புக் கூற்று மட்டும் உள்ளது, மற
-[தரம்] தமிழ் அல்லாத எழுத்து: दु्ধযাু → ஒரு திருத்தம்
-[publish] இந்தோனீஷியாவில் போலி செய்தியால் 64 பேர் பலி
+[run] புதியவை 728 → நிகழ்வுகள் 658
+[triage] 658 → 67 | காலி: tn:5, india:4, govt:4, economy:3, health:3
+[தரம்] தமிழ் அல்லாத எழுத்து: য় → ஒரு திருத்தம்
+[tts-edge] cd316d4e88c8: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] கடுமையான உயர் இரத்த அழுத்தத்திற்கு ஹார்மோன் காரணமாக இருக்கலாம்
+[skip] வெளிநாட்டுக் கிரிக்கெட் — இந்தியா-தென்னாப்பிரிக்கா இடைத்தேசி
+[tts-edge] 821ec4a863ab: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] செர்பியாவில் வெடிபொருள் ஆலை வெடிப்பு: 11 பேர் பலி, 1,600 பேர் காயம்
+[publish] செர்பியாவில் வெடிமருந்து தொழிற்சாலையில் வெடிவிபத்து; பலர் பலி
+[திருத்தம்] செர்பியா வெடிமருந்து தொழிற்சாலையில் வெடி → செர்பியா வெடிமருந்து தொழிற்சாலையில் வெடி
+[publish] செர்பியா வெடிமருந்து தொழிற்சாலையில் வெடிப்பு; பதினொரு பேர் பலி
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChxGvnjLFz6tSnCUQPWff'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChxGyaag5foaaNuXjfzaE'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChxH2tyngFmdfQhYwm4WB'}
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; சம்பவம், இடம், நேரம், குற்
+[திருத்தம்] 15 வயது மாணவிக்கு கூட்டுப் பாலியல் வன்கொ → 15 வயது மாணவிக்குக் கூட்டுப் பாலியல் வன்
+[image] களஞ்சியம் (2 சொல்): 15 வயது மாணவிக்குக் கூட்டுப் பாலிய
+[publish] 15 வயது மாணவிக்குக் கூட்டுப் பாலியல் வன்கொடுமை, மூவர் மீது போக்சோ வழக்கு
+[publish] திருவள்ளூர், விழுப்புரம் தேர்தல் மனுக்களை தள்ளுபடி செய்த சென்னை உயர்நீதிமன்றம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChxHFeKqsiUToZXaFr6Ni'}
+[skip] மூலத்தில் போதிய விவரங்கள் இல்லை - எந்த வழக்கு, எந்த நீதிமன்ற
+[image] களஞ்சியம் (2 சொல்): ஆதவ் அர்ஜுனா மீது கிரிமினல் புகார்
+[publish] ஆதவ் அர்ஜுனா மீது கிரிமினல் புகார்: ஆளுநர் அனுமதி கோரி அதிமுக மனு
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] புதுச்சேரி ஆட்சிப்பகுதி உத்திரப் பிரதேசம் (UT) — தமிழ்நாட்டு
-[image] களஞ்சியம் (3 சொல்): சமூக ஊடக அரட்டை காரணமாக இளம் பெண் 
-[publish] சமூக ஊடக அரட்டை காரணமாக இளம் பெண் கொலை, புதுக்கோட்டையில் இளைஞர் கைது
-[skip] உலக நிகழ்வு — உக்ரைன்-ரஷ்யா போர். தமிழ்நாட்டு வாசகரின் அன்றா
-[image] களஞ்சியம் (2 சொல்): ஈரோடு தீம்பம் மலைப்பாதையில் வேன் ப
-[publish] ஈரோடு தீம்பம் மலைப்பாதையில் வேன் பள்ளத்தில் விழுந்து ஒருவர் பலி, 13 பேர் காயம்
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] இந்தியா-பாங்களாதேশ் நீர்ப் பங்கீடு ஒப்பந்தம் — இது ஆங்கிலோ-ভ
-[skip] இது ஒரு வதந்தி/சரிபார்ப்பு தொடர்பான செய்தி - விஜய் நார்வே செ
-[skip] உலக நிகழ்வு — தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்விற்குச் சம்பந
-[publish] கிறிஸ்துமஸ், புத்தாண்டு போர்நிறுத்துக்கு ரஷ்யா, உக்ரைன் ஒப்புதல்
-[திருத்தம்] வந்தளூர் புலி வேட்டை உத்தரவு விளக்கம் செ → வந்தளூர் புலி: 'வேட்டை' என்ற சொல் சுட்டு
-[publish] வந்தளூர் புலி: 'வேட்டை' என்ற சொல் சுட்டுக் கொல்வதையே குறிக்காது — சென்னை உயர்நீதிமன்றத்தில் வனத்துறை தெரிவிப்பு
-[skip] இஸ்ரேல் உள்நாட்டு அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்ற
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chw6YC3UtHsKhT9kSXsWZ'}
-[publish] வண்டலூரில் மயக்க ஊசியிலிருந்து தப்பிய புலி வேட்டை தொடங்கலாம்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்திக்கு தேவையான விவரங்க
-[skip] தமிழ்நாட்டு செய்தி — world குறிப்புக்குப் பொருத்தமல்ல। topic
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chw6hBaCzz2MLT2fnvYue'}
-[skip] எரித்திரியா உள்நாட்டு இராணுவக் கொள்கைச் செய்தி — தமிழ்நாடு அ
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] வெளிநாட்டுப் பேரிடர் — மாலத்தீவு, இலங்கை. தமிழ்நாடு/இந்தியாவ
-[publish] வீரணம் ஏரி நீர் கோரி விவசாயிகள் மறியல் போராட்டம்
-[hold] குடும்பச் சொத்துப் பிரிவினை வழக்கு: சென்னை உயர்நீதிமன்றத்தில் வாதங்கள்
-[brief] காலை brief தயார்
-[jobs] தொகுப்பு 12
-[cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: வீரணம் ஏரி நீர் கோரி விவசாயிகள் மறியல், அதிகாரிகள் மவுனம்?
-[comic] கதை: பழுவூர் மாளிகை நோக்கி
-[comic] பலகை 1 தயார்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-12.png · நாள் 94
-[rasi] ராசிபலன் தயார்
-[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
-[market] தங்கம் 22K ₹11437 · சென்செக்ஸ் 84624
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChxHUkyZ9sSUf3m3d2hzD'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011ChxHYKcvwFd8MHmh2wAET'}
+[image] களஞ்சியம் (2 சொல்): தமிழ்நாட்டில் ஒரே வாரத்தில் 385 பு
+[publish] தமிழ்நாட்டில் ஒரே வாரத்தில் 385 புகார்கள் மீது நடவடிக்கை; 5 குழந்தைத் திருமணம் தடுப்பு
+[publish] மேகதாது உண்மை நோக்கம் வெளியானது என அன்புமணி ராமதாஸ் குற்றச்சாட்டு
+[hold] ஜெம் கிரானைட் வீரமணி வழக்கில் செயலற்ற காவல் அதிகாரிகள் ஏழு பேர் மீது வழக்கு
+[filler] economy கட்டுரை
+[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
+[market] தங்கம் 22K ₹11421 · சென்செக்ஸ் 84605
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] 1 அறிவிப்புகள்
-[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
+[push] 0 அறிவிப்புகள்
 [done] feed 300 · pending 1 · எழுதியவை 10
