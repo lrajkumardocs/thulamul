@@ -1,5 +1,92 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "நந்தினியின் முதல் சந்திப்பு",
+  "book": 1,
+  "book_ta": "புது வெள்ளம்",
+  "arc": "தஞ்சைக் கோட்டைக்குள்",
+  "day": 96,
+  "file": "data/comic/2026-12-14.png",
+  "summary": "பழுவூர் மாளிகையில் நந்தினியை முதன்முறையாக எதிர்கொண்டு வந்தியத்தேவன் அவளது பேச்சில் ஈர்க்கப்பட்டான்.",
+  "next_hint": "நந்தினியின் கண்கள் என்ன மாயம் செய்யும்?",
+  "hidden": false,
+  "script": {
+   "title_ta": "நந்தினியின் முதல் சந்திப்பு",
+   "panels": [
+    {
+     "scene_en": "wide shot of ornate inner chamber in Pazhuvoor mansion, carved pillars and silk curtains, a maid pulling aside a heavy curtain, vandiyathevan as in reference image standing at the doorway peering in with curiosity, dim lamplight, night",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "திரை விலகியது; உள்ளே யார் காத்திருக்கிறார்கள்?",
+     "bubbles": [
+      {
+       "speaker": "maid",
+       "side": "R",
+       "text_ta": "உள்ளே பழுவூர் இளையராணி காத்திருக்கிறார்!"
+      },
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "என்னையா அவர் சந்திக்க விரும்புகிறார்?"
+      }
+     ]
+    },
+    {
+     "scene_en": "medium shot inside the chamber, nandini as in reference image seated gracefully on a cushioned seat turning her head toward the door, vandiyathevan as in reference image stepping in with hesitant steps, warm lamp glow, night",
+     "characters": [
+      "vandiyathevan",
+      "nandini"
+     ],
+     "caption_ta": "",
+     "bubbles": [
+      {
+       "speaker": "nandini",
+       "side": "R",
+       "text_ta": "வருக, வல்லவரையன் வந்தியத்தேவரே!"
+      },
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "இவள் என் பெயரை எப்படி அறிந்தாள்?"
+      }
+     ]
+    },
+    {
+     "scene_en": "close-up on nandini's face as in reference image, a faint mysterious smile, eyes gleaming with curiosity, soft golden lamp light on her cheek, night",
+     "characters": [
+      "nandini"
+     ],
+     "caption_ta": "நந்தினி புன்னகையுடன் வினவுகிறாள்",
+     "bubbles": [
+      {
+       "speaker": "nandini",
+       "side": "R",
+       "text_ta": "காஞ்சியிலிருந்து வந்த ஓலையில் என்ன உள்ளது, கூறுவீரா?"
+      }
+     ]
+    },
+    {
+     "scene_en": "extreme close-up on vandiyathevan's face as in reference image, eyes wide and transfixed, a bead of sweat on his brow, flickering lamp reflected in his pupils, night",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "",
+     "bubbles": [
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "இவள் கண்களில் ஏதோ மாயம் இருக்கிறதே!"
+      }
+     ]
+    }
+   ],
+   "summary_ta": "பழுவூர் மாளிகையில் நந்தினியை முதன்முறையாக எதிர்கொண்டு வந்தியத்தேவன் அவளது பேச்சில் ஈர்க்கப்பட்டான்.",
+   "tomorrow_ta": "நந்தினியின் கண்கள் என்ன மாயம் செய்யும்?",
+   "story_so_far_ta": "கடம்பூர் சூழ்ச்சியைக் கண்ட வந்தியத்தேவன் நந்தினியின் மோதிரத்துடன் தஞ்சைக் கோட்டைக்குள் நுழைந்தான். காவலரை சாதுரியமாக சமாளித்து பழுவூர் மாளிகைக்கு அழைத்துச் செல்லப்பட்டான். மாளிகையின் ஆடம்பரத்தையும் சிற்பங்களையும் கண்டு வியந்த அவன், உள்ளறையை அடைந்தபோது திரை விலக, பழுவூர் இளையராணி நந்தினி காத்திருப்பதைக் கண்டான். அவள் அவனைப் பெயர் சொல்லி வரவேற்று, காஞ்சியிலிருந்து கொண்டு வந்த ஓலையின் விவரம் கேட்டாள். அவளது புன்னகையிலும் கண்களிலும் ஏதோ மாயம் இருப்பதாக உணர்ந்த வந்தியத்தேவன் தடுமாற்றமடைந்தான்."
+  }
+ },
+ {
   "date": "2026-12-13",
   "title": "பழுவூர் மாளிகையின் ஆடம்பரம்",
   "book": 1,
