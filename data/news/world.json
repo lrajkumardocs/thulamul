@@ -1,5 +1,137 @@
 [
  {
+  "headline": "சீனாவின் வடமேற்கில் நிலநடுக்கம், 61 பேர் பலி, மீட்புப் பணி தீவிரம்",
+  "lines": [
+   "சீனாவின் வடமேற்குப் பகுதியில் 5.8 ரிக்டர் அளவிலான நிலநடுக்கம் ஏற்பட்டதில் பெரும் சேதம் ஏற்பட்டுள்ளது.",
+   "இந்த நிலநடுக்கத்தில் 61 பேர் உயிரிழந்துள்ளனர், 121 பேர் காயமடைந்துள்ளனர்.",
+   "6,300-க்கும் மேற்பட்ட வீடுகள் இந்த நிலநடுக்கத்தால் சேதமடைந்துள்ளன.",
+   "கடும் குளிரில் இடிபாடுகளில் சிக்கியவர்களை மீட்கும் பணியில் மீட்புப் படையினர் ஈடுபட்டுள்ளனர்.",
+   "உயிர் பிழைத்தவர்களைக் கண்டறியும் முயற்சி தற்போது தொடர்ந்து நடைபெற்று வருகிறது."
+  ],
+  "closing": "கடும் குளிரில் மீட்புப் பணிகள் சவாலாக அமைந்துள்ளன.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "BBC Tamil",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "world",
+  "entities": [
+   "சீனா",
+   "நிலநடுக்கம்",
+   "மீட்புப் படையினர்",
+   "வீடுகள்"
+  ],
+  "confidence": 0.7,
+  "en": {
+   "headline": "Earthquake in northwest China kills 61, rescue efforts intensify",
+   "lines": [
+    "A 5.8 magnitude earthquake struck northwest China, causing widespread damage.",
+    "The earthquake has killed 61 people and injured 121 others.",
+    "More than 6,300 houses have been damaged by the earthquake.",
+    "Rescue teams are working in freezing cold conditions to find those trapped under debris.",
+    "Search operations to locate survivors are continuing at present."
+   ],
+   "closing": "The severe cold weather has posed a challenge to the ongoing rescue operations."
+  },
+  "id": "f5762738b122",
+  "flags": [
+   "single_source"
+  ],
+  "topic_ta": "உலகம்",
+  "published_at": "2026-12-14T16:46+05:30",
+  "links": [
+   "https://www.bbc.com/tamil/articles/cmrrg4eq4d7xo?at_medium=RSS&at_campaign=rss"
+  ],
+  "image": {
+   "url": "data/bank/world02.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/f5762738b122.mp3",
+  "created_ts": 1797246998.5186603,
+  "front_cat": "routine",
+  "image_query": "",
+  "person_en": "",
+  "wiki_subject": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
+  "headline": "சீனாவின் கான்சு பிராந்தியத்தில் நிலநடுக்கம்: 61 பேர் உயிரிழப்பு",
+  "lines": [
+   "சீனாவின் கான்சு பிராந்தியத்தில் ஏற்பட்ட நிலநடுக்கத்தில் 61 பேர் உயிரிழந்ததாகத் தெரிவிக்கப்பட்டுள்ளது.",
+   "நிலநடுக்கத்தால் பல கட்டிடங்களும் வீடுகளும் இடிந்து விழுந்துள்ளன, ஆயிரக்கணக்கான வீடுகள் சேதமடைந்துள்ளன.",
+   "உறைபனி வானிலையில் மீட்புப் பணிகள் தொடர்கின்றன என அதிகாரிகள் தெரிவித்துள்ளனர்.",
+   "இடிபாடுகளுக்கு அடியில் இன்னும் பலர் சிக்கியிருக்கலாம் என ஆய்வாளர்கள் கருதுகின்றனர்.",
+   "கடும் குளிர் காலநிலையில் மீட்புப் படையினர் சிக்கியுள்ளோரைக் கண்டறியும் முயற்சியில் ஈடுபட்டுள்ளனர்."
+  ],
+  "closing": "கான்சு பிராந்தியம் நிலநடுக்க அபாயம் அதிகமுள்ள பகுதியாகக் கருதப்படுவதாக ஆய்வாளர்கள் தெரிவிக்கின்றனர்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "BBC World",
+    "doc": null,
+    "date": null
+   },
+   {
+    "name": "Al Jazeera",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "world",
+  "entities": [
+   "கன்சு",
+   "சீனா",
+   "நிலநடுக்கம்",
+   "மீட்புப் பணிகள்"
+  ],
+  "confidence": 0.75,
+  "en": {
+   "headline": "China earthquake in Gansu province kills 61 people",
+   "lines": [
+    "An earthquake in China's Gansu province has killed 61 people, officials said.",
+    "The quake caused many buildings and homes to collapse, damaging thousands of houses.",
+    "Rescue operations are continuing in freezing weather, authorities said.",
+    "Dozens more people are believed to be trapped under the rubble, experts say.",
+    "Rescue teams are working in extreme cold conditions to locate those still trapped."
+   ],
+   "closing": "The Gansu region is considered highly vulnerable to earthquakes, according to experts."
+  },
+  "front_cat": "disaster_major",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": true,
+  "affected": "மாநிலம்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "77774f89e0a1",
+  "topic_ta": "உலகம்",
+  "published_at": "2026-12-14T16:45+05:30",
+  "links": [
+   "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss"
+  ],
+  "image": {
+   "url": "data/bank/accident08.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/77774f89e0a1.mp3",
+  "created_ts": 1797246950.9546235,
+  "status": "published"
+ },
+ {
   "headline": "இந்தியாவில் தப்பித்த புலி எட்டு நாட்களுக்குப் பிறகு பிடிபட்டது",
   "lines": [
    "இந்தியாவில் கூண்டை விட்டு தப்பிய ஒரு புலி எட்டு நாட்களாக காட்டுப் பகுதியில் சுற்றித் திரிந்தது.",
@@ -2220,133 +2352,6 @@
   },
   "audio": "data/audio/36226212355e.mp3",
   "created_ts": 1795901612.680594,
-  "status": "published"
- },
- {
-  "headline": "ஆப்கானிஸ்தான் அசதாபாத் பள்ளி அருகே வெடிப்பில் ஆறு மாணவர்கள் பலி",
-  "lines": [
-   "ஆப்கானிஸ்தானின் அசதாபாத் நகரில் ஒரு நடுநிலைப் பள்ளிக்கு அருகில் வெடிப்பு ஏற்பட்டது.",
-   "இந்த வெடிப்பில் குறைந்தது ஆறு மாணவர்கள் உயிரிழந்துள்ளனர், தொண்ணூற்று ஏழு பேர் காயமடைந்துள்ளனர்.",
-   "சம்பவம் தொடர்பாக உள்ளூர் அதிகாரிகள் விசாரணை நடத்தி வருகிறார்கள்.",
-   "வெடிப்புக்கான காரணம் இதுவரை உறுதிப்படுத்தப்படவில்லை என அல் ஜசீரா செய்தி நிறுவனம் தெரிவித்துள்ளது.",
-   "காயமடைந்தவர்களுக்கு அருகிலுள்ள மருத்துவமனைகளில் சிகிச்சை அளிக்கப்பட்டு வருகிறது."
-  ],
-  "closing": "வெடிப்புக்கான காரணம் மற்றும் பொறுப்பேற்பு தொடர்பான விவரங்கள் இன்னும் வெளியாகவில்லை.",
-  "closing_type": "watch",
-  "sources": [
-   {
-    "name": "அல் ஜசீரா",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "அசதாபாத்",
-   "ஆப்கானிஸ்தான்",
-   "நடுநிலைப் பள்ளி",
-   "மாணவர்கள்"
-  ],
-  "confidence": 0.55,
-  "en": {
-   "headline": "Six students killed in blast near Afghan school in Asadabad",
-   "lines": [
-    "An explosion occurred beside a middle school in Asadabad, Afghanistan.",
-    "At least six students were killed and ninety seven others were injured in the blast.",
-    "Local authorities are reportedly investigating the incident.",
-    "The cause of the explosion has not yet been confirmed, according to Al Jazeera.",
-    "The injured are being treated at nearby hospitals."
-   ],
-   "closing": "Details about the cause of the blast and responsibility have not yet emerged."
-  },
-  "front_cat": "attack_terror",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": true,
-  "affected": "ஊர்",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "ffbf778222ce",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-11-28T19:24+05:30",
-  "links": [
-   "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss"
-  ],
-  "image": {
-   "url": "data/bank/world08.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/ffbf778222ce.mp3",
-  "created_ts": 1795874095.830638,
-  "status": "published"
- },
- {
-  "headline": "ஆப்கானிஸ்தானில் வெடிபொருள் களஞ்சிய வெடிப்பில் 10 மாணவர்கள் பலி",
-  "lines": [
-   "ஆப்கானிஸ்தானில் ஒரு வெடிபொருள் களஞ்சியத்திற்கு அருகில் ஏற்பட்ட வெடிப்பில் பத்து மாணவர்கள் உயிரிழந்தனர்.",
-   "இந்த வெடிப்பில் நூறுக்கும் மேற்பட்டோர் காயமடைந்ததாக அதிகாரிகள் தெரிவித்துள்ளனர்.",
-   "இது கவனக்குறைவால் ஏற்பட்ட வெடிப்பு என ஆப்கானிஸ்தான் உள்துறை அமைச்சகத்தின் செய்தித் தொடர்பாளர் கூறினார்.",
-   "வெடிபொருள் களஞ்சியம் இருந்த இடம் குறித்தும், பாதிக்கப்பட்டோர் குறித்தும் கூடுதல் விவரங்கள் இதுவரை வெளியிடப்படவில்லை.",
-   "சம்பவம் தொடர்பாக மேலும் விசாரணை நடைபெற்று வருவதாகத் தெரிகிறது."
-  ],
-  "closing": "இந்தச் சம்பவம் தொடர்பான முழு விவரங்கள் இன்னும் உறுதி செய்யப்படவில்லை.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "BBC World",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "ஆப்கானிஸ்தான்",
-   "உள்துறை அமைச்சகம்",
-   "வெடிபொருள் களஞ்சியம்"
-  ],
-  "confidence": 0.5,
-  "en": {
-   "headline": "Afghanistan explosives depot blast kills 10 students",
-   "lines": [
-    "An explosion near an explosives depot in Afghanistan killed ten students.",
-    "More than one hundred people were injured in the blast, officials said.",
-    "A spokesman for Afghanistan's interior ministry said the explosion was caused by carelessness at the depot.",
-    "Further details about the exact location and the victims have not yet been released.",
-    "An investigation into the incident appears to be ongoing."
-   ],
-   "closing": "Full details of the incident have not yet been confirmed."
-  },
-  "front_cat": "mass_casualty",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": true,
-  "affected": "நாடு",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "a7161e835424",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-11-28T19:22+05:30",
-  "links": [
-   "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
-  ],
-  "image": {
-   "url": "data/bank/world08.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/a7161e835424.mp3",
-  "created_ts": 1795873981.4165518,
   "status": "published"
  }
 ]

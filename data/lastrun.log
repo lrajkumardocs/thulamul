@@ -1,23 +1,23 @@
 [fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 9 புதியவை
+[fetch] ET Markets: 27 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 21 புதியவை
-[fetch] Dinamani TN: 29 புதியவை
-[fetch] BBC Tamil: 16 புதியவை
-[fetch] BBC World: 14 புதியவை
+[fetch] The Hindu TN: 19 புதியவை
+[fetch] Dinamani TN: 28 புதியவை
+[fetch] BBC Tamil: 13 புதியவை
+[fetch] BBC World: 20 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
 [fetch] ESPNcricinfo: 27 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 25 புதியவை
-[fetch] Cinema Express: 30 புதியவை
-[fetch] The Hindu Tech: 10 புதியவை
+[fetch] The Hindu Cinema: 23 புதியவை
+[fetch] Cinema Express: 29 புதியவை
+[fetch] The Hindu Tech: 15 புதியவை
 [fetch] Wired: 28 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))
 [fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 23 புதியவை
+[fetch] The Hindu Health: 22 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 26 புதியவை
-[fetch] Sarkari Result: 10 புதியவை
+[fetch] FreeJobAlert: 30 புதியவை
+[fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
@@ -28,27 +28,27 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
+[fetch] Bar and Bench: 29 புதியவை
 [fetch] The Hindu Legal: 30 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
-[fetch] Dinamani Cinema: 27 புதியவை
+[fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
 [fetch] The Hindu National: 30 புதியவை
 [fetch] NDTV India: 20 புதியவை
-[fetch] India Today: 0 புதியவை
-[fetch] Indian Express India: 30 புதியவை
+[fetch] India Today: 20 புதியவை
+[fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
 [fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
-[fetch] Indian Express Cinema: 6 புதியவை
+[fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
 [fetch] Sportstar: 30 புதியவை
-[fetch] Olympics India: 0 புதியவை
+[fetch] Olympics India: பிழை HTTPSConnectionPool(host='olympics.com', port=443): Read timed out. (read timeout=20)
 [fetch] Hindu Tamil TN: 0 புதியவை
 [fetch] PIB Releases: 0 புதியவை
 [fetch] PIB All India: 0 புதியவை
@@ -56,77 +56,67 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7cb49878ab50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7b412d107a90>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 30 புதியவை
-[fetch] Dinamani Govt: 29 புதியவை
-[fetch] Times Govt Schemes: 14 புதியவை
+[fetch] Dinamani Govt: 28 புதியவை
+[fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 25 புதியவை
+[fetch] TN Police News: 26 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 715 → நிகழ்வுகள் 649
-[triage] 649 → 53 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[image] களஞ்சியம் (2 சொல்): பால்மர் லாரி நிறுவனத்தில் சீனியர் 
-[tts-edge] 116b8cef5e86: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] பால்மர் லாரி நிறுவனத்தில் சீனியர் அசோசியேட் பணியிடங்களுக்கு அறிவிப்பு
-[திருத்தம்] சுகாதாரக் குறிப்பாளர்களின் உணவுப் பரামரி → சுகாதாரக் குறிப்பாளர்களின் உணவுப் பரামரி
-[தரம்] தமிழ் அல்லாத எழுத்து: हআগধপবমষ → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): சுகாதாரக் குறிப்பாளர்களின் உணவுப் 
-[tts-edge] bdbaff0c454e: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] சுகாதாரக் குறிப்பாளர்களின் உணவுப் பரிந்துரை நீரிழிவைக் கட்டுப்படுத்துகிறது: ஐசிஎம்ஆர்-என்ஐஇ சோதனை
-[skip] திரை விமர்சனம் — தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பாதிக்
-[skip] வெளிநாட்டு ক্রিকெட் — இந்தியாவுக்கு தொடர்பிருந்தாலும் வெளிநா
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chzavx1njbysgUNeb6XXX'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Chzazby9Exc8dvHybrqgk'}
-[image] களஞ்சியம் (2 சொல்): வண்டலூரில் தப்பிய புலி ஒன்பது நாளு
-[publish] வண்டலூரில் தப்பிய புலி ஒன்பது நாளுக்குப் பின் மீண்டும் பிடிபட்டது
+[run] புதியவை 748 → நிகழ்வுகள் 678
+[triage] 678 → 62 | காலி: india:4, world:3, economy:3, govt:3, cinema:3
+[skip] IFFK ফিল্ম ফেস্টিভ্যালের আওতায় দুটি মালয়ালম চলচ্চিত্রের প্
+[skip] வெளிநாட்டுத் தொழிற்சாலை அணির உள்நாட்டு லீगுச் செய়தி. IPL தொ
+[திருத்தம்] சீனாவின் கன்சு பிராந்தியத்தில் நிலநடுக்க → சீனாவின் கான்சு பிராந்தியத்தில் நிலநடுக்
+[image] களஞ்சியம் (3 சொல்): சீனாவின் கான்சு பிராந்தியத்தில் நி
+[tts-edge] 77774f89e0a1: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] சீனாவின் கான்சு பிராந்தியத்தில் நிலநடுக்கம்: 61 பேர் உயிரிழப்பு
+[tts-edge] f5762738b122: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] சீனாவின் வடமேற்கில் நிலநடுக்கம், 61 பேர் பலி, மீட்புப் பணி தீவிரம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci1XQBuW7qaTd3CnnrbpG'}
+[திருத்தம்] சீனாவின் காஞ்சு மாகாணத்தில் நிலநடுக்கம், → சீனாவின் கான்சு மாகாணத்தில் நிலநடுக்கம்,
+[நகல்] ஏற்கனவே வெளியானது: சீனாவின் கான்சு பிராந்தியத்தில் நிலநடுக்கம்: 61 பேர் உயிரிழப
+[திருத்தம்] மேற்கு வங்காள நிலக்கரி சுரங்கத்தில் வெடி → மேற்கு வங்கால நிலக்கரி சுரங்கத்தில் வெடி
+[publish] மேற்கு வங்கால நிலக்கரி சுரங்கத்தில் வெடிப்பு: பலர் சிக்கிய நிலை
+[திருத்தம்] உதயநிதி ஸ்டாலின் பொம்மை எரிப்பு - நடவடிக → உதயநிதி ஸ்டாலின் பொம்மை தொங்க விட்டவர்கள
+[publish] உதயநிதி ஸ்டாலின் பொம்மை தொங்க விட்டவர்கள் மீது நடவடிக்கை கோரி திமுக புகார்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[image] களஞ்சியம் (3 சொல்): வேலூரில் இரு பெண்கள் கொலை, காவல்து
-[publish] வேலூரில் இரு பெண்கள் கொலை, காவல்துறை விசாரணை தொடக்கம்
-[image] களஞ்சியம் (3 சொல்): வேலூரில் முதியவர் கொலை வழக்கில் இர
-[publish] வேலூரில் முதியவர் கொலை வழக்கில் இருவர் கைது
+[skip] உலகச் செய்தி என்றாலும் தமிழ்நாடு/இந்திய வாசகரின் அன்றாடப் பய
+[திருத்தம்] எம்.ஜி.ஆர். சத்யா ஸ்டுடியோவுக்கு வழங்கிய → எம்.ஜி.ஆர். சத்யா ஸ்டுடியோவுக்கு வழங்கிய
+[publish] எம்.ஜி.ஆர். சத்யா ஸ்டுடியோவுக்கு வழங்கிய அரசு நிலம் மீட்க சென்னை உயர்நீதிமன்றம் உத்தரவு
+[skip] இந்தியாவின் உள்நாட்டுச் செய்தி — தமிழ்நாட்டுக்கும் தேசிய அளவ
+[image] களஞ்சியம் (2 சொல்): தூத்துக்குடி கப்பல் கட்டும் தொழிற்
+[publish] தூத்துக்குடி கப்பல் கட்டும் தொழிற்சாலை: பாதிக்கப்பட்டோர் மறுவாழ்வு திட்டத்திற்கு அரசு ஒப்புதல்
+[skip] இஸ்ரேல்-பாலஸ்தீன ஆய்வு — தமிழ்நாடு வாசகரைப் பாதிக்கவில்லை, இ
+[திருத்தம்] தொகுதி மறுவரையறை மசோதா குறித்து ராகுல் க → தொகுதி மறுவரையறை மசோதாவுக்கான திமுக ஆதரவ
+[image] களஞ்சியம் (2 சொல்): தொகுதி மறுவரையறை மசோதாவுக்கான திமு
+[publish] தொகுதி மறுவரையறை மசோதாவுக்கான திமுக ஆதரவை 'தமிழர்களுக்கான மிகப் பெரிய துரோகம்' என்று ராகுல் காந்தி; ஸ்டாலின் பதிலடி
+[திருத்தம்] அன்பில் மகேஷுக்கு நோட்டீஸ்: நானூறு கோடி  → அன்பில் மகேஷுக்கு நோட்டீஸ்: நானூறு கோடி 
+[hold] அன்பில் மகேஷுக்கு நோட்டீஸ்: நானூறு கோடி லஞ்சம் வழக்கில் சிபிஐ மனு
+[skip] நைஜீரியாவின் உள்நாட்டு மோதலுக்கும் தமிழ்நாட்டு/இந்திய வாசகரி
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[திருத்தம்] வீட்டுவசதி வாரிய மனைகள் போலி பதிவு - 180 → வீட்டுவசதி வாரிய மனைகள் போலி பத்திரப் பத
-[image] களஞ்சியம் (2 சொல்): வீட்டுவசதி வாரிய மனைகள் போலி பத்தி
-[publish] வீட்டுவசதி வாரிய மனைகள் போலி பத்திரப் பதிவு - 180 வழக்குகள் சிபிசிஐடிக்கு மாற்றம்
-[publish] தமிழக உள்ளாட்சித் தேர்தலில் வாக்குப்பதிவு இயந்திரம் பயன்பாடு குறித்து விதி திருத்தம்
-[skip] தமிழ்நாட்டு செய்தி அல்ல — வண்டலூர் (சென்னை) உயிரியல் பூங்கா 
-[skip] தமிழ்நாட்டுச் செய்தி — 'world' என்று குறிப்பிடப்பட்டிருந்தால
-[skip] வெளிநாட்டுத் தദ্ദேশீய விபத்து — தமிழ்நாடு அல்லது இந்திய வாசக
-[skip] வெளிநாட்டுத் உள்ளூர் விபத்து — தமிழ்நாட்டு/இந்திய வாசகர்களுக
-[skip] வெளிநாட்டுத் உள்நாட்டு ராணுவ விபத்து — தமிழ்நாட்டு/இந்திய வா
-[skip] செர்பியாவின் உள்நாட்டு விபத்து — தமிழ்நாட்டு/இந்திய வாசகரின்
-[skip] இந்தியா-கனடா வர்த்தக ஒப்பந்தம் தமிழ்நாடு அல்லது இந்தியாவின் 
-[திருத்தம்] டாஸ்மாக் கடைகளில் அதிகப்படியான கட்டணம் வ → டாஸ்மாக் கடைகளில் அதிகப்படியான கட்டணம் வ
-[தரம்] தமிழ் அல்லாத எழுத்து: আই → ஒரு திருத்தம்
-[image] களஞ்சியம் (3 சொல்): டாஸ்மாக் கடைகளில் அதிகப்படியான கட்
-[publish] டாஸ்மாக் கடைகளில் அதிகப்படியான கட்டணம் வசூல்; நடவடிக்கை உறுதி
-[skip] உலக செய்திகள் — தமிழ்நாட்டு வாசகருக்கு நேரடிப் பாதிப்பு இல்ல
-[publish] அரக்கோணத்தில் 18 எக்ஸ்பிரஸ் ரயில்கள் நிறுத்த அமைச்சர் வலியுறுத்தல்
-[திருத்தம்] நெய்வேலியில் 'நெய்வேலி நீர்' குடிநீர் பா → நெய்வேலி லிக்னைட் கழகம் 'நெய்வேலி நீர்' 
-[தரம்] தமிழ் அல்லாத எழுத்து: এ → ஒரு திருத்தம்
-[publish] நெய்வேலி லிக்னைட் கழகம் 'நெய்வேலி நீர்' குடிநீர் பாட்டுக்கு ஆலை தொடங்கியது
-[cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: டாஸ்மாக் கடைகளில் கூடுதல் வசூல்: கண்காணிப்பு எங்கே?
-[comic] கதை முயற்சி 1 தோல்வி: Expecting ',' delimiter: line 36 column 4 (char 1899)
-[comic] கதை: நந்தினியின் முதல் சந்திப்பு
-[comic] பலகை 1 தயார்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (1.00) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.92) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4: பலகை 3-ஐப் போலவே உள்ளது (0.86) — மீண்டும் வரைகிறேன்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-14.png · நாள் 96
-[rasi] ராசிபலன் தயார்
-[market] தங்கம் 22K ₹11446 · சென்செக்ஸ் 84605
+[skip] வெளிநாட்டுத் தொழில்நுட்ப நிறுவனத்தின் வெளிநாட்டுச் சேவை செயல
+[திருத்தம்] காஞ்சிபுரத்தில் இனிப்பகம் நடத்திய பெண் க → காஞ்சிபுரத்தில் இனிப்பக உரிமையாளர் கொலை,
+[image] களஞ்சியம் (3 சொல்): காஞ்சிபுரத்தில் இனிப்பக உரிமையாளர்
+[publish] காஞ்சிபுரத்தில் இனிப்பக உரிமையாளர் கொலை, முன்விரோதம் சந்தேகம்
+[skip] வெளிநாட்டுத் தொழில்நுட்ப நிகழ்வு — தமிழ்நாடு/இந்தியப் பொதுமக
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான உரை இல்லை — போதுமா
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, வழக்கின் விவரங்கள், தீர்ப்
+[publish] ஜல்லிக்கட்டில் உயிரிழப்பு, காயத்துக்கு புதிய நிவாரணத் தொகை அறிவிப்பு
+[brief] காலை brief தயார்
+[filler] economy கட்டுரை
+[jobs] தொகுப்பு 7
+[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
+[market] தங்கம் 22K ₹11281 · சென்செக்ஸ் 84603
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 0 · எழுதியவை 10
+[push] 1 அறிவிப்புகள்
+[done] feed 300 · pending 1 · எழுதியவை 10

@@ -1,5 +1,74 @@
 [
  {
+  "headline": "மேற்கு வங்கால நிலக்கரி சுரங்கத்தில் வெடிப்பு: பலர் சிக்கிய நிலை",
+  "lines": [
+   "மேற்கு வங்கால நிலக்கரி சுரங்கத்தில் ஏற்பட்ட வெடிப்பில் பலர் சிக்கியுள்ளனர்.",
+   "ஐம்பதுக்கும் மேற்பட்ட தொழிலாளர்கள் நிலத்துக்கு அடியில் சிக்கியிருக்கலாம் என அஞ்சப்படுகிறது.",
+   "இதுவரை இரண்டு தொழிலாளர்கள் உயிரிழந்ததாக அதிகாரிகள் தெரிவித்துள்ளனர்.",
+   "பலர் இன்னும் சுரங்கத்திற்குள் சிக்கியிருப்பதாகத் தகவல்கள் வெளியாகின்றன.",
+   "மீட்புக் குழுவினர் சம்பவ இடத்தில் தேடுதல் பணியில் தீவிரமாக ஈடுபட்டுள்ளனர்."
+  ],
+  "closing": "சுரங்க வெடிப்புக்கான காரணம் குறித்து இதுவரை அதிகாரப்பூர்வ விளக்கம் வெளியிடப்படவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "BBC World",
+    "doc": null,
+    "date": null
+   },
+   {
+    "name": "Al Jazeera",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "india",
+  "entities": [
+   "மேற்கு வங்காளம்",
+   "நிலக்கரி சுரங்கம்",
+   "இந்தியா",
+   "மீட்புக் குழு"
+  ],
+  "confidence": 0.6,
+  "en": {
+   "headline": "Dozens Feared Trapped After Coal Mine Blast in West Bengal",
+   "lines": [
+    "An explosion occurred at a coal mine in West Bengal, trapping several workers.",
+    "More than fifty workers are feared trapped deep underground.",
+    "Officials have confirmed that at least two workers have died so far.",
+    "Reports indicate that many more remain trapped inside the mine.",
+    "Rescue teams are conducting intensive search operations at the site."
+   ],
+   "closing": "No official explanation has yet been given for the cause of the mine explosion."
+  },
+  "front_cat": "mass_casualty",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": true,
+  "affected": "மாநிலம்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "e32c28cd3e54",
+  "topic_ta": "இந்தியா",
+  "published_at": "2026-12-14T16:49+05:30",
+  "links": [
+   "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+   "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss"
+  ],
+  "image": {
+   "url": "data/bank/india01.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/e32c28cd3e54.mp3",
+  "created_ts": 1797247148.160779,
+  "status": "published"
+ },
+ {
   "id": "art_india_20261209",
   "headline": "இந்திய அரசியலமைப்பு திருத்தம்: நடைமுறையும் வகைகளும்",
   "lines": [
