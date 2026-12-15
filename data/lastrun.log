@@ -1,20 +1,21 @@
+[expire] c947f2ae69a9
 [fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 27 புதியவை
+[fetch] ET Markets: 30 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 19 புதியவை
-[fetch] Dinamani TN: 28 புதியவை
-[fetch] BBC Tamil: 13 புதியவை
-[fetch] BBC World: 20 புதியவை
+[fetch] The Hindu TN: 26 புதியவை
+[fetch] Dinamani TN: 30 புதியவை
+[fetch] BBC Tamil: 10 புதியவை
+[fetch] BBC World: 19 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 27 புதியவை
+[fetch] ESPNcricinfo: 28 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 23 புதியவை
-[fetch] Cinema Express: 29 புதியவை
-[fetch] The Hindu Tech: 15 புதியவை
-[fetch] Wired: 28 புதியவை
+[fetch] The Hindu Cinema: 22 புதியவை
+[fetch] Cinema Express: 30 புதியவை
+[fetch] The Hindu Tech: 28 புதியவை
+[fetch] Wired: 27 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))
 [fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 22 புதியவை
+[fetch] The Hindu Health: 21 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
@@ -22,13 +23,13 @@
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
-[fetch] Dinamani Health: 0 புதியவை
+[fetch] Dinamani Health: 1 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
 [fetch] ICAR: 0 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 29 புதியவை
+[fetch] Bar and Bench: 16 புதியவை
 [fetch] The Hindu Legal: 30 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
@@ -56,67 +57,70 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7b412d107a90>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7b869a17ca10>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 30 புதியவை
-[fetch] Dinamani Govt: 28 புதியவை
+[fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 26 புதியவை
+[fetch] TN Police News: 25 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 748 → நிகழ்வுகள் 678
-[triage] 678 → 62 | காலி: india:4, world:3, economy:3, govt:3, cinema:3
-[skip] IFFK ফিল্ম ফেস্টিভ্যালের আওতায় দুটি মালয়ালম চলচ্চিত্রের প্
-[skip] வெளிநாட்டுத் தொழிற்சாலை அணির உள்நாட்டு லீगுச் செய়தி. IPL தொ
-[திருத்தம்] சீனாவின் கன்சு பிராந்தியத்தில் நிலநடுக்க → சீனாவின் கான்சு பிராந்தியத்தில் நிலநடுக்
-[image] களஞ்சியம் (3 சொல்): சீனாவின் கான்சு பிராந்தியத்தில் நி
-[tts-edge] 77774f89e0a1: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] சீனாவின் கான்சு பிராந்தியத்தில் நிலநடுக்கம்: 61 பேர் உயிரிழப்பு
-[tts-edge] f5762738b122: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] சீனாவின் வடமேற்கில் நிலநடுக்கம், 61 பேர் பலி, மீட்புப் பணி தீவிரம்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci1XQBuW7qaTd3CnnrbpG'}
-[திருத்தம்] சீனாவின் காஞ்சு மாகாணத்தில் நிலநடுக்கம், → சீனாவின் கான்சு மாகாணத்தில் நிலநடுக்கம்,
-[நகல்] ஏற்கனவே வெளியானது: சீனாவின் கான்சு பிராந்தியத்தில் நிலநடுக்கம்: 61 பேர் உயிரிழப
-[திருத்தம்] மேற்கு வங்காள நிலக்கரி சுரங்கத்தில் வெடி → மேற்கு வங்கால நிலக்கரி சுரங்கத்தில் வெடி
-[publish] மேற்கு வங்கால நிலக்கரி சுரங்கத்தில் வெடிப்பு: பலர் சிக்கிய நிலை
-[திருத்தம்] உதயநிதி ஸ்டாலின் பொம்மை எரிப்பு - நடவடிக → உதயநிதி ஸ்டாலின் பொம்மை தொங்க விட்டவர்கள
-[publish] உதயநிதி ஸ்டாலின் பொம்மை தொங்க விட்டவர்கள் மீது நடவடிக்கை கோரி திமுக புகார்
+[run] புதியவை 757 → நிகழ்வுகள் 666
+[triage] 666 → 94 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci3F4rW4JND4PNBQ9SwG9'}
+[image] களஞ்சியம் (2 சொல்): ரெப்கோ ஹோம் ஃபைனான்ஸில் மேலாளர் பண
+[tts-edge] 527b97497336: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] ரெப்கோ ஹோம் ஃபைனான்ஸில் மேலாளர் பணியிடங்கள் - விண்ணப்பிக்க கடைசி நாள் டிசம்பர் 31
+[skip] Opinion piece / analysis about medical technology trust. Not
+[skip] வெளிநாட்டுத் தொடர் (Netflix, ஆங்கிலப் படம்). தமிழ்நாட்டு/இந்
+[skip] வெளிநாட்டுத் தொடர் — இந்தியா vs இலங்கை இருதரப்புக் கிரிக்கெட
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci3FDP4oUXC1tNr9YrUNw'}
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] உலகச் செய்தி என்றாலும் தமிழ்நாடு/இந்திய வாசகரின் அன்றாடப் பய
-[திருத்தம்] எம்.ஜி.ஆர். சத்யா ஸ்டுடியோவுக்கு வழங்கிய → எம்.ஜி.ஆர். சத்யா ஸ்டுடியோவுக்கு வழங்கிய
-[publish] எம்.ஜி.ஆர். சத்யா ஸ்டுடியோவுக்கு வழங்கிய அரசு நிலம் மீட்க சென்னை உயர்நீதிமன்றம் உத்தரவு
-[skip] இந்தியாவின் உள்நாட்டுச் செய்தி — தமிழ்நாட்டுக்கும் தேசிய அளவ
-[image] களஞ்சியம் (2 சொல்): தூத்துக்குடி கப்பல் கட்டும் தொழிற்
-[publish] தூத்துக்குடி கப்பல் கட்டும் தொழிற்சாலை: பாதிக்கப்பட்டோர் மறுவாழ்வு திட்டத்திற்கு அரசு ஒப்புதல்
-[skip] இஸ்ரேல்-பாலஸ்தீன ஆய்வு — தமிழ்நாடு வாசகரைப் பாதிக்கவில்லை, இ
-[திருத்தம்] தொகுதி மறுவரையறை மசோதா குறித்து ராகுல் க → தொகுதி மறுவரையறை மசோதாவுக்கான திமுக ஆதரவ
-[image] களஞ்சியம் (2 சொல்): தொகுதி மறுவரையறை மசோதாவுக்கான திமு
-[publish] தொகுதி மறுவரையறை மசோதாவுக்கான திமுக ஆதரவை 'தமிழர்களுக்கான மிகப் பெரிய துரோகம்' என்று ராகுல் காந்தி; ஸ்டாலின் பதிலடி
-[திருத்தம்] அன்பில் மகேஷுக்கு நோட்டீஸ்: நானூறு கோடி  → அன்பில் மகேஷுக்கு நோட்டீஸ்: நானூறு கோடி 
-[hold] அன்பில் மகேஷுக்கு நோட்டீஸ்: நானூறு கோடி லஞ்சம் வழக்கில் சிபிஐ மனு
-[skip] நைஜீரியாவின் உள்நாட்டு மோதலுக்கும் தமிழ்நாட்டு/இந்திய வாசகரி
+[tts-edge] 6e216e7dd9e7: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] தொகுதி மறுவரையறை கருத்தரங்கில் திமுகவை விமர்சித்த இந்தியா கூட்டணி தலைவர்கள்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci3FRXB3kVwTfrfYooSmy'}
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] வெளிநாட்டுத் தொழில்நுட்ப நிறுவனத்தின் வெளிநாட்டுச் சேவை செயல
-[திருத்தம்] காஞ்சிபுரத்தில் இனிப்பகம் நடத்திய பெண் க → காஞ்சிபுரத்தில் இனிப்பக உரிமையாளர் கொலை,
-[image] களஞ்சியம் (3 சொல்): காஞ்சிபுரத்தில் இனிப்பக உரிமையாளர்
-[publish] காஞ்சிபுரத்தில் இனிப்பக உரிமையாளர் கொலை, முன்விரோதம் சந்தேகம்
-[skip] வெளிநாட்டுத் தொழில்நுட்ப நிகழ்வு — தமிழ்நாடு/இந்தியப் பொதுமக
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான உரை இல்லை — போதுமா
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, வழக்கின் விவரங்கள், தீர்ப்
-[publish] ஜல்லிக்கட்டில் உயிரிழப்பு, காயத்துக்கு புதிய நிவாரணத் தொகை அறிவிப்பு
+[skip] இது ஒரு குறிப்பிட்ட நிகழ்வு பற்றிய செய்தி அல்ல; திமுக-காங்கி
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci3FYXvtHkYwhgUKrmhVZ'}
+[publish] உக்ரைன் போர் முடிவுக்கு இருதரப்பும் முயல வேண்டும் - டிரம்ப்
+[publish] 198 தோல் பதனிடும் தொழிற்சாலைகளை மூட உச்ச நீதிமன்றம் உத்தரவு
+[skip] கானா நாட்டின் உள்நாட்டுச் சட்டம் தொடர்பான செய்தி; தமிழ்நாடு/
+[publish] நவோதயா பள்ளிகள் வழக்கில் தமிழ்நாடு நிலைப்பாடு உறுதி
+[திருத்தம்] ஐக்கிய நாடுகள் பொதுச் செயலாளர் பதவியில்  → ஐக்கிய நாடுகள் பொதுச் செயலாளர் பதவியிலிர
+[தரம்] தமிழ் அல்லாத எழுத்து: ে → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): ஐக்கிய நாடுகள் பொதுச் செயலாளர் பதவ
+[publish] ஐக்கிய நாடுகள் பொதுச் செயலாளர் பதவியிலிருந்து குட்டரேஸ் விடைபெறுகிறார்
+[திருத்தம்] இளைஞரை காலில் வணங்க வைத்த தவெக நிர்வாகி  → இளைஞரைக் காலில் விழவைத்த தவெக நிர்வாகி ம
+[publish] இளைஞரைக் காலில் விழவைத்த தவெக நிர்வாகி மீது நடவடிக்கை கேட்டு இபிஎஸ் கேள்வி
+[skip] இச்செய்தி ஸெர்பியாவில் நடந்த ஒரு தொழிற்சாலை வெடிவிபத்து பற்ற
+[publish] தவெக கட்சியை கடுமையாக விமர்சித்த உதயநிதி ஸ்டாலின்
+[publish] கிறிஸ்மஸ், புத்தாண்டு போர்நிறுத்தங்களை உறுதி செய்த ரஷ்யா
+[திருத்தம்] உள்ளாட்சித் தேர்தல்: தவெக மீது மு.க.ஸ்டா → உள்ளாட்சித் தேர்தல்: தவெக அரசுக்கு மட்டு
+[image] களஞ்சியம் (2 சொல்): உள்ளாட்சித் தேர்தல்: தவெக அரசுக்கு
+[publish] உள்ளாட்சித் தேர்தல்: தவெக அரசுக்கு மட்டும் மின்னணு வாக்குப்பதிவு இயந்திரம் இனிப்பதா? - மு.க.ஸ்டாலின்
 [brief] காலை brief தயார்
-[filler] economy கட்டுரை
-[jobs] தொகுப்பு 7
-[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[filler] health கட்டுரை
+[jobs] தொகுப்பு 12
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: தோல் தொழிற்சாலைகள் மூடல்: மாசுபாடா, வாழ்வாதாரமா?
+[comic] கதை: நந்தினியின் மாயக் கண்கள்
+[comic] பலகை 1 தயார்
+[comic] பலகை 2 தயார்
+[comic:panel3] gemini-2.5-flash-image: படம் இல்லை (முயற்சி 1)
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2026-12-15.png · நாள் 97
+[rasi] ராசிபலன் தயார்
+[தரம்] பழையவை: 2 திருத்தம், 0 நீக்கம்
 [image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11281 · சென்செக்ஸ் 84603
+[market] தங்கம் 22K ₹11317 · சென்செக்ஸ் 84576
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] 1 அறிவிப்புகள்
-[done] feed 300 · pending 1 · எழுதியவை 10
+[done] feed 300 · pending 0 · எழுதியவை 10
