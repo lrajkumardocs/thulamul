@@ -1,20 +1,20 @@
 [fetch] RBI: 10 புதியவை
 [fetch] ET Markets: 30 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 30 புதியவை
+[fetch] The Hindu TN: 27 புதியவை
 [fetch] Dinamani TN: 30 புதியவை
-[fetch] BBC Tamil: 13 புதியவை
-[fetch] BBC World: 29 புதியவை
+[fetch] BBC Tamil: 12 புதியவை
+[fetch] BBC World: 26 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 29 புதியவை
+[fetch] ESPNcricinfo: 28 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 22 புதியவை
+[fetch] The Hindu Cinema: 24 புதியவை
 [fetch] Cinema Express: 30 புதியவை
 [fetch] The Hindu Tech: 29 புதியவை
-[fetch] Wired: 27 புதியவை
-[fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1018)')))
+[fetch] Wired: 30 புதியவை
+[fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 23 புதியவை
+[fetch] The Hindu Health: 26 புதியவை
 [fetch] The Hindu Agriculture: 1 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
@@ -28,20 +28,20 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 1 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] Bar and Bench: 12 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
-[fetch] Dinamani Sports: 29 புதியவை
+[fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
-[fetch] India Today: 19 புதியவை
+[fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 30 புதியவை
+[fetch] Dinamani India: 29 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
@@ -56,8 +56,8 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x73ec0eb24f90>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 30 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7e1e13199cd0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
 [fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
@@ -65,57 +65,68 @@
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 27 புதியவை
+[fetch] TN Police News: 29 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 764 → நிகழ்வுகள் 703
-[triage] 703 → 50 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[skip] இது கர்நாடக உயர்நீதிமன்றத்தின் உள்ளூர் வழக்கு தொடர்பான உத்தர
-[skip] கர்நாடகா மற்றும் அசாம் மாநில அரசுகளின் உள்ளூர் வேலைவாய்ப்பு 
-[skip] வெளிநாட்டுக் வல்லுநர்களின் பொதுவான அறிவியல் ஆய்வுப் பதிப்பு 
-[skip] திரை விமர்சனம் — தமிழ்நாட்டு நாளிதழுக்கு இந்தப் பக்கத்தில் க
-[skip] நিউசிலாந்து அணির வெளிநாட்டுத் தொடர் — தமிழ்நாடு/இந்தியா வாசக
-[tts-edge] f0128a144d91: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] மேற்கு வங்க சுரங்க வெடிவிபத்து: 8 பேர் பலி, 50 பேர் தேடல்
-[திருத்தம்] திருப்பரங்குன்றம் கோயில் விளக்கேற்றும் ச → திருப்பரங்குன்றம் கோயில் விளக்கேற்றும் ச
-[tts-edge] 00fbc9d4646a: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] திருப்பரங்குன்றம் கோயில் விளக்கேற்றும் சர்ச்சை: உச்ச நீதிமன்றம் கடும் கருத்து
+[run] புதியவை 775 → நிகழ்வுகள் 694
+[triage] 694 → 91 | காலி: crime:4, tn:3, world:3, economy:3, jobs:3
+[skip] இவை ஜம்மு காஷ்மீர் (கத்துவா) மற்றும் உத்தரப் பிரதேசம் (எட்டா
+[skip] பொதுவான சுகாதாரக் கருத்து — தமிழ்நாட்டு/இந்திய அளவில் குறிப்
+[skip] வெளிநாட்டுப் படம் — லிதுவேनியா/ரசிய இயக்குநர், சர্வதேச திரைப
+[skip] ஆங்கிலக் கிரிக்கெட் உள்நாட்டு அணி செய்தி — தமிழ்நாட்டு/இந்தி
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] தமிழ்நாட்டுச் செய்திதான் என்றாலும், இது ஒரு குறிப்பிட்ட ஆலயத
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci4mXYVauiMSKJ2UqgV8B'}
+[skip] அமெரிக்கா ஓக்லஹோமாவின் ஒரு சிறிய நகரின் உள்ளூர் நிகழ்வு. தமி
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci5fYxuMfUFbPvvXZueBQ'}
+[skip] வெளிநாட்டு உள்ளூர் அரசு அறிவிப்பு — தமிழ்நாடு/இந்தியாவுக்குச
+[image] களஞ்சியம் (2 சொல்): குடிநீர் விநியோகத்துக்கு தமிழக அரச
+[tts-edge] b4545c44a899: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] குடிநீர் விநியோகத்துக்கு தமிழக அரசு பல்வேறு நடவடிக்கை
+[skip] உலக வர்த்தக ஒப்பந்தம் — இந்தியா-அமெரிக்கா இருதரப்பு விவகாரம்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[publish] குடியரசுத் தலைவர் திரௌபதி முர்மு தமிழ்நாடு, புதுச்சேரி மூன்று நாள் பயணம்
+[skip] தமிழ்நாட்டுச் செய்தி ஆனாலும், மூல உரையில் குற்றத்தின் விவரம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci5fjqrFd7dwRt4PcjPKr'}
+[image] களஞ்சியம் (2 சொல்): சென்னையில் ஒருநாள் விட்டு ஒருநாள் 
+[tts-edge] 0958f541e76e: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] சென்னையில் ஒருநாள் விட்டு ஒருநாள் குடிநீர் விநியோகம்
+[திருத்தம்] கோட்டயத்தில் சபரிமலை பக்தர்கள் பயணித்த ம → கோட்டയத்தில் சபரிமலை பக்தர்கள் பயணித்த ம
+[தரம்] தமிழ் அல்லாத எழுத்து: യ → ஒரு திருத்தம்
+[publish] கோட்டயத்தில் சபரிமலை பக்தர்கள் பயணித்த மினிபேருந்து விபத்து, பதினேழு பேர் காயம்
+[skip] வெளிநாட்டுத் தரப்பிடையே நிகழ்ந்த சம்மேளனம். தமிழ்நாட்டு/இந்த
+[skip] மூலத் தகவல் தவறானது/குழப்பமானது - தமிழ்நாட்டின் முதல்வர் விஜ
+[skip] வெளிநாட்டுத் தரப்பிடைப் சர்ச்சை — தமிழ்நாட்டு/இந்திய வாசகரின
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] உலக நிகழ்வு — தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பாதிக்கவி
-[skip] மூலச் செய்தியில் தமிழ்நாடு முதலமைச்சர் என விஜய் என்ற பெயர் க
+[skip] வெளிநாட்டு அரசியல் — அமெரிக்க அரசியலுடன் தமிழ்நாட்டுக்கு நேர
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் முழு விவரங்கள் 
+[skip] வெளிநாட்டுத் தகவல் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ்
+[skip] மூலத்தில் ஒரே வரித் தலைப்பு மட்டுமே உள்ளது; வழக்கு விவரம், ம
+[skip] வெளிநாட்டுத் தனிநபர் குற்றச் செய்தி — தமிழ்நாட்டு/இந்திய வாச
+[திருத்தம்] குடிநீர் தட்டுப்பாடு: மாற்று ஆதார தேடல்  → குடிநீர் தட்டுப்பாடு: மாற்று குடிநீர் ஆத
+[image] களஞ்சியம் (2 சொல்): குடிநீர் தட்டுப்பாடு: மாற்று குடிந
+[publish] குடிநீர் தட்டுப்பாடு: மாற்று குடிநீர் ஆதாரங்களைக் கண்டறியும் பணி தீவிரம் - அமைச்சர் தகவல்
+[skip] வெளிநாட்டுச் செய்திகளில் பொதுவாக தமிழ்நாட்டு வாசகர் நேரடி பா
+[publish] குடியரசுத் தலைவர் திரௌபதி முர்மு ராமநாதசுவாமி கோயிலில் சிறப்பு வழிபாடு
+[skip] அமெரிக்கா உள்நாட்டு சட்ட வழக்கு — தமிழ்நாடு/இந்தியா வாசகரைப்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, முழு உரை இல்லை என்பதால் உண
+[skip] வெளிநாட்டு உள்நாட்டு சட்ட வழக்கு — தமிழ்நாட்டு/இந்திய வாசகரை
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[திருத்தம்] தமிழகத்தில் 125 நகர ஊராட்சிகளில் சாலைப்  → தமிழ்நாட்டில் 125 நகர ஊராட்சிகளில் சாலைப
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: தமிழ்நாட்டில் 125 நகர ஊராட்சிகளில்
-[publish] தமிழ்நாட்டில் 125 நகர ஊராட்சிகளில் சாலைப் பணிகளுக்கு ₹200 கோடி ஒதுக்கீடு
-[skip] மூலத்தில் ஒரு வரிச் செய்தி மடல் தலைப்பு மட்டுமே உள்ளது; TET 
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் (தேதி
-[image] களஞ்சியம் (2 சொல்): சாலை உள்கட்டமைப்பு மேம்பாட்டுக்கு 
-[publish] சாலை உள்கட்டமைப்பு மேம்பாட்டுக்கு ரூ.6,513 கோடி ஒப்புதல் அளித்த தமிழக அரசு
-[திருத்தம்] குடியரசுத் தலைவர் முர்மு இன்று சென்னை வர → குடியரசுத் தலைவர் திரௌபதி முர்மு இன்று ச
-[publish] குடியரசுத் தலைவர் திரௌபதி முர்மு இன்று சென்னை வருகை, போக்குவரத்து மாற்றம்
-[publish] மதுரையில் மூன்று நாள் பிரம்மாண்ட பொங்கல் விழா நடத்த தமிழக அரசு ஏற்பாடு
+[skip] அமெரிக்கப் பிராந்திய அரசியல். ஒக்லாஹோமா நகரின் உள்ளூர் காவல்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci4nFjY2fC4JDNaYqJzLe'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci4nKL2mZqeAh2Q5ao8kg'}
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] பஞ்சாப் மற்றும் குஜராத் மாநிலங்களில் உள்ள கல்வி நிறுவனங்களின
-[publish] பிரதமர் மோடி பிரஸ்ஸல்ஸ் பயணம், ஐரோப்பிய ஒன்றிய வர்த்தக ஒப்பந்தம் கையெழுத்து
-[brief] காலை brief தயார்
-[jobs] தொகுப்பு 12
-[cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: கோயில் விளக்கேற்றும் உத்தரவு நிறைவேறாதது ஏன்?
-[comic] கதை: நந்தினியின் மென்மையான வலை
-[comic] பலகை 1 தயார்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.91) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.95) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3: பலகை 2-ஐப் போலவே உள்ளது (0.91) — மீண்டும் வரைகிறேன்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-16.png · நாள் 98
-[rasi] ராசிபலன் தயார்
+[skip] வெளிநாட்டுத் தீர்ப்பாயம் மற்றும் வெளிநாட்டுத் தொழுနுட்பம் — 
+[skip] மூலத்தில் ஒரே தலைப்பு வரி மட்டும் உள்ளது, விவரமான உள்ளடக்கம்
+[skip] வெனेசுएலாவின் உள்நாட்டு அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரின
+[திருத்தம்] குடியரசுத் தலைவர் திரெளபதி முர்மு தமிழ்ந → குடியரசுத் தலைவர் திரௌபதி முர்மு தமிழ்நா
+[நகல்] ஏற்கனவே வெளியானது: குடியரசுத் தலைவர் திரௌபதி முர்மு ராமநாதசுவாமி கோயிலில் சிறப்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci5gUS1zEuhv9beSrATFW'}
+[image] களஞ்சியம் (3 சொல்): தேவூர் அருகே ஒப்பந்ததாரர் வெட்டிக்
+[publish] தேவூர் அருகே ஒப்பந்ததாரர் வெட்டிக் கொலை, குற்றம் சாட்டப்பட்டவர் சரண்
+[image] களஞ்சியம் (2 சொல்): அம்பத்தூரில் அரசு நிலம் மோசடி: பெண
+[publish] அம்பத்தூரில் அரசு நிலம் மோசடி: பெண் உள்பட இருவர் கைது
+[filler] health கட்டுரை
+[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
+[market] தங்கம் 22K ₹11081 · சென்செக்ஸ் 83528
+[weather] புதுப்பிக்கப்பட்டது
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
+  warnings.warn(message, FutureWarning)
+[push] 1 அறிவிப்புகள்
+[done] feed 300 · pending 0 · எழுதியவை 7
