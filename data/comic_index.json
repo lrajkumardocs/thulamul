@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "ஓலையின் ரகசியம்",
+  "book": 1,
+  "book_ta": "புது வெள்ளம்",
+  "arc": "தஞ்சைக் கோட்டைக்குள்",
+  "day": 99,
+  "file": "data/comic/2026-12-17.png",
+  "summary": "நந்தினி ஆதித்த கரிகாலனின் ஓலையின் விவரங்களை நுணுக்கமாகக் கேட்க, வந்தியத்தேவன் எச்சரிக்கையுடன் பதில் சொல்கிறான்.",
+  "next_hint": "நந்தினியின் நோக்கம் என்ன?",
+  "hidden": false,
+  "script": {
+   "title_ta": "ஓலையின் ரகசியம்",
+   "panels": [
+    {
+     "scene_en": "Wide shot of an ornate Pazhuvoor palace chamber, Nandini as in reference image seated gracefully on a cushioned seat, Vandiyathevan as in reference image standing respectfully before her, afternoon light through carved pillars, she leans forward with curious intent, day.",
+     "characters": [
+      "nandini",
+      "vandiyathevan"
+     ],
+     "caption_ta": "நந்தினி ஓலையின் விவரம் கேட்கத் தொடங்குகிறாள்.",
+     "bubbles": [
+      {
+       "speaker": "nandini",
+       "side": "R",
+       "text_ta": "அந்த ஓலையில் என்ன எழுதியிருந்தான், சொல்வாயா?"
+      }
+     ]
+    },
+    {
+     "scene_en": "Medium shot from the side, Vandiyathevan as in reference image standing with cautious posture, choosing his words carefully, Nandini as in reference image watching him intently from her seat, soft daylight, day.",
+     "characters": [
+      "vandiyathevan",
+      "nandini"
+     ],
+     "caption_ta": "வந்தியத்தேவன் வார்த்தைகளைத் தேர்ந்தெடுத்துப் பதில் சொல்கிறான்.",
+     "bubbles": [
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "இளவரசர் தந்தையின் நலம் விசாரித்திருந்தார், அன்னையே."
+      }
+     ]
+    },
+    {
+     "scene_en": "Close-up on Nandini's face as in reference image, eyes narrowing with a sharp curious smile, leaning slightly closer, probing look, soft shadows on her cheek, day.",
+     "characters": [
+      "nandini"
+     ],
+     "caption_ta": "நந்தினியின் கேள்விகள் கூர்மையடைகின்றன.",
+     "bubbles": [
+      {
+       "speaker": "nandini",
+       "side": "R",
+       "text_ta": "வீரபாண்டியன் பற்றி ஒரு வரியும் இல்லையா?"
+      }
+     ]
+    },
+    {
+     "scene_en": "Extreme close-up on Vandiyathevan's face as in reference image, a bead of sweat, eyes flickering with unease and growing suspicion, dim warm light reflecting worry, day.",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "வந்தியத்தேவன் உள்ளம் சிலிர்க்கிறது.",
+     "bubbles": [
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "இவள் ஏன் இத்தனை ஆழமாக வினவுகிறாள்?"
+      }
+     ]
+    }
+   ],
+   "summary_ta": "நந்தினி ஆதித்த கரிகாலனின் ஓலையின் விவரங்களை நுணுக்கமாகக் கேட்க, வந்தியத்தேவன் எச்சரிக்கையுடன் பதில் சொல்கிறான்.",
+   "tomorrow_ta": "நந்தினியின் நோக்கம் என்ன?",
+   "story_so_far_ta": "கடம்பூர் சூழ்ச்சியைக் கண்ட வந்தியத்தேவன் நந்தினியின் மோதிரத்துடன் தஞ்சைக் கோட்டைக்குள் நுழைந்தான். காவலரை சமாளித்து பழுவூர் மாளிகைக்கு அழைத்துச் செல்லப்பட்டான். மாளிகையின் ஆடம்பரத்தைக் கண்டு வியந்த அவன், இளையராணி நந்தினியை எதிர்கொண்டான். அவளது அழகும் இனிய பேச்சும் அவனை மயக்க, அவன் தடுமாறினான். நந்தினி மென்மையான சொற்களால் நெருங்கி, ஆதித்த கரிகாலனின் ஓலையின் விவரங்களை நுணுக்கமாகக் கேட்கத் தொடங்கினாள். வீரபாண்டியன் பற்றிய குறிப்பு இருந்ததா என்று கூர்மையாக வினவ, வந்தியத்தேவன் எச்சரிக்கையுடன் பதில் சொல்ல முயன்றான். அவளது கேள்விகளின் ஆழத்தைக் கண்டு, இவள் ஏன் இத்தனை விவரம் அறிய விரும்புகிறாள் என்ற சந்தேகம் அவன் மனதில் எழ ஆரம்பித்தது."
+  }
+ },
+ {
   "date": "2026-12-16",
   "title": "நந்தினியின் மென்மையான வலை",
   "book": 1,

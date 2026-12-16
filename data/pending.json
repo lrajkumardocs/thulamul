@@ -1,1 +1,67 @@
-[]
+[
+ {
+  "headline": "தமிழ்நாட்டில் 40,000 பேருக்கு டெங்கு பாதிப்பா? தொடரும் நோய்ப் பரவல்",
+  "lines": [
+   "தமிழ்நாட்டில் டெங்கு காய்ச்சல் பாதிப்பு தொடர்ந்து அதிகரித்து வருவதாகத் தகவல்கள் வெளியாகி உள்ளன.",
+   "மாநிலம் முழுவதும் சுமார் நாற்பதாயிரம் பேர் வரை டெங்கு பாதிப்புக்கு உள்ளாகியிருக்கலாம் என்று குறிப்பிடப்படுகிறது.",
+   "இந்த எண்ணிக்கை குறித்து சுகாதாரத் துறையின் அதிகாரப்பூர்வ உறுதிப்படுத்தல் இதுவரை வெளியிடப்படவில்லை.",
+   "கொசு வளர்ச்சி காரணமாக பல்வேறு பகுதிகளில் நோய்ப் பரவல் தொடர்வதாகத் தெரிவிக்கப்படுகிறது.",
+   "முன்னெச்சரிக்கை நடவடிக்கைகளை மேற்கொள்ளுமாறு பொதுமக்களுக்கு அறிவுறுத்தப்பட்டுள்ளது."
+  ],
+  "closing": "டெங்கு பாதிப்பு எண்ணிக்கை தொடர்பான முழுமையான அதிகாரப்பூர்வ விவரம் இன்னும் வெளியிடப்படவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "health",
+  "entities": [
+   "தமிழ்நாடு",
+   "டெங்கு காய்ச்சல்",
+   "சுகாதாரத் துறை",
+   "கொசு வளர்ச்சி"
+  ],
+  "confidence": 0.3,
+  "en": {
+   "headline": "Tamil Nadu sees dengue affecting 40,000 people, spread continues",
+   "lines": [
+    "Reports indicate that dengue fever cases continue to rise across Tamil Nadu.",
+    "It is suggested that around forty thousand people across the state may have been affected by dengue.",
+    "Health department officials have not yet officially confirmed this figure.",
+    "The spread of the disease is reportedly continuing in several areas due to mosquito breeding.",
+    "Authorities have urged the public to take precautionary measures."
+   ],
+   "closing": "Complete official details regarding the number of dengue cases have not yet been released."
+  },
+  "front_cat": "health_emergency",
+  "image_query": "mosquito dengue awareness health",
+  "wiki_subject": "Dengue fever",
+  "person_en": "",
+  "urgent": true,
+  "affected": "மாநிலம்",
+  "flags": [
+   "numbers_conflict",
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "dc06412ae4d2",
+  "topic_ta": "சுகாதாரம்",
+  "published_at": "2026-12-17T04:35+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/16/40000-people-affected-by-dengue-disease-spread-continues-to-rise"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Denguerash.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · Dengue fever",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Dengue_fever",
+   "symbolic": false
+  },
+  "audio": "data/audio/dc06412ae4d2.mp3",
+  "created_ts": 1797462318.5953996,
+  "status": "pending"
+ }
+]
