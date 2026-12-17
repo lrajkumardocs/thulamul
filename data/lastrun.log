@@ -1,13 +1,12 @@
-[expire] dc06412ae4d2
-[fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 29 புதியவை
+[fetch] RBI: 6 புதியவை
+[fetch] ET Markets: 30 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 18 புதியவை
-[fetch] Dinamani TN: 26 புதியவை
-[fetch] BBC Tamil: 8 புதியவை
-[fetch] BBC World: 16 புதியவை
+[fetch] The Hindu TN: 23 புதியவை
+[fetch] Dinamani TN: 25 புதியவை
+[fetch] BBC Tamil: 11 புதியவை
+[fetch] BBC World: 19 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 27 புதியவை
+[fetch] ESPNcricinfo: 26 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
 [fetch] The Hindu Cinema: 22 புதியவை
 [fetch] Cinema Express: 30 புதியவை
@@ -17,29 +16,29 @@
 [fetch] The Hindu Faith: 1 புதியவை
 [fetch] The Hindu Health: 20 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 29 புதியவை
+[fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
-[fetch] Dinamani Health: 1 புதியவை
+[fetch] Dinamani Health: 0 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
 [fetch] ICAR: 0 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 30 புதியவை
-[fetch] The Hindu Legal: 26 புதியவை
+[fetch] Bar and Bench: 10 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 26 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
-[fetch] India Today: 19 புதியவை
+[fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
 [fetch] Dinamani India: 29 புதியவை
@@ -57,67 +56,62 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7faacb7389d0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 26 புதியவை
-[fetch] Dinamani Govt: 26 புதியவை
-[fetch] Times Govt Schemes: 20 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x785430cec250>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
+[fetch] Dinamani Govt: 25 புதியவை
+[fetch] Times Govt Schemes: 19 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 24 புதியவை
+[fetch] TN Police News: 26 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 735 → நிகழ்வுகள் 664
-[triage] 664 → 59 | காலி: tn:4, india:3, economy:3, govt:3, crime:3
-[திருத்தம்] தனிய விவகாரம் பற்றிய திரைப்படம் IFFK-இல் → தனிய விவகாரம் பற்றிய திரைப்படம் IFFK-இல்
-[tts-edge] 18d252fc1765: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] தனிய விவகாரம் பற்றிய திரைப்படம் IFFK-இல் வெளிவருகிறது
-[skip] வெளிநாட்டுத் தொடர் — ஆஸ்திரேலியா vs நিউசிலாந்து சோதனைத் தொடர
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci73wTym4f2iEqVPeMK8C'}
-[tts-edge] 59e18d853663: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] இந்தியா நிலக்கரிச் சுரங்க வெடிவிபத்தில் உயிரிழப்பு 33 ஆக உயர்வு
-[image] களஞ்சியம் (2 சொல்): சேலம் மாவட்டம் தலைவாசலில் ஐயப்ப பக
-[publish] சேலம் மாவட்டம் தலைவாசலில் ஐயப்ப பக்தர்கள் வேன் லாரியில் மோதி மூன்று பேர் பலி
-[skip] இது அரசுப் பத்திரங்களுக்கான பிணையமளிப்புத் தேர்வு தொடர்பான த
-[skip] நைஜீரியாவின் உள்நாட்டு மின்சாரப் பிரச்சினை — தமிழ்நாட்டு/இந்
-[திருத்தம்] அகல்விளக்கு பதிப்பக உரிமையாளர் மோகன் பிண → அகல்விளக்கு பதிப்பக உரிமையாளர் மோகன் பிண
-[image] களஞ்சியம் (2 சொல்): அகல்விளக்கு பதிப்பக உரிமையாளர் மோக
-[publish] அகல்விளக்கு பதிப்பக உரிமையாளர் மோகன் பிணை கோரிய மனு விசாரணை ஒத்திவைப்பு
-[skip] பிலிப்பைன்ஸ் உள்நாட்டு அரசியல். தமிழ்நாடு அல்லது இந்தியாவுடன
-[திருத்தம்] சட்டம் ஒழுங்கு குறித்து திமுக அரசை விமர் → சட்டம் ஒழுங்கு குறித்து திமுக அரசை விமர்
-[publish] சட்டம் ஒழுங்கு குறித்து திமுக அரசை விமர்சித்த எடப்பாடி கே.பழனிசாமி
-[skip] சீரியாவில் நடந்த ஐக்கிய நாடுகள் சமாதான படைக்கு எதிரான ஆக்கிர
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci74HTGQo1jZ8ZgdBc9cv'}
-[skip] வெளிநாட்டுப் போர்/மோதல் செய்திகள் — தமிழ்நாட்டு வாசகரின் அன்
-[skip] மூலத்தில் ஒரு தலைப்பு மட்டுமே உள்ளது, முழு உள்ளடக்கம் இல்லை;
-[skip] வெளிநாட்டு உள்ளூர் விபத்து — தமிழ்நாட்டு/இந்திய வாசகரின் அன்
-[skip] மூல உரையில் தலைப்பு மற்றும் ஒரு வரி மட்டுமே உள்ளது; எந்த வழக
-[skip] மூலத்தில் உள்ள தகவல் முரண்பாடானது மற்றும் சரிபார்க்க முடியாத
+[run] புதியவை 731 → நிகழ்வுகள் 672
+[triage] 672 → 71 | காலி: tn:3, sports:3, india:2, economy:2, govt:2
+[skip] வெளிநாட்டுத் தொடர் (இங்கிலாந்து-தென்னாப்பிரிக்கா இடையே). தமி
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் இல்லை; மேலும் இத
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7bLkkpTSXsJ1njvuDrH'}
+[skip] மூலத்தில் போதிய உறுதியான தகவல் இல்லை; 'முதல்வர் விஜய்' என்ற 
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7bQP9fE8hiENfuEqSXY'}
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] இது வழக்கமான ரிசர்வ் வங்கியின் கருவூலப் பத்திர ஏல முடிவு தொட
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci74SdpAG9zvexxzYSk7T'}
-[திருத்தம்] பழைய கடன் பத்திரங்களை மாற்றி புதிய பத்தி → 2027-28ல் முதிர்வடையும் பத்திரங்களை நீண்
-[தரம்] மூலத்தில் இல்லாத எண்: 128000, 125000 → ஒரு திருத்தம்
-[publish] 2027-28ல் முதிர்வடையும் பத்திரங்களை நீண்டகால பத்திரங்களுடன் மாற்றிக் கொண்ட அரசு
-[skip] உலக அரசியலின் உள்ளூர் மோதல் — தமிழ்நாட்டு/இந்திய வாசகரின் அன
-[skip] வெளிநாட்டுத் உள்நாட்டு அரசியல். இஸ்ரேல்-பாலஸ்தீன பிரச்சினை த
+[திருத்தம்] வீரமணி வழக்கு: ஐபிஎஸ் அதிகாரி அருண் உள்ள → வீரமணி வழக்கு: ஐபிஎஸ் அதிகாரி அருண் உள்ள
+[tts-edge] 549992b72784: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] வீரமணி வழக்கு: ஐபிஎஸ் அதிகாரி அருண் உள்ளிட்ட ஏழு காவல்துறையினரை இடைநீக்கம் செய்ய சென்னை உயர்நீதிமன்றம் அறைக்கூவல்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, நில விவகாரம் தொடர்பான விவர
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7bcns1ihzyD8djnCBbM'}
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] அமெரிக்க உள்நாட்டு நிதிமசோதா — தமிழ்நாட்டு/இந்திய வாசகரைப் ப
-[திருத்தம்] அரசுப் பள்ளி மாணவர் சீருடை நிறம் மாற்ற த → அரசுப் பள்ளி மாணவர் சீருடை நிறம் மாற்ற த
-[தரம்] தமிழ் அல்லாத எழுத்து: ु → ஒரு திருத்தம்
-[image] களஞ்சியம் (3 சொல்): அரசுப் பள்ளி மாணவர் சீருடை நிறம் ம
-[publish] அரசுப் பள்ளி மாணவர் சீருடை நிறம் மாற்ற தமிழ்நாடு அரசு குழு அமைப்பு
-[skip] வெளிநாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
+[skip] இது ஒரு சிறிய கூட்டுறவு வங்கிக்கு இந்திய ரிசர்வ் வங்கி விதித
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7bjjS64J7zDLrJTCFhH'}
+[skip] உலக செய்தி என்றாலும், பொருள் முழுவதும் தமிழ்நாட்டுக்கான பொரு
+[skip] இங்கிலாந்தின் மத்திய வங்கி வட்டி விகித முடிவு - இந்தியா/தமிழ
+[skip] வங்கதேசத்தின் உள்நாட்டு அரசியல் — தமிழ்நாட்டு வாசகரின் அறிந்
+[skip] தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்க்கைக்கு நேரடி தாக்கம் இல்லை
+[skip] பிலிப்பைன்ஸ் அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவி
+[tts-edge] ecda6e941401: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] அதிமுக ஆறு எம்எல்ஏ ராஜினாமா வழக்கை விசாரிக்கும் உச்ச நீதிமன்றம்
+[skip] வெளிநாட்டுக் அரசியல் — இஸ்ரேல்-பலஸ்தீன் பிரச்சினை தமிழ்நாட்ட
+[skip] மூலத்தில் உள்ள தகவல் முரணானது — தமிழ்நாட்டின் தற்போதைய முதலம
+[skip] பிரிட்டன் உள் அரசியல் — தமிழ்நாடு/இந்திய வாசகரைப் பாதிக்கவில
+[திருத்தம்] மேட்டுப்பாளையம் குன்னூர் மலைப்பாதை விரைவ → மேட்டுப்பாளையம்-குன்னூர் மலைப்பாதை விரைவ
+[image] களஞ்சியம் (2 சொல்): மேட்டுப்பாளையம்-குன்னூர் மலைப்பாதை
+[publish] மேட்டுப்பாளையம்-குன்னூர் மலைப்பாதை விரைவு சீரமைப்புக்கு முதலமைச்சர் வேண்டுகோள்
+[skip] வெளிநாட்டுப் பிராந்திய அரசியல் — இஸ்ரேல்-பாலஸ்தீன முரண்பாட்ட
+[திருத்தம்] வணிக வளாக திட்ட அனுமதி குறித்து பழனிசாமி → சினிமா மால் திட்ட அனுமதி குறித்து பழனிசா
+[hold] சினிமா மால் திட்ட அனுமதி குறித்து பழனிசாமி கேள்வி
+[திருத்தம்] தனியார் பள்ளி கட்டண நிர்ணய குழுத் தலைவரா → தனியார் பள்ளி கட்டண நிர்ணய குழுத் தலைவரா
+[image] களஞ்சியம் (2 சொல்): தனியார் பள்ளி கட்டண நிர்ணய குழுத் 
+[publish] தனியார் பள்ளி கட்டண நிர்ணய குழுத் தலைவராக ஓய்வுபெற்ற நீதிபதி விமலா நியமனம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7cA55wjJuSdfdx4GYNW'}
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; வழக்கின் விவரங்கள், யார் த
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: முஸ்லிம்களுக்கு எப்போதும் துணையாக 
+[publish] முஸ்லிம்களுக்கு எப்போதும் துணையாக இருப்பேன்: தவெக தலைவர் விஜய் உறுதி
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] தিউனிசியா அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவில்ல
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; யார், எப்போது, எங்கே நடந்த
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; யார் அமைச்சர், எந்த சரணாலய
-[திருத்தம்] தனியார் பள்ளிகள் கூடுதல் கட்டணம்: ஓய்வுப → தனியார் பள்ளிகள் கூடுதல் கட்டணம்: ஓய்வுப
-Traceback (most recent call last):
-  File "/home/runner/work/thulamul/thulamul/pipeline/run.py", line 2221, in <module>
-    main()
-  File "/home/runner/work/thulamul/thulamul/pipeline/run.py", line 1858, in main
-    story["flags"] = sorted(set(story.get("flags", []) + extra_flags))
-                                ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
-TypeError: unsupported operand type(s) for +: 'dict' and 'list'
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7cPX6jcUsGoA5UuLy8i'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7cT1aaWct7ywX3HXS7Y'}
+[filler] tech கட்டுரை
+[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
+[market] தங்கம் 22K ₹11260 · சென்செக்ஸ் 83527
+[weather] புதுப்பிக்கப்பட்டது
+[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
+[done] feed 300 · pending 1 · எழுதியவை 6
