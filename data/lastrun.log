@@ -1,20 +1,20 @@
-[fetch] RBI: 6 புதியவை
-[fetch] ET Markets: 30 புதியவை
+[fetch] RBI: 5 புதியவை
+[fetch] ET Markets: 29 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 23 புதியவை
-[fetch] Dinamani TN: 25 புதியவை
-[fetch] BBC Tamil: 11 புதியவை
-[fetch] BBC World: 19 புதியவை
+[fetch] The Hindu TN: 17 புதியவை
+[fetch] Dinamani TN: 21 புதியவை
+[fetch] BBC Tamil: 7 புதியவை
+[fetch] BBC World: 18 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 26 புதியவை
+[fetch] ESPNcricinfo: 25 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
 [fetch] The Hindu Cinema: 22 புதியவை
 [fetch] Cinema Express: 30 புதியவை
-[fetch] The Hindu Tech: 29 புதியவை
+[fetch] The Hindu Tech: 28 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 20 புதியவை
+[fetch] The Hindu Faith: 0 புதியவை
+[fetch] The Hindu Health: 21 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
@@ -28,7 +28,7 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 10 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
 [fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
@@ -56,62 +56,78 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x785430cec250>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f576be26990>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 25 புதியவை
+[fetch] Dinamani Govt: 21 புதியவை
 [fetch] Times Govt Schemes: 19 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 26 புதியவை
+[fetch] TN Police News: 25 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 731 → நிகழ்வுகள் 672
-[triage] 672 → 71 | காலி: tn:3, sports:3, india:2, economy:2, govt:2
-[skip] வெளிநாட்டுத் தொடர் (இங்கிலாந்து-தென்னாப்பிரிக்கா இடையே). தமி
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் இல்லை; மேலும் இத
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7bLkkpTSXsJ1njvuDrH'}
-[skip] மூலத்தில் போதிய உறுதியான தகவல் இல்லை; 'முதல்வர் விஜய்' என்ற 
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7bQP9fE8hiENfuEqSXY'}
+[run] புதியவை 697 → நிகழ்வுகள் 641
+[triage] 641 → 86 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[skip] வெளிநாட்டுத் தேர்வு அல்ல என்றாலும், இந்தியா முழுவதும் பொதுவா
+[skip] மத்திய அரசின் CGHS (Central Government Health Scheme) அமைப்ப
+[skip] IFFK (International Film Festival of Kerala) என்பது கேரள மாந
+[skip] வெளிநாட்டுத் தொடர் — சூழலாக இந்திய அணியோ, தமிழ்நாட்டு வீரரோ,
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7wa7nYtXpA4BALx8e8s'}
+[திருத்தம்] இந்தியா ஐரோப்பிய ஒன்றியம் இடையே வரலாற்று → இந்தியாவும் ஐரோப்பிய ஒன்றியமும் வரலாற்று
+[tts-edge] 3b187a91a622: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] இந்தியாவும் ஐரோப்பிய ஒன்றியமும் வரலாற்று சுதந்திர வர்த்தக ஒப்பந்தத்தில் கையெழுத்து
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7wgDXkHNjPdTp2yrfmA'}
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[திருத்தம்] வீரமணி வழக்கு: ஐபிஎஸ் அதிகாரி அருண் உள்ள → வீரமணி வழக்கு: ஐபிஎஸ் அதிகாரி அருண் உள்ள
-[tts-edge] 549992b72784: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] வீரமணி வழக்கு: ஐபிஎஸ் அதிகாரி அருண் உள்ளிட்ட ஏழு காவல்துறையினரை இடைநீக்கம் செய்ய சென்னை உயர்நீதிமன்றம் அறைக்கூவல்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, நில விவகாரம் தொடர்பான விவர
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7bcns1ihzyD8djnCBbM'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7wnU61iz3ixrMsRAePt'}
+[தரம்] தமிழ் அல்லாத எழுத்து: ল → ஒரு திருத்தம்
+[image] களஞ்சியம் (3 சொல்): சிரியாவில் இஸ்ரேல் தாக்குதலில் நான
+[tts-edge] 010770001882: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] சிரியாவில் இஸ்ரேல் தாக்குதலில் நான்கு நேபாள அமைதிப் படை வீரர்கள் பலி
+[skip] நைஜீரியாவின் உள்நாட்டு மின் உள்கட்டமைப்புச் சிக்கல், உலக முக
+[திருத்தம்] பெரு நாட்டில் நிலச்சரிவு, பதின்மூன்று பே → பெரு நாட்டில் நிலச்சரிவு, குறைந்தபட்சம் 
+[publish] பெரு நாட்டில் நிலச்சரிவு, குறைந்தபட்சம் 13 பேர் பலி
+[publish] ஈரான் போரால் பணவீக்கம்; ஐரோப்பிய மத்திய வங்கி வட்டி விகிதம் உயர்வு
+[திருத்தம்] அதிமுக பொதுச்செயலாளர் நடவடிக்கை கேள்வி எ → அதிமுக உறுப்பினர்கள் பழனிசாமியின் நடவடிக
+[publish] அதிமுக உறுப்பினர்கள் பழனிசாமியின் நடவடிக்கைகளுக்கு எதிர்ப்பு — உயர்நீதிமன்றில் வழக்கு
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] இது ஒரு சிறிய கூட்டுறவு வங்கிக்கு இந்திய ரிசர்வ் வங்கி விதித
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7bjjS64J7zDLrJTCFhH'}
-[skip] உலக செய்தி என்றாலும், பொருள் முழுவதும் தமிழ்நாட்டுக்கான பொரு
-[skip] இங்கிலாந்தின் மத்திய வங்கி வட்டி விகித முடிவு - இந்தியா/தமிழ
-[skip] வங்கதேசத்தின் உள்நாட்டு அரசியல் — தமிழ்நாட்டு வாசகரின் அறிந்
-[skip] தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்க்கைக்கு நேரடி தாக்கம் இல்லை
-[skip] பிலிப்பைன்ஸ் அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவி
-[tts-edge] ecda6e941401: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] அதிமுக ஆறு எம்எல்ஏ ராஜினாமா வழக்கை விசாரிக்கும் உச்ச நீதிமன்றம்
-[skip] வெளிநாட்டுக் அரசியல் — இஸ்ரேல்-பலஸ்தீன் பிரச்சினை தமிழ்நாட்ட
-[skip] மூலத்தில் உள்ள தகவல் முரணானது — தமிழ்நாட்டின் தற்போதைய முதலம
-[skip] பிரிட்டன் உள் அரசியல் — தமிழ்நாடு/இந்திய வாசகரைப் பாதிக்கவில
-[திருத்தம்] மேட்டுப்பாளையம் குன்னூர் மலைப்பாதை விரைவ → மேட்டுப்பாளையம்-குன்னூர் மலைப்பாதை விரைவ
-[image] களஞ்சியம் (2 சொல்): மேட்டுப்பாளையம்-குன்னூர் மலைப்பாதை
-[publish] மேட்டுப்பாளையம்-குன்னூர் மலைப்பாதை விரைவு சீரமைப்புக்கு முதலமைச்சர் வேண்டுகோள்
-[skip] வெளிநாட்டுப் பிராந்திய அரசியல் — இஸ்ரேல்-பாலஸ்தீன முரண்பாட்ட
-[திருத்தம்] வணிக வளாக திட்ட அனுமதி குறித்து பழனிசாமி → சினிமா மால் திட்ட அனுமதி குறித்து பழனிசா
-[hold] சினிமா மால் திட்ட அனுமதி குறித்து பழனிசாமி கேள்வி
-[திருத்தம்] தனியார் பள்ளி கட்டண நிர்ணய குழுத் தலைவரா → தனியார் பள்ளி கட்டண நிர்ணய குழுத் தலைவரா
-[image] களஞ்சியம் (2 சொல்): தனியார் பள்ளி கட்டண நிர்ணய குழுத் 
-[publish] தனியார் பள்ளி கட்டண நிர்ணய குழுத் தலைவராக ஓய்வுபெற்ற நீதிபதி விமலா நியமனம்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7cA55wjJuSdfdx4GYNW'}
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; வழக்கின் விவரங்கள், யார் த
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: முஸ்லிம்களுக்கு எப்போதும் துணையாக 
-[publish] முஸ்லிம்களுக்கு எப்போதும் துணையாக இருப்பேன்: தவெக தலைவர் விஜய் உறுதி
+[image] களஞ்சியம் (2 சொல்): ஐந்து கோடி காசோலை மோசடி வழக்கில் வ
+[publish] ஐந்து கோடி காசோலை மோசடி வழக்கில் வனத்துறை அமைச்சர் நீதிமன்றில் ஆஜர்
+[skip] மூலத்தில் ஒரே வரித் தலைப்பு மட்டுமே உள்ளது; விவரங்கள் (யார் 
+[skip] தமிழ்நாட்டு செய்தி - world குறிப்பிற்குப் பொருந்தாது
+[திருத்தம்] பாஜக கூட்டணி பேச்சு, ஸ்டாலின் மறுக்கவில் → பாஜக கூட்டணி பேச்சு, ஸ்டாலின் மறுக்கவில்
+[தரம்] தமிழ் அல்லாத எழுத்து: এ → ஒரு திருத்தம்
+[publish] பாஜக கூட்டணி பேச்சு, ஸ்டாலின் மறுக்கவில்லை என சிபிஎம் கேள்வி
+[skip] உலக செய்தி குறிப்பு இருந்தாலும், இது கேரளாவின் உள்ளூர் நீதிம
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் (என்ன
+[skip] வெளிநாட்டுத் தபால் விபத்து — தமிழ்நாடு/இந்தியாவுடன் நேரடித் 
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7cPX6jcUsGoA5UuLy8i'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci7cT1aaWct7ywX3HXS7Y'}
-[filler] tech கட்டுரை
-[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11260 · சென்செக்ஸ் 83527
+[skip] வெளிநாட்டுக் கடல்ச் சம்பவம் — தமிழ்நாட்டு/இந்திய வாசகரின் அன
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, மழை அளவு, மாவட்டங்கள், தேத
+[skip] வெளிநாட்டு உள்ளூர் குற்றச் செய்தி — ஆஸ்திரேலிய நிகழ்வு, தமிழ
+[publish] சட்டம் ஒழுங்கு குறித்து முதல்வர் விஜய் மீது கனிமொழி கேள்வி
+[skip] நিউயார்க் நகரின் உள்ளூர் குற்றச் சம்பவம். தமிழ்நாடு அல்லது இ
+[skip] வெளிநாட்டுத் தகவல் — அமெரிக்கா-வளைகுடா நாடுகளுக்கு இடையே. தம
+[skip] அமெரிக்க உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வாசகரைப் பாதி
+[skip] வெளிநாட்டுக் உள்நாட்டு அரசியல். தமிழ்நாடு அல்லது இந்திய வாசக
+[skip] வெளிநாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
+[skip] வெளிநாட்டுப் பொருளாதாரக் கொள்கை — தமிழ்நாட்டு/இந்திய வாசகரைப
+[skip] வெளிநாட்டுத் தொலைநிலை உதவி அறிவிப்பு — தமிழ்நாட்டு/இந்திய வா
+[skip] வெனிசுவேலா அரசியல் — தமிழ்நாட்டு / இந்திய வாசகரைப் பாதிக்கவி
+[skip] வெளிநாட்டுத் தொடர்பான ஆபத்து நிகழ்வு. தமிழ்நாட்டு/இந்திய வாச
+[skip] அமெரிக்க உள்நாட்டு அரசியல். தமிழ்நாடு அல்லது இந்திய வாசகரைப்
+[skip] வெளிநாட்டுக் கோட்பாட்டுச் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரை
+[skip] வெளிநாட்டுத் தொழில்நுட்பக் நிறுவனத்தின் அபராதம் — தமிழ்நாட்ட
+[publish] மத்திய கிழக்கு கப்பல் தாக்குதல்களால் உலக எண்ணெய் விலை உயர்வு
+[comic] கதை: நந்தினியின் கூர்மையான வினா
+[comic] பலகை 1 தயார்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.93) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.84) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2 தயார்
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2026-12-18.png · நாள் 100
+[rasi] ராசிபலன் தயார்
+[market] தங்கம் 22K ₹11362 · சென்செக்ஸ் 83527
 [weather] புதுப்பிக்கப்பட்டது
-[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
-[done] feed 300 · pending 1 · எழுதியவை 6
+[done] feed 300 · pending 1 · எழுதியவை 9
