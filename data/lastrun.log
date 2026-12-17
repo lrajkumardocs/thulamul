@@ -1,22 +1,22 @@
 [fetch] RBI: 10 புதியவை
 [fetch] ET Markets: 30 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 26 புதியவை
-[fetch] Dinamani TN: 22 புதியவை
+[fetch] The Hindu TN: 22 புதியவை
+[fetch] Dinamani TN: 19 புதியவை
 [fetch] BBC Tamil: 7 புதியவை
-[fetch] BBC World: 17 புதியவை
-[fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 27 புதியவை
+[fetch] BBC World: 13 புதியவை
+[fetch] Al Jazeera: 18 புதியவை
+[fetch] ESPNcricinfo: 26 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 24 புதியவை
+[fetch] The Hindu Cinema: 23 புதியவை
 [fetch] Cinema Express: 30 புதியவை
 [fetch] The Hindu Tech: 29 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 25 புதியவை
+[fetch] The Hindu Faith: 2 புதியவை
+[fetch] The Hindu Health: 24 புதியவை
 [fetch] The Hindu Agriculture: 1 புதியவை
-[fetch] FreeJobAlert: 27 புதியவை
+[fetch] FreeJobAlert: 22 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -28,7 +28,7 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
+[fetch] Bar and Bench: 1 புதியவை
 [fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
@@ -41,7 +41,7 @@
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 30 புதியவை
+[fetch] Dinamani India: 29 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
@@ -56,9 +56,9 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x719eabc90e90>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7e35a3cd9bd0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 22 புதியவை
+[fetch] Dinamani Govt: 19 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
@@ -67,65 +67,58 @@
 [fetch] Dinamani Crime: 0 புதியவை
 [fetch] TN Police News: 29 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 728 → நிகழ்வுகள் 652
-[triage] 652 → 78 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[skip] இரு மூலங்களும் தமிழ்நாட்டுடன் தொடர்பில்லை — IISER திருவனந்தப
-[skip] வெளிநாட்டுத் மருத்துவக் கல்வி தொடர்பான தேசிய அளவிலான நிர்வாக
-[skip] வெளிநாட்டுப் பத்திரிகை விமர்சனம் — தமிழ்நாட்டு வாசகரின் அறிவ
-[skip] IPL வெளிநாட்டு விளையாட்டு — தமிழ்நாட்டு வாசகரின் முதல் অগ্রা
-[tts-edge] 75a52138830e: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] சிரியாவில் இஸ்ரேல் தாக்குதலில் நான்கு ஐநா அமைதிப்படை வீரர்கள் பலி
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6EFAfNotdTbPzA1EzYN'}
-[தரம்] தமிழ் அல்லாத எழுத்து: ēرচ → ஒரு திருத்தம்
+[run] புதியவை 700 → நிகழ்வுகள் 627
+[triage] 627 → 50 | காலி: tn:5, india:4, govt:4, economy:3, crime:3
+[skip] மகாராஷ்டிரா மாநிலத்தின் உள்ளூர் வருவாய் ஊழியர் வேலைவாய்ப்பு 
+[skip] ஒரு நபরின் மருத்துவ வழக்கு — தனிநபர் மருத்துவ விவரம், செய்தி
+[skip] Oscar விருதுகளுக்கான சுருக்கத் திரைப்படங்கள் பட்டியல் — தமிழ
+[skip] வெளிநாட்டு நாடில் நடக்கும் கிரிக்கெட் தொடரியல் (Sri Lanka vs
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
 [நகல்] ஏற்கனவே வெளியானது: சிரியாவில் இஸ்ரேல் தாக்குதலில் நான்கு ஐநா அமைதிப்படை வீரர்கள
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6ENWA66wMevny3nMPg6'}
-[tts-edge] 2c6b93fc48f5: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] பத்திரிகையாளர்களைச் சிறையில் அடைப்பதில் இஸ்ரேல் உலகில் இரண்டாவது இடம்
-[திருத்தம்] போப் லியோ இஸ்ரேல் அதிபருடன் பேசி காசா பி → போப் லியோ இஸ்ரேல் அதிபருடன் பேசி காசா, ம
-[publish] போப் லியோ இஸ்ரேல் அதிபருடன் பேசி காசா, மேற்குக் கரைப் பிரச்சினையில் கவலை தெரிவிப்பு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6EZ2obnvTxSkA1cGLp2'}
-[publish] அரசுப் பணிகளில் திருநங்கையருக்குத் தனி இடஒதுக்கீடு வகுக்க உயர்நீதிமன்றம் உத்தரவு
-[திருத்தம்] எஃகு ஆலையில் விபத்து எட்டு புலம்பெயர் தொ → எஃகு ஆலையில் விபத்து: எட்டு புலம்பெயர் த
-[publish] எஃகு ஆலையில் விபத்து: எட்டு புலம்பெயர் தொழிலாளர்களுக்குக் கடும் தீக்காயம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6YvaHs9cqbcbh8VcYRc'}
+[tts-edge] 611fb4bbe864: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] காஸாவில் சிகிச்சை தாமதத்தால் இணைந்து பிறந்த குழந்தைகள் மரணம்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] மூலத்தில் ஒரே வரித் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் இல்லை.
-[image] களஞ்சியம் (2 சொல்): ஆம்ஸ்ட்ராங் கொலை வழக்கில் சிபிஐ மன
-[publish] ஆம்ஸ்ட்ராங் கொலை வழக்கில் சிபிஐ மனு, பொன்னை பாலு பதிலளிக்க உத்தரவு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6EvbRjVVLAgjuH7N7G2'}
-[skip] பிரான்சின் உள்நாட்டு அரசியல். தமிழ்நாடு அல்லது இந்திய வாசகரை
-[தரம்] தமிழ் அல்லாத எழுத்து: कि → ஒரு திருத்தம்
-[hold] தமிழ்நாட்டில் 40,000 பேருக்கு டெங்கு பாதிப்பா? தொடரும் நோய்ப் பரவல்
-[skip] அமெரிக்காவின் உள்நாட்டு குற்றச் செய்தி — தமிழ்நாட்டுக்கோ இந்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரமான உரை இல்லை; யார் என
-[skip] Latvia-ன் உள்நாட்டு சட்ட வழக்கு; தமிழ்நாடு அல்லது இந்திய வாச
+[திருத்தம்] நில விவகாரத்தில் தலையிட முதல்வர் விரும்ப → விண்ணப்பம் அதிவேகமாகப் பரிசீலனை! முதல்வர
+[tts-edge] 74049c57b417: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] விண்ணப்பம் அதிவேகமாகப் பரிசீலனை! முதல்வர் நில விவகாரத்தில் தலையிட விரும்பவில்லை: உயர்நீதிமன்றம்
+[skip] வங்கக் மாநிலத்தின் உள்ளூர் விபத்து. தமிழ்நாட்டு வாசகரின் அன்
+[skip] உலக நிகழ்வு — உக்ரேன்-ரஷ்யா போர் தொடர்பான குற்ற வழக்கு. தமிழ
+[skip] வெளிநாட்டு உள்ளூர் நிலை வெறுமனே காலப்போக்கில் அறிவிப்பாக இரு
+[skip] வெளிநாட்டுத் தகவல் — சவூதி அரேபியா மற்றும் ஹூதி இடையேயான தகர
+[skip] வெளிநாட்டுத் தலைமுறை குறிப்பாக — ஜிபூட்டிக்கு அருகிலான கடலில
+[skip] மாலി நாட்டின் உள்ளூர் நிகழ்வு. தமிழ்நாட்டு/இந்திய வாசகரைப் ப
+[publish] எல்லை நிர்ணயப் பிரச்சினையில் தமிழ்நாடு முக்கியப் பங்காற்றியது: ஜே.பி.நாடா
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] வெளிநாட்டுக் குற்றச் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரைப் பா
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, சம்பவத்தின் விவரங்கள் (என்
-[skip] வெளிநாட்டுப் பிற்கொலனியவாத அரசியல் — தமிழ்நாட்டு/இந்திய வாசக
-[skip] இது இஸ்ரேல்-பலஸ்தீன் உள் அரசியல்; தமிழ்நாட்டு வாசகரைப் பாதிக
-[skip] உலக அரசியலின் ஒரு சிறிய நிகழ்வு — ட்ரம்ப்பின் பத்திரிகை மொழி
-[skip] வெளிநாட்டு உள்நாட்டு குற்றச் செய்தி — தமிழ்நாட்டு/இந்திய வாச
-[skip] லெபனான் உள் அரசியல். தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவில்
-[skip] அமெரிக்கா-சூடான் குடியேற்ற கொள்கை தமிழ்நாடு/இந்தியா வாசகரைப்
-[skip] உலக நிகழ்வு — லெபனான் உள் அரசியல், உள்ளூர் கழிவு மேலாண்மை। த
-[skip] வெளிநாட்டுத் தொடர்பான அமெரிக்க உள்நாட்டு சட்டப்பூச்சு விவகார
-[skip] வெளிநாட்டுத் திரைப்படத் தகவல் — தமிழ்நாட்டு/இந்திய வாசகரின் 
-[skip] அமெரிக்க உள்நாட்டு சட்ட வழக்கு — தமிழ்நாடு/இந்திய வாசகரைப் ப
-[திருத்தம்] தொகுதி மறுவரையறையை இட ஒதுக்கீட்டுடன் இணை → தொகுதி மறுவரையறையை மகளிர் இட ஒதுக்கீட்டு
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: தொகுதி மறுவரையறையை மகளிர் இட ஒதுக்
-[publish] தொகுதி மறுவரையறையை மகளிர் இட ஒதுக்கீட்டுடன் இணைக்கும் பாஜக எனக் குற்றச்சாட்டு
-[cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: தொகுதி மறுவரையறை மகளிர் இடஒதுக்கீட்டுடன் இணைப்பது நியாயமா?
-[comic] கதை: ஓலையின் ரகசியம்
-[comic] பலகை 1 தயார்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.98) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.82) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-17.png · நாள் 99
-[rasi] ராசிபலன் தயார்
-[market] தங்கம் 22K ₹11177 · சென்செக்ஸ் 83528
+[image] களஞ்சியம் (2 சொல்): தமிழ்நாடு முழுவதும் முழுமையான உடல்
+[publish] தமிழ்நாடு முழுவதும் முழுமையான உடல்நல பரிசோதனை ஆய்வக சோதனைகள் தனியாருக்கு ஒப்படைப்பு
+[திருத்தம்] தமிழகத்தில் போதை மறுவாழ்வு மையங்கள் அதிக → தமிழகத்தில் போதை மறுவாழ்வு மையங்கள் அதிக
+[image] களஞ்சியம் (2 சொல்): தமிழகத்தில் போதை மறுவாழ்வு மையங்கள
+[publish] தமிழகத்தில் போதை மறுவாழ்வு மையங்கள் அதிகரிப்பு: மத்திய அமைச்சர் ஜே.பி.நட்டா அறிவிப்பு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6ZYYS1BJPdC76wp73yt'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6Zc7mYiHKdRiJgkv4KT'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6ZfUfjR4Wd49fUfxt3x'}
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் (சூழல
+[skip] UN secretary-general பதவிக்கான தேர்வு ஐக்கிய நாட்டின் உள்নாட
+[skip] வெளிநாட்டுத் துறைச் செய்திகளில் அமெரிக்கா உள் சட்ட வழக்கு தம
+[skip] பிலிப்பைன்ஸ் உள்நாட்டு அரசியல். தமிழ்நாடு அல்லது இந்திய வாசக
+[skip] இவை உத்தரப் பிரதேசம் (MNNIT அலகாபாத்) மற்றும் ஹரியானா (IIIT 
+[skip] சத்தீஸ்கரில் உள்ளூர் போராட்டம் தொடர்பான சம்பவம் - தமிழ்நாட்ட
+[publish] மேற்கு வங்க சுரங்க வெடிவிபத்தில் பதினெட்டு பேர் உயிரிழப்பு, நாற்பது பேர் காணாமல்
+[skip] மகாராஷ்டிரா மாநிலத்தின் உள்ளாட்சித் தேர்தல் தொடர்பான உள்ளூர்
+[skip] இது பெங்களூரு நகர உள்ளூர் சாலைத் திட்டங்கள் பற்றிய செய்தி — 
+[skip] உல்லாசவிபரம். தனிநபர் ஆன்மிக நோன்பு பற்றிய செய்தி தமிழ்நாட்ட
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: How Chennai-based Ereena is reimagining eri silk
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci6Zuakz3Q1BzP14xnYfL'}
+[brief] காலை brief தயார்
+[jobs] தொகுப்பு 12
+[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[market] தங்கம் 22K ₹11226 · சென்செக்ஸ் 83528
 [weather] புதுப்பிக்கப்பட்டது
-[image] 1 குறியீட்டுப் படங்கள் சேர்க்கப்பட்டன
-[done] feed 300 · pending 1 · எழுதியவை 8
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
+  warnings.warn(message, FutureWarning)
+[push] 1 அறிவிப்புகள்
+[done] feed 300 · pending 1 · எழுதியவை 6
