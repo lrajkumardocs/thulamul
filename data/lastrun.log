@@ -1,23 +1,23 @@
-[fetch] RBI: 8 புதியவை
+[fetch] RBI: 10 புதியவை
 [fetch] ET Markets: 28 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 12 புதியவை
-[fetch] Dinamani TN: 27 புதியவை
-[fetch] BBC Tamil: 7 புதியவை
-[fetch] BBC World: 18 புதியவை
+[fetch] The Hindu TN: 16 புதியவை
+[fetch] Dinamani TN: 22 புதியவை
+[fetch] BBC Tamil: 9 புதியவை
+[fetch] BBC World: 14 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 23 புதியவை
+[fetch] ESPNcricinfo: 25 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 19 புதியவை
+[fetch] The Hindu Cinema: 18 புதியவை
 [fetch] Cinema Express: 30 புதியவை
-[fetch] The Hindu Tech: 27 புதியவை
+[fetch] The Hindu Tech: 26 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 1 புதியவை
 [fetch] The Hindu Health: 20 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
-[fetch] Sarkari Result: 0 புதியவை
+[fetch] Sarkari Result: 10 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
@@ -28,7 +28,7 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 15 புதியவை
+[fetch] Bar and Bench: 8 புதியவை
 [fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
@@ -39,12 +39,12 @@
 [fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
-[fetch] Indian Express India: 0 புதியவை
+[fetch] Indian Express India: 30 புதியவை
 [fetch] Business Standard India: 0 புதியவை
 [fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
-[fetch] Indian Express Cinema: 0 புதியவை
+[fetch] Indian Express Cinema: 2 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
 [fetch] Sportstar: 30 புதியவை
@@ -56,73 +56,79 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f23e54e3ad0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f21772d2750>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 27 புதியவை
+[fetch] Dinamani Govt: 22 புதியவை
 [fetch] Times Govt Schemes: 19 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 23 புதியவை
+[fetch] TN Police News: 25 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 714 → நிகழ்வுகள் 659
-[triage] 659 → 73 | காலி: india:3, crime:3, health:3, cinema:3, sports:3
-[skip] AHDS (ataxia-telangiectasia) செய்திக்கான முழு தமிழ் மூல உரை 
-[skip] சினிமா/கலை — தமிழ்நாட்டுத் தொடர்பு இருந்தாலும், இது ஆவணப் பட
-[skip] வெளிநாட்டுத் தொடர் — தமிழ்நாட்டு/இந்திய அணி/வீரர் அல்ல, தமிழ
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[திருத்தம்] இந்தியக் கரி சுரங்கத்தில் வெடிப்பு, பலிய → இந்தியக் கரிசுரங்கத்தில் வெடிப்பு, பலியா
-[tts-edge] 5b0080ee08eb: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] இந்தியக் கரிசுரங்கத்தில் வெடிப்பு, பலியானோர் எண்ணிக்கை 42ஆக உயர்வு
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci97PQGMPFwVH9sqNS4TP'}
-[திருத்தம்] தவெக பொறுப்பாளர் ஊழியரைத் தாக்கிய வழக்கி → தவெக பொறுப்பாளர் ஊழியரைத் தாக்கிய வழக்கி
-[image] களஞ்சியம் (2 சொல்): தவெக பொறுப்பாளர் ஊழியரைத் தாக்கிய 
-[tts-edge] 49a03adad4ba: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[hold] தவெக பொறுப்பாளர் ஊழியரைத் தாக்கிய வழக்கில் கைது, கட்சியிலிருந்து நீக்கம்
-[skip] தெலங்கானா மாநிலத்தின் உள்ளூர் குற்றச் சம்பவம். தமிழ்நாட்டுக்
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] உலக செய்திக் துறையில் தமிழ்நாட்டுக் குற்றவழக்கு பொருந்தாது। 
-[skip] மூலச் செய்தியில் 'முதல்வர் விஜய்' என்று குறிப்பிடப்பட்டுள்ளத
-[skip] உலக செய்திகள் பொதுவாக வேண்டாம். இது ரஷ்யா-உக்ரைன் மோதல் — தம
-[திருத்தம்] பயிர் சேத பிரச்சினை: பேரவை சிறப்புக் கூட → பயிர் சேத பிரச்சினை: சட்டமன்றத்தின் சிறப
-[publish] பயிர் சேத பிரச்சினை: சட்டமன்றத்தின் சிறப்புக் கூட்டம் கோரி ஸ்டாலின் கடிதம்
-[skip] வெளிநாட்டு நபரின் உள்நாட்டு சட்ட வழக்கு — தமிழ்நாடு/இந்திய வ
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் (யார்
-[skip] உலக நிகழ்வு என்றாலும் தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கும்
-[திருத்தம்] பரந்தூர் விமான நிலைய திட்டம்: பதில் அளிக → பரந்தூர் விமான நிலைய திட்டம்: பதில் அளிக
-[publish] பரந்தூர் விமான நிலைய திட்டம்: பதில் அளிக்க மத்திய, மாநில அரசுக்கு சென்னை உயர் நீதிமன்றம் உத்தரவு
-[skip] நியூயார்க் நகரின் உள்ளூர் குற்றச் சம்பவம்; தமிழ்நாடு அல்லது 
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] வெளிநாட்டுக் பொருளாதாரக் கொள்கை — தமிழ்நாட்டு/இந்திய வாசகரைக
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, சம்பவம் பற்றிய விவரங்கள் (
-[skip] அமெரிக்க உள்நாட்டு அரசியல் — தமிழ்நாடு/இந்தியা வாசகரைப் பாதி
-[திருத்தம்] தமிழகத்தின் முதல் எய்ம்ஸ் மருத்துவமனை ஜன → தமிழகத்தின் முதல் எய்ம்ஸ் மருத்துவமனை ஜன
-[publish] தமிழகத்தின் முதல் எய்ம்ஸ் மருத்துவமனை ஜனவரி 15-இல் திறப்பு
-[skip] நைஜீரியாவின் உள்ளூர் சமுதாய மோதல். தமிழ்நாடு அல்லது இந்திய வ
-[skip] ஈராக்கில் ஒரு நிரவதை அமைப்பின் கூட்டத்தை இராணுவ பிடிப்பது — 
-[skip] வெளிநாட்டுப் போர்க் கொள்கை — தமிழ்நாட்டு/இந்திய வாசகரின் அன்
-[skip] உலக நிகழ்வு — தமிழ்நாட்டு வாசகரைப் நேரடியாகப் பாதிக்கவில்லை.
-[skip] பிரிட்டனின் உள்நாட்டு அரசியல். தமிழ்நாடு அல்லது இந்திய வாசகர
-[skip] இஸ்ரேலின் உள்நாட்டு அரசியல் — நெதன்யாகுவுக்கும் புதிய அரசுக்
-[skip] உலக பொருளாதாரச் செய்திதான் என்றாலும், ஜப்பான் மட்டுமே பாதிக்
-[skip] வெளிநாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் நேரடிப் பா
-[skip] வெளிநாட்டுப் பொதுவரைச் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரைப் 
-[skip] பாக்கிஸ்தான்-இந்தியா-ஆப்கானிஸ்தான் முக்கூட்ட அரசியல். தமிழ்ந
-[skip] கோசோவோ முன்னாள் பிரதமரின் உள்நாட்டு சம்பவம். தமிழ்நாடு/இந்தி
-[திருத்தம்] 70,000 ஏக்கர் நில ஆய்வு கோரி கலிங்கராயன் → 70,000 ஏக்கர் நில ஆய்வு கோரி கலிங்கராயன்
-[image] களஞ்சியம் (3 சொல்): 70,000 ஏக்கர் நில ஆய்வு கோரி கலிங்
-[publish] 70,000 ஏக்கர் நில ஆய்வு கோரி கலிங்கராயன் விவசாயிகள்
-[திருத்தம்] வண்டலூர் பூங்காவில் புலி தப்பிய சம்பவம், → வண்டலூர் பூங்காவில் புலி தப்பிய சம்பவத்த
-[publish] வண்டலூர் பூங்காவில் புலி தப்பிய சம்பவத்தைத் தொடர்ந்து அதிகாரி, இருபணியாளர் இடமாற்றம்
-[திருத்தம்] தேனி சிறைக் காவலர்கள் மீது வழக்கு, உயர்  → தேனி சிறைக் காவலர்கள் மீது வழக்கு, சென்ன
-[publish] தேனி சிறைக் காவலர்கள் மீது வழக்கு, சென்னை உயர்நீதிமன்றத்தில் தகவல்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரமான உள்ளடக்கம் இல்லை. 
-[filler] tech கட்டுரை
+[run] புதியவை 745 → நிகழ்வுகள் 682
+[triage] 682 → 66 | காலி: crime:3, cinema:3, sports:3, india:2, health:2
+[திருத்தம்] பிரேசிலிய திரைப்படம் 31வது ஐএஃப்எஃப்கே வ → பிரேசிலிய திரைப்படம் 'குகুவின் உலகம்' 31
+[தரம்] தமிழ் அல்லாத எழுத்து: এু্വോ് → ஒரு திருத்தம்
+[tts-edge] d48323987bd3: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] பிரேசிலிய திரைப்படம் 'குகுவின் உலகம்' 31வது ஐஎஃப்எஃப்கே-யில் சிறந்த திரைப்படம் தேர்ந்தெடுக்கப்பட்டது
+[skip] பாக்கிஸ்தான் கிரிக்கெட் லீگ் — தமிழ்நாட்டு/இந்திய வாசகரின் அ
+[tts-edge] 889ef6d1b907: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] காஸாவில் கடுங்குளிரால் ஒரு மாத குழந்தை உயிரிழப்பு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci9Z8969vjvNgNaMV29FP'}
+[திருத்தம்] புதின் போரை நியாயப்படுத்திய நாட்களுக்குப → புதின் போரை நியாயப்படுத்திய நாட்களுக்குப
+[publish] புதின் போரை நியாயப்படுத்திய நாட்களுக்குப் பின் கிரிமியா பாலத்தில் உக்ரைன் தாக்குதல்
+[திருத்தம்] காசா, உக்ரைன் மக்களைப் பாதுகாக்கத் தவறிய → காசா, உக்ரைன் மக்களைப் பாதுகாக்கத் தவறிய
+[தரம்] தமிழ் அல்லாத எழுத்து: ো → ஒரு திருத்தம்
+[publish] காசா, உக்ரைன் மக்களைப் பாதுகாக்கத் தவறியதாக ஐ.நா. பொதுச் செயலர் ஒப்புதல்
+[திருத்தம்] மதுரை காமராஜர் பல்கலை பணிநீக்கம் சமூக அந → மதுரை காமராஜர் பல்கலைக்கழகத்தில் 354 பணி
+[publish] மதுரை காமராஜர் பல்கலைக்கழகத்தில் 354 பணியாளர் பணிநீக்கம் சமூக அநீதி என அன்புமணி ராமதாஸ் கண்டனம்
+[skip] வட இந்தியாவின் அரசியல் விவாதம். தமிழ்நாட்டுக்கு நேரடி விளைவு
+[skip] தமிழ்நாட்டு உள் அரசியல் — தேசிய அளவில் முக்கியமான மத்திய அரச
+[skip] அமெரிக்க உள்நாட்டு அரசியல் — தமிழ்நாடு/இந்திய வாசகரைப் பாதிக
+[skip] இத்தாலிக்கு அருகில் நடந்த புலம்பெயர்ந்தோர் விபத்து. தமிழ்நாட
+[skip] தमिजிப் பத்திரிகை — தமிழ்நாட்டு வாசகர்களை நேரடியாக பாதிக்கும
+[skip] அமெரிக்க உள்நாட்டு சட்டமியற்றல் — தமிழ்நாடு/இந்தியா வாசகரின்
+[skip] வெளிநாட்டுப் போர்/மோதல் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரின்
+[skip] உலக நிகழ்வு — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ்வைப் பா
+[skip] கொங்கோவின் உள்நாட்டு சுகாதாரக் குறிப்பு — தமிழ்நாட்டு/இந்திய
+[skip] வெளிநாட்டுத் துறைச் செய்திக் குறிப்பு இருப்பினும், தமிழ்நாடு
+[skip] சிரியா-இஸ்রேல் மோதல் தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பா
+[skip] வெளிநாட்டுத் தரப்பிடையே நடக்கும் நஞ்சிக்கே சம்பந்தமான சர்வதே
+[skip] வெளிநாட்டுக் உள்நாட்டு அரசியல். லெবனான்-இஸ்রேல் மோதல் பற்றிய
+[skip] வெளிநாட்டு ஐசরேல்-பாலஸ்தீன் உள் சர்ச்சை; தமிழ்நாடு/இந்தியா வ
+[skip] வெளிநாட்டுத் தரவியல் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வா
+[skip] ஈராக்கின் உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வாசகரின் அன்
+[skip] வெளிநாட்டுள் உள் அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரின் நேரடி
+[skip] வெளிநாட்டுத் தனிநபர் சட்ட வழக்கு — தமிழ்நாடு அல்லது இந்திய வ
+[skip] வெளிநாட்டுத் தொலைதூர வழக்கு — தமிழ்நாட்டு/இந்திய வாசகரைப் பா
+[skip] பிலிப்பைன்ஸ் அரசியல் — தமிழ்நாடு/இந்தியாவுடன் நேரடித் தொடர்ப
+[skip] பிரிட்டனின் உள்நாட்டு பாதுகாப்பு நிகழ்வு. தமிழ்நாட்டு/இந்திய
+[skip] வெளிநாட்டுப் பாராளுமன்ற நாটകம் — தமிழ்நாடு/இந்தியா வாசகரைப் 
+[skip] வெளிநாட்டுத் தயாரிப்பு அறிவிப்பு / நியூজ் ரিপোர்টிங் — தமிழ்
+[skip] வெளிநாட்டுச் செய்திச் சமகால நிகழ்வு — தமிழ்நாட்டு/இந்திய வாச
+[skip] மேற்கு வங்கம் மற்றும் மகாராஷ்டிராவின் உள்ளூர் வேலைவாய்ப்பு அ
+[publish] மலையடிப்பட்டியில் இரும்புக் காலத்து மனித எலும்புக்கூடுகள் கண்டுபிடிப்பு
+[திருத்தம்] சினகுரி நிலக்கரிச் சுரங்க வெடிவிபத்தில்  → சினகுரி நிலக்கரிச் சுரங்க வெடிவிபத்தில் 
+[image] களஞ்சியம் (2 சொல்): சினகுரி நிலக்கரிச் சுரங்க வெடிவிபத
+[publish] சினகுரி நிலக்கரிச் சுரங்க வெடிவிபத்தில் உயிரிழப்பு 42 ஆக உயர்வு; பிரதமர் உயர்மட்டக் கூட்டத்திற்குத் தலைமை
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Fresh weather system likely to bring scattered r
+[skip] மொசാம்பிக்கில் நடக்கும் நோய் பரவல். தமிழ்நாடு அல்லது இந்திய 
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: The Hindu Lit For Life 2027 promises a feast of 
+[skip] Ladakh-based filmmaker, Ladakhi language film, no Tamil Nadu
+[skip] வெளிநாட்டுத் தொலைக்காட்சிச் சர்ச்சை — தமிழ்நாட்டு/இந்திய வாச
+[skip] வெளிநாட்டுச் சுகாதாரக் கட்டுரை — தமிழ்நாட்டு/இந்திய வாசகரின்
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Poonamallee-Vadapalani Metro Rail services disru
+[skip] கன്നड திரைப்படம்; தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்விற்குப் ப
+[skip] வெளிநாட்டுத் தொலைக்காட்சி/திরையப் பொறிபெயர் பற்றிய கருத்து ம
+[filler] sports கட்டுரை
 [image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11183 · சென்செக்ஸ் 83654
+[market] தங்கம் 22K ₹11168 · சென்செக்ஸ் 83912
 [weather] புதுப்பிக்கப்பட்டது
-[done] feed 300 · pending 1 · எழுதியவை 8
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
+  warnings.warn(message, FutureWarning)
+[push] 0 அறிவிப்புகள்
+[done] feed 300 · pending 1 · எழுதியவை 7
