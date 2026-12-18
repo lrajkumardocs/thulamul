@@ -1,23 +1,22 @@
-[expire] b9ff1ef5e88e
-[fetch] RBI: 5 புதியவை
-[fetch] ET Markets: 27 புதியவை
+[fetch] RBI: 6 புதியவை
+[fetch] ET Markets: 28 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 13 புதியவை
-[fetch] Dinamani TN: 25 புதியவை
-[fetch] BBC Tamil: 5 புதியவை
-[fetch] BBC World: 17 புதியவை
-[fetch] Al Jazeera: 16 புதியவை
-[fetch] ESPNcricinfo: 25 புதியவை
+[fetch] The Hindu TN: 9 புதியவை
+[fetch] Dinamani TN: 11 புதியவை
+[fetch] BBC Tamil: 6 புதியவை
+[fetch] BBC World: 16 புதியவை
+[fetch] Al Jazeera: 22 புதியவை
+[fetch] ESPNcricinfo: 24 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 21 புதியவை
+[fetch] The Hindu Cinema: 20 புதியவை
 [fetch] Cinema Express: 30 புதியவை
-[fetch] The Hindu Tech: 28 புதியவை
+[fetch] The Hindu Tech: 27 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 1 புதியவை
 [fetch] The Hindu Health: 20 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 30 புதியவை
+[fetch] FreeJobAlert: 28 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -29,15 +28,15 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
-[fetch] The Hindu Legal: 26 புதியவை
+[fetch] Bar and Bench: 5 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 26 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
@@ -57,71 +56,79 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fe02e7d71d0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 26 புதியவை
-[fetch] Dinamani Govt: 25 புதியவை
-[fetch] Times Govt Schemes: 20 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7c5cb0143b10>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
+[fetch] Dinamani Govt: 11 புதியவை
+[fetch] Times Govt Schemes: 19 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 24 புதியவை
+[fetch] TN Police News: 23 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 678 → நிகழ்வுகள் 620
-[triage] 620 → 56 | காலி: tn:4, india:4, govt:4, crime:4, jobs:3
-[tts-edge] 45cdcb758c1a: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] காந்திகிராம கிராமிய நிறுவனத்தில் விருந்தினர் பேராசிரியர் நேர்காணல்
-[skip] வெளிநாட்டு அரசு/சமூக மாணவர் গবேஷணை — தமிழ்நாட்டுக்கு நேரடித்
-[skip] வெளிநாட்டு சினிமா விமர்சனம். தமிழ்த் திரையுலகத்துக்குத் தொடர
-[skip] பாকிஸ்தான் உள் நாட்டுக் கிரிக்கெட் — தமிழ்நாடு/இந்தியா வாசகர
-[திருத்தம்] 2029-க்குள் மின் உற்பத்தியில் தமிழகம் உப → 2029-க்குள் மின் உற்பத்தியில் தமிழகம் உப
-[image] களஞ்சியம் (2 சொல்): 2029-க்குள் மின் உற்பத்தியில் தமிழ
-[tts-edge] 4470e3d84672: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] 2029-க்குள் மின் உற்பத்தியில் தமிழகம் உபரி மாநிலம்: அமைச்சர் சி.டி.ஆர்.நிர்மல்குமார்
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] பெரு நாட்டின் உள்ளூர் பேரிடர்; தமிழ்நாடு/இந்தியாவுடன் நேரடித
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci8DUrHN5wUoWW1qPTfYF'}
-[திருத்தம்] 25 ஆண்டுக்கு மேலான காற்றாலைகளுக்கு கடும் → 25 ஆண்டுக்கு மேலான காற்றாலைகளுக்கு கடும்
-[image] களஞ்சியம் (2 சொல்): 25 ஆண்டுக்கு மேலான காற்றாலைகளுக்கு
-[publish] 25 ஆண்டுக்கு மேலான காற்றாலைகளுக்கு கடும் விதிமுறை: அமைச்சர் நிர்மல் குமார் அறிவிப்பு
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் (வழக்
-[image] களஞ்சியம் (3 சொல்): மின்கல மின்சாரத்தை குறைந்த விலையில
-[publish] மின்கல மின்சாரத்தை குறைந்த விலையில் வாங்க தமிழ்நாடு மின் வாரியம் முடிவு
-[skip] தலைப்பு மட்டுமே கிடைத்துள்ளது, முழு செய்தி உள்ளடக்கம் இல்லை 
-[skip] மூலத்தில் தலைப்பும் உள்ளடக்கமும் பொருந்தவில்லை; போதுமான உண்ம
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; விவரமான உரை இல்லாததால் உண்
-[திருத்தம்] கலைப் பாரம்பரியம் காப்பதே வளர்ச்சி: குடி → கலைப் பாரம்பரியங்களை உயிர்ப்போடு வைப்பதே
-[publish] கலைப் பாரம்பரியங்களை உயிர்ப்போடு வைப்பதே உண்மையான வளர்ச்சி: குடியரசுத் தலைவர் திரௌபதி முர்மு
-[skip] போரூர் நில விவகாரம் தொடர்பான அரசியல் கட்சித் தலைவரின் கோரிக்
-[skip] மூலத்தில் ஒரே தலைப்பு மற்றும் தெளிவற்ற சுருக்கக் குறிப்பு மட
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[publish] தேசிய நீர் மேம்பாட்டுக் கூட்டம் பங்கேற்பு குறித்து தரப்பு முரண்பாடு
-[skip] அமெரிக்கத் உள் அரசியல் — ட்ரம்பின் வீட்டோ, காங்கிரஸ் வாக்கெட
-[skip] உலக காலநிலைப் பிரச்சினையில் ஐக்கிய நாடுகளின் நிதிப் பங்கீடு 
-[skip] அமெரிக்கா-சீனா வர்த்தக விவாதம் — தமிழ்நாட்டு/இந்திய வாசகரைப்
-[skip] அமெரிக்கப் பிரவாசன புள்ளிவிவரம் — தமிழ்நாடு/இந்தியாவுடன் நேர
+[run] புதியவை 661 → நிகழ்வுகள் 601
+[triage] 601 → 40 | காலி: india:4, crime:4, health:3, cinema:3, sports:3
+[skip] கேரளாவின் உள்ளூர் சுகாதார நிகழ்வு. தமிழ்நாட்டுக்கு நேரடித் த
+[skip] வெளிநாட்டு சিनेমா విமর్శన — தமிழ்நாட்டு வாசகரின் அறிதல் நிகழ
+[skip] வெளிநாட்டு ক্রিকেট — australia vs new zealand টেস্ট ম্যাচ. த
+[திருத்தம்] அரவக்குறிச்சி அருகே கார் லாரி மோதலில் தந → அரவக்குறிச்சி அருகே கார் லாரி மோதலில் தந
+[tts-edge] 06eebd408222: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] அரவக்குறிச்சி அருகே கார் லாரி மோதலில் தந்தை, மகன் உயிரிழப்பு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci8d3CKwYNFPKgMD4nfpB'}
+[skip] வெளிநாட்டு அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவில்
+[skip] பெருவின் உள்ளூர் பேரிடர் — தமிழ்நாடு/இந்தியாவுடன் நேரடித் தொ
+[skip] வெளிநாட்டுத் தரப்பு அரசியல். அமெரிக்க உள்நாட்டு சட்ட நடவடிக்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; மெட்ரோ சேவை பாதிப்பு குறித
 [skip] வெளிநாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
-[skip] வெளிநாட்டுத் தொடர்பான இராணுவ/நிরந்தரப் மோதல் — தமிழ்நாட்டு/இ
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci8E5z5Q1CawQNFCHWy1G'}
-[திருத்தம்] மேட்டூர் அணையில் நீர் பற்றாக்குறை, டெல்ட → மேட்டூர் அணையில் நீர் பற்றாக்குறை, காவிர
-[தரம்] தமிழ் அல்லாத எழுத்து: এম → ஒரு திருத்தம்
-[publish] மேட்டூர் அணையில் நீர் பற்றாக்குறை, காவிரி டெல்டா நெற்பயிர் குறித்து விவசாயிகள் அச்சம்
-[skip] மூலம் மிகக் குறைவான தகவலை மட்டுமே கொண்டுள்ளது; தலைப்பில் முர
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci8EDhsJBuux78DB2PYtZ'}
-[திருத்தம்] அதிமுக பொதுக்குழுக் கூட்டத்துக்கு தடை கோ → அதிமுக பொதுக்குழுக் கூட்டத்துக்குத் தடை 
-[publish] அதிமுக பொதுக்குழுக் கூட்டத்துக்குத் தடை கோரி மனு தாக்கல்
-[திருத்தம்] டிசம்பர் இருபதில் வங்கக் கடலில் புயல் சி → டிசம்பர் இருபதில் வங்கக்கடலில் புயல் சின
-[image] களஞ்சியம் (2 சொல்): டிசம்பர் இருபதில் வங்கக்கடலில் புய
-[publish] டிசம்பர் இருபதில் வங்கக்கடலில் புயல் சின்னம் உருவாகும் வாய்ப்பு
-[editorial] பிழை 'question'
-[market] தங்கம் 22K ₹11307 · சென்செக்ஸ் 83527
+[skip] புதுச்சேரி மாநிலத்தின் உள்ளூர் மோசடி வழக்கு, தமிழ்நாட்டுடன் 
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] வெளிநாட்டுத் தனிநபரின் குற்றவழக்கு — தமிழ்நாட்டு/இந்திய வாசக
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: SRM சட்டக் கல்லூரியில் 400 பேருக்க
+[tts-edge] b2709d0714f1: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] SRM சட்டக் கல்லூரியில் 400 பேருக்கு மூன்று கோடி உதவித்தொகை
+[skip] வெளிநாட்டு உள்நாட்டு அரசியல் — இஸ்ரேல் உள்ளூர் போராட்டம். தம
+[publish] செந்தில் பாலாஜி தேர்தல் வெற்றியை ரத்து செய்யக் கோரிய மனு தள்ளுபடி
+[skip] வெளிநாட்டுத் தரப்பிற்கிற்கிடையான ராணுவ இசைக்குறிப்பு — தமிழ்
+[image] களஞ்சியம் (2 சொல்): யானைகள் புத்துணர்வு முகாமுக்கு ரூ.
+[publish] யானைகள் புத்துணர்வு முகாமுக்கு ரூ.3 கோடி ஒதுக்கி தமிழ்நாடு அரசு உத்தரவு
+[skip] உலக நாடுகளின் உள்நாட்டு பாதுகாப்பு நிகழ்வு. தமிழ்நாடு அல்லது
+[திருத்தம்] மாற்றுத்திறனாளி குழந்தைகளுக்கு கூடுதலாக  → மாற்றுத்திறளாளி குழந்தைகளுக்குக் கூடுதலா
+[image] களஞ்சியம் (2 சொல்): மாற்றுத்திறளாளி குழந்தைகளுக்குக் க
+[publish] மாற்றுத்திறளாளி குழந்தைகளுக்குக் கூடுதலாக ஆறு ஆரம்ப நிலைப் பள்ளிகள்: ₹97 லட்சம் ஒதுக்கீடு
+[skip] கனடாவிற்குள்ளூர் சுরக்ஷை விவகாரம். தமிழ்நாட்டு/இந்திய வாசகரி
+[publish] தமிழ்நாட்டில் பள்ளிக் கட்டண நிர்ணய குழு நியமனம், கூடுதல் வசூலுக்கு நடவடிக்கை
+[skip] உலக நிதி அளவிலான தகவல், ஆனால் தமிழ்நாடு அல்லது இந்திய வாசகரி
+[skip] உத்தரகாண்ட் மாநிலத்தின் உள்ளூர் அரசு வேலைவாய்ப்பு அறிவிப்புக
+[skip] இவை இமாச்சலப் பிரதேசம் மற்றும் கர்நாடகா மாநில அரசுகளின் உள்ள
+[skip] பஞ்சாப் மாநில அரசியல் சார்ந்த உள்ளூர்ச் செய்தி - தமிழ்நாட்டு
+[publish] மேற்கு வங்கச் சுரங்க வெடிப்பு: 42 ஆக உயர்ந்த உயிரிழப்பு எண்ணிக்கை
+[skip] இது கர்நாடகா மாநிலத்தின் பெங்களூரு நகர உள்ளூர் நிர்வாக முடிவ
+[திருத்தம்] பாராளுமன்ற குளிர்கால கூட்டத்தொடரில் டோப் → பாராளுமன்ற குளிர்கால கூட்டத்தொடரில் ஆண்ட
+[தரம்] தமிழ் அல்லாத எழுத்து: डকর়াী্ → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): பாராளுமன்ற குளிர்கால கூட்டத்தொடரில
+[publish] பாராளுமன்ற குளிர்கால கூட்டத்தொடரில் ஆண்டிடோபிங் சட்டம் உள்ளிட்ட ஆறு மசோதாக்கள் பட்டியல்
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Former Assembly Secretary discharged from corrup
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Five arrested for murdering history-sheeter, dum
+[skip] உத்திரப் பிரதேशத்தின் உள்ளூர் மருந்து சோதனை — தமிழ்நாட்டுக்க
+[skip] வெளிநாட்டுப் படம் பற்றிய திரை விமர்சனம். திரை விமர்சனம் இப்ப
+[skip] வெளிநாட்டுத் தொடர் — மாநிலங்களுக்கு இடையே நிகழும் போட்டிகள் 
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Man from Gingee, who was ‘assaulted’ by TVK func
+[skip] மாநிலம் அல்லாத உள்ளூர் கல்வி விதி - மகாராஷ்டிர மாநிலத்தின் ஒ
+[skip] IFFK (Kerala International Film Festival) நিகழ்வு; தமிழ்நாட்
+[skip] IPL ஆப்ஷন் அறிவிப்பு — தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல்லை
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Artistes honoured at the 94th South Indian Music
+[brief] காலை brief தயார்
+[jobs] தொகுப்பு 8
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: நீர் கூட்டத்தில் தமிழகம் பங்கேற்றதா, இல்லையா?
+[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[market] தங்கம் 22K ₹11253 · சென்செக்ஸ் 83649
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 0 · எழுதியவை 9
+[push] 1 அறிவிப்புகள்
+[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
+[done] feed 300 · pending 0 · எழுதியவை 8
