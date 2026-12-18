@@ -1,5 +1,488 @@
 [
  {
+  "id": "art_tech_20261218",
+  "headline": "UPI, ஆதார் பயன்பாட்டில் பாதுகாப்பு குறிப்புகள்",
+  "lines": [
+   "UPI பரிவர்த்தனை செய்யும்போது உங்கள் UPI பின் எண்ணை யாரிடமும் பகிர வேண்டாம்.",
+   "அறியாத நபர்களிடமிருந்து வரும் பணம் கோரும் (collect request) அழைப்புகளை ஏற்காமல் இருப்பது நல்லது.",
+   "ஆதார் எண்ணை பயன்படுத்தும்போது mAadhaar செயலி அல்லது UIDAI அதிகாரபூர்வ இணையதளத்தை மட்டும் நம்பலாம்.",
+   "UIDAI வழங்கும் Masked Aadhaar வசதியைப் பயன்படுத்தி முழு ஆதார் எண்ணை மறைக்கலாம்.",
+   "மொபைலில் தெரியாத லிங்க்குகளை கிளிக் செய்யாமலும், OTP எண்ணை யாருக்கும் தெரிவிக்காமலும் இருப்பது அடிப்படை பாதுகாப்பு நடைமுறை."
+  ],
+  "closing": "சிறிய எச்சரிக்கையே பெரிய மோசடியைத் தடுக்கும்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "துலாமுள் தொகுப்பு",
+    "doc": null,
+    "date": "2026-12-18"
+   }
+  ],
+  "topic": "tech",
+  "topic_ta": "தொழில்நுட்பம்",
+  "entities": [
+   "UPI",
+   "பாதுகாப்பு"
+  ],
+  "confidence": 0.9,
+  "flags": [],
+  "front_cat": "routine",
+  "urgent": false,
+  "affected": "",
+  "kind": "article",
+  "image": null,
+  "status": "published",
+  "published_at": "2026-12-18T17:08+05:30",
+  "created_ts": 1797593909.1691117,
+  "audio": "data/audio/art_tech_20261218.mp3"
+ },
+ {
+  "headline": "தேனி சிறைக் காவலர்கள் மீது வழக்கு, சென்னை உயர்நீதிமன்றத்தில் தகவல்",
+  "lines": [
+   "தேனி மத்திய சிறையில் பணிபுரியும் சில காவலர்களுக்கு எதிராக வழக்குப்பதிவு செய்யப்பட்டுள்ளதாக தமிழக அரசு தெரிவித்துள்ளது.",
+   "இது தொடர்பான தகவலை தமிழக அரசு தரப்பு சென்னை உயர்நீதிமன்றத்தில் முறையாக சமர்ப்பித்துள்ளது.",
+   "வழக்கு தொடர்பான விசாரணை நடவடிக்கைகள் தற்போது நடைபெற்று வருவதாக அரசு தெரிவித்துள்ளது.",
+   "சம்பந்தப்பட்ட காவலர்கள் மீதான குற்றச்சாட்டுகள் குறித்த முழு விவரங்கள் இன்னும் வெளியிடப்படவில்லை.",
+   "இந்த வழக்கு தொடர்பான அடுத்தக் கட்ட விசாரணை சென்னை உயர்நீதிமன்றத்தில் தொடரவுள்ளது."
+  ],
+  "closing": "இந்த வழக்கு தொடர்பான முழு விவரங்கள் நீதிமன்ற விசாரணை முன்னேறும்போது தெளிவாகும் என எதிர்பார்க்கப்படுகிறது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "court",
+  "entities": [
+   "தேனி",
+   "சென்னை உயர் நீதிமன்றம்",
+   "தமிழக அரசு",
+   "சிறைக் காவலர்கள்"
+  ],
+  "confidence": 0.35,
+  "en": {
+   "headline": "Case Filed Against Theni Prison Guards, Tamil Nadu Informs High Court",
+   "lines": [
+    "Tamil Nadu government has informed that a case has been filed against some guards working at Theni Central Prison.",
+    "The state government formally submitted details of the case before the Madras High Court.",
+    "The government stated that investigation proceedings related to the case are currently underway.",
+    "Full details regarding the charges against the concerned guards have not yet been made public.",
+    "Further hearings related to the case are expected to continue in the High Court."
+   ],
+   "closing": "Complete details of the case are expected to become clearer as the court proceedings progress."
+  },
+  "front_cat": "routine",
+  "image_query": "",
+  "wiki_subject": "Madras High Court",
+  "id": "d8a269a1916c",
+  "flags": [
+   "single_source"
+  ],
+  "topic_ta": "நீதிமன்றம்",
+  "published_at": "2026-12-18T17:07+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/18/case-registered-against-theni-prison-guards-tamil-nadu-government-informs-the-high-court"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Chennai_High_Court.jpg/3840px-Chennai_High_Court.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "விக்கிமீடியா · Madras High Court",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Madras_High_Court",
+   "symbolic": false
+  },
+  "audio": "data/audio/d8a269a1916c.mp3",
+  "created_ts": 1797593851.934197,
+  "person_en": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
+  "headline": "வண்டலூர் பூங்காவில் புலி தப்பிய சம்பவத்தைத் தொடர்ந்து அதிகாரி, இருபணியாளர் இடமாற்றம்",
+  "lines": [
+   "சென்னை வண்டலூர் உயிரியல் பூங்காவில் புலி ஒன்று கூண்டை விட்டுத் தப்பிய சம்பவத்தைத் தொடர்ந்து, மூன்று பணியாளர்கள் இடமாற்றம் செய்யப்பட்டுள்ளனர்.",
+   "இடமாற்றம் செய்யப்பட்டவர்களில் ஒரு மூத்த அதிகாரியும், இரண்டு பணியாளர்களும் அடங்குவர்.",
+   "புலி தப்பிய சம்பவம் நடந்த சில நாட்களுக்குப் பிறகு இந்த நிர்வாக நடவடிக்கை எடுக்கப்பட்டுள்ளது.",
+   "பாதுகாப்புக் குறைபாடு காரணமாகவே இந்த இடமாற்றம் மேற்கொள்ளப்பட்டதாகத் தெரிகிறது.",
+   "பூங்காவின் பாதுகாப்பு ஏற்பாடுகள் குறித்த விரிவான அறிக்கை இதுவரை வெளியிடப்படவில்லை."
+  ],
+  "closing": "வண்டலூர் பூங்காவில் புலி தப்பித்த சம்பவம் விலங்குகள் பாதுகாப்பு ஏற்பாடுகள் மீது கேள்விகளை எழுப்பியுள்ளது.",
+  "closing_type": "question",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": "2026-12-18"
+   }
+  ],
+  "topic": "tn",
+  "entities": [
+   "வண்டலூர் உயிரியல் பூங்கா",
+   "சென்னை",
+   "புலி தப்பித்தல்"
+  ],
+  "confidence": 0.5,
+  "en": {
+   "headline": "Vandalur zoo tiger escape: three staff members transferred",
+   "lines": [
+    "Three staff members at Chennai's Vandalur Zoological Park have been transferred following an incident in which a tiger escaped its enclosure.",
+    "Those transferred include a senior official and two other staff members.",
+    "The administrative action came days after the tiger escape incident occurred at the park.",
+    "The transfers are believed to be linked to lapses in safety and security arrangements.",
+    "No detailed official statement regarding the park's safety measures has been issued so far."
+   ],
+   "closing": "The tiger escape at Vandalur zoo has raised questions over the adequacy of animal safety arrangements at the facility."
+  },
+  "front_cat": "routine",
+  "image_query": "tiger zoo enclosure",
+  "wiki_subject": "Arignar Anna Zoological Park",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "3631273056c4",
+  "topic_ta": "தமிழ்நாடு",
+  "published_at": "2026-12-18T17:06+05:30",
+  "links": [
+   "https://www.thehindu.com/news/cities/chennai/vandalur-zoo-official-two-staff-members-transferred-days-after-tiger-escape/article71827081.ece"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Arignar_Anna_Zoological_park_27.jpg/3840px-Arignar_Anna_Zoological_park_27.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "விக்கிமீடியா · Arignar Anna Zoological Park",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Arignar_Anna_Zoological_Park",
+   "symbolic": false
+  },
+  "audio": "data/audio/3631273056c4.mp3",
+  "created_ts": 1797593779.2315767,
+  "status": "published"
+ },
+ {
+  "headline": "70,000 ஏக்கர் நில ஆய்வு கோரி கலிங்கராயன் விவசாயிகள்",
+  "lines": [
+   "கலிங்கராயன் கால்வாய் விவசாயிகள் கீழ் பவானி திட்ட ஆணைப் பகுதியில் உள்ள 70,000 ஏக்கர் நிலத்தை ஆய்வு செய்யக் கோரியுள்ளனர்.",
+   "தற்போது பயிரிடப்பட்டு வரும் நிலத்தின் உண்மையான அளவை அறியவே இந்த ஆய்வு தேவை என விவசாயிகள் தெரிவித்துள்ளனர்.",
+   "இந்த ஆய்வு முடிவின் அடிப்படையில் நீர் ஒதுக்கீட்டைத் திருத்தி அமைக்க வேண்டும் என்று விவசாயிகள் கோரிக்கை விடுத்துள்ளனர்.",
+   "தற்போதைய நீர் ஒதுக்கீடு பழைய புள்ளிவிவரங்களின் அடிப்படையில் அமைந்துள்ளதாக விவசாயிகள் கருதுகின்றனர்.",
+   "இந்தக் கோரிக்கை தொடர்பாக நீர்ப்பாசனத் துறை அதிகாரிகள் என்ன நடவடிக்கை எடுக்கிறார்கள் என்பது கவனிக்கப்பட வேண்டும்."
+  ],
+  "closing": "கலிங்கராயன் கால்வாய் நீர் கீழ் பவானி திட்டத்தின் கீழ் ஈரோடு பகுதி விவசாயிகளுக்குப் பாசனத்திற்குப் பயன்படுத்தப்படுகிறது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "tn",
+  "entities": [
+   "கலிங்கராயன் கால்வாய்",
+   "கீழ் பவானி திட்டம்",
+   "ஈரோடு",
+   "விவசாயிகள்"
+  ],
+  "confidence": 0.45,
+  "en": {
+   "headline": "Kalingarayan farmers seek survey of 70,000 acres in LBP area",
+   "lines": [
+    "Farmers under the Kalingarayan canal have demanded a survey of 70,000 acres of land in the Lower Bhavani Project command area.",
+    "They said the survey is needed to determine the actual extent of land currently under cultivation.",
+    "Based on the survey findings, farmers have called for a revision of the current water allocation.",
+    "Farmers believe the existing water allocation is based on outdated figures.",
+    "It remains to be seen what action irrigation department officials will take on this demand."
+   ],
+   "closing": "Kalingarayan canal water, drawn from the Lower Bhavani Project, is used for irrigation by farmers in the Erode region."
+  },
+  "front_cat": "farmer_water",
+  "image_query": "irrigation canal farmers india",
+  "wiki_subject": "Lower Bhavani Project",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாவட்டம்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "f2106d32371f",
+  "topic_ta": "தமிழ்நாடு",
+  "published_at": "2026-12-18T17:05+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/kalingarayan-farmers-seek-survey-of-70000-acres-in-lbp-command-area/article71830351.ece"
+  ],
+  "image": {
+   "url": "data/bank/agri04.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/f2106d32371f.mp3",
+  "created_ts": 1797593721.468602,
+  "status": "published"
+ },
+ {
+  "headline": "தமிழகத்தின் முதல் எய்ம்ஸ் மருத்துவமனை ஜனவரி 15-இல் திறப்பு",
+  "lines": [
+   "தமிழகத்தின் முதல் அகில இந்திய மருத்துவ அறிவியல் நிறுவன மருத்துவமனை வரும் ஜனவரி மாதத்தில் திறக்கப்படவுள்ளது.",
+   "ஜனவரி 15-ஆம் தேதி இந்த மருத்துவமனை நாட்டுக்கு அர்ப்பணிக்கப்படும் என அறிவிக்கப்பட்டுள்ளது.",
+   "பிரதமர் நரேந்திர மோடி இந்த மருத்துவமனையை முறைப்படி திறந்து வைக்க உள்ளார்.",
+   "இந்த மருத்துவமனை தமிழகத்தில் மேம்பட்ட மருத்துவ வசதிகளை ஒரே இடத்தில் வழங்கும் என எதிர்பார்க்கப்படுகிறது.",
+   "திறப்பு விழாவுக்கான ஏற்பாடுகள் தற்போது அரசு அதிகாரிகளால் மேற்கொள்ளப்பட்டு வருகின்றன."
+  ],
+  "closing": "இது தமிழகத்தில் அமையும் முதல் எய்ம்ஸ் மருத்துவமனை என்பது குறிப்பிடத்தக்கது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "health",
+  "entities": [
+   "எய்ம்ஸ்",
+   "தமிழகம்",
+   "நரேந்திர மோடி",
+   "ஜனவரி பதினைந்து"
+  ],
+  "confidence": 0.7,
+  "en": {
+   "headline": "Tamil Nadu's first AIIMS hospital to open on January 15",
+   "lines": [
+    "Tamil Nadu's first All India Institute of Medical Sciences hospital will open next month.",
+    "The hospital will be dedicated to the nation on January 15.",
+    "Prime Minister Narendra Modi is set to formally inaugurate the hospital.",
+    "The hospital is expected to provide advanced medical facilities under one roof in Tamil Nadu.",
+    "Government officials are currently making arrangements for the inauguration event."
+   ],
+   "closing": "This will be the first AIIMS hospital set up in Tamil Nadu."
+  },
+  "front_cat": "big_project",
+  "image_query": "AIIMS hospital building India",
+  "wiki_subject": "All India Institute of Medical Sciences",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாநிலம்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "226bba16d9d2",
+  "topic_ta": "சுகாதாரம்",
+  "published_at": "2026-12-18T17:03+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/18/first-aiims-hospital-in-tamil-nadu-prime-minister-modi-to-dedicate-it-to-the-nation-on-january-15"
+  ],
+  "image": {
+   "url": "data/bank/health01.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/226bba16d9d2.mp3",
+  "created_ts": 1797593620.4000006,
+  "status": "published"
+ },
+ {
+  "headline": "பரந்தூர் விமான நிலைய திட்டம்: பதில் அளிக்க மத்திய, மாநில அரசுக்கு சென்னை உயர் நீதிமன்றம் உத்தரவு",
+  "lines": [
+   "காஞ்சிபுரம் மாவட்டம் பரந்தூரில் அமைய உள்ள புதிய விமான நிலைய திட்டம் தொடர்பான வழக்கை சென்னை உயர் நீதிமன்றம் விசாரித்தது.",
+   "இந்த திட்டத்தை எதிர்த்து அல்லது ஆதரித்து தொடரப்பட்ட மனுக்கள் மீது நீதிமன்றம் விசாரணை நடத்தியது.",
+   "மத்திய அரசு மற்றும் தமிழ்நாடு அரசு ஆகிய இரண்டும் பதில் அளிக்குமாறு நீதிமன்றம் உத்தரவிட்டுள்ளது.",
+   "பரந்தூர் விமான நிலைய திட்டத்துக்கான நிலம் கையகப்படுத்துதல் தொடர்பாக உள்ளூர் மக்களிடையே கருத்து வேறுபாடு நீடித்து வருகிறது.",
+   "அரசுகளின் பதில் கிடைத்த பிறகு இந்த வழக்கு மீண்டும் விசாரணைக்கு வரும் என எதிர்பார்க்கப்படுகிறது."
+  ],
+  "closing": "பரந்தூர் விமான நிலைய திட்டம் குறித்த சட்டப் போராட்டம் கடந்த சில ஆண்டுகளாகத் தொடர்ந்து வருகிறது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "court",
+  "entities": [
+   "பரந்தூர்",
+   "சென்னை உயர்நீதிமன்றம்",
+   "மத்திய அரசு",
+   "தமிழ்நாடு அரசு",
+   "விமான நிலையம்"
+  ],
+  "confidence": 0.45,
+  "en": {
+   "headline": "Parandur Airport Project: High Court Orders Centre, State to Respond",
+   "lines": [
+    "The Madras High Court heard a case related to the proposed new airport project at Parandur in Kanchipuram district.",
+    "The court conducted hearings on petitions filed both against and in support of the project.",
+    "The High Court has directed both the Central government and the Tamil Nadu government to file their responses.",
+    "Disagreement persists among local residents over land acquisition for the Parandur airport project.",
+    "The case is expected to come up for further hearing once the governments submit their responses."
+   ],
+   "closing": "The legal dispute over the Parandur airport project has continued for the past few years."
+  },
+  "front_cat": "routine",
+  "image_query": "airport construction site aerial",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாவட்டம்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "d4a7f7ad9801",
+  "topic_ta": "நீதிமன்றம்",
+  "published_at": "2026-12-18T17:01+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/18/parandur-airport-project-high-court-directs-central-and-state-governments-to-file-a-response"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Chennai_airport_view_3.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · Chennai International Airport",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Chennai_International_Airport",
+   "symbolic": false
+  },
+  "audio": "data/audio/d4a7f7ad9801.mp3",
+  "created_ts": 1797593496.2663891,
+  "status": "published"
+ },
+ {
+  "headline": "பயிர் சேத பிரச்சினை: சட்டமன்றத்தின் சிறப்புக் கூட்டம் கோரி ஸ்டாலின் கடிதம்",
+  "lines": [
+   "பயிர்கள் கருகிப்போன பிரச்சினை தொடர்பாக தமிழக முதல்வர் விஜய்க்கு மு.க.ஸ்டாலின் கடிதம் எழுதியுள்ளார்.",
+   "சட்டமன்றத்தின் சிறப்புக் கூட்டத்தை உடனடியாகக் கூட்ட வேண்டும் என அவர் கோரிக்கை விடுத்துள்ளார்.",
+   "விவசாயிகள் பெரும் இழப்புக்கு ஆளாகியுள்ளதாகவும், அரசு உடனடியாகச் செயல்பட வேண்டும் எனவும் கடிதத்தில் குறிப்பிடப்பட்டுள்ளது.",
+   "இது தொடர்பான முழு விவரங்களை மூலச் செய்தி வெளியிடவில்லை.",
+   "முதல்வர் அலுவலகத்தின் பதிலுக்காக அரசியல் வட்டாரங்கள் காத்திருக்கின்றன."
+  ],
+  "closing": "விவசாயிகளின் பயிர் இழப்பு தொடர்பாக சட்டமன்றத்தில் விவாதம் நடைபெறுமா என்பதைக் கவனிக்க வேண்டும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "assembly",
+  "entities": [
+   "மு.க.ஸ்டாலின்",
+   "விஜய்",
+   "சட்டமன்றம்",
+   "விவசாயிகள்",
+   "பயிர் சேதம்"
+  ],
+  "confidence": 0.5,
+  "en": {
+   "headline": "Crop Damage Issue: Stalin Writes to CM Seeking Special Assembly Session",
+   "lines": [
+    "M.K. Stalin has written a letter to Tamil Nadu Chief Minister Vijay regarding the issue of withered crops.",
+    "He has demanded that a special session of the Legislative Assembly be convened immediately.",
+    "The letter states that farmers have suffered heavy losses and that the government must act without delay.",
+    "The source report does not provide full details regarding the matter.",
+    "Political circles are awaiting a response from the Chief Minister's office."
+   ],
+   "closing": "It remains to be seen whether a discussion on farmers' crop losses will take place in the Assembly."
+  },
+  "front_cat": "assembly_event",
+  "image_query": "",
+  "wiki_subject": "M. K. Stalin",
+  "person_en": "M. K. Stalin",
+  "urgent": false,
+  "affected": "மாநிலம்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "cbe313c028af",
+  "topic_ta": "சட்டமன்றம்",
+  "published_at": "2026-12-18T17:00+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/18/special-legislative-assembly-session-for-farmers-issue-mk-stalin-writes-to-cm-vijay"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Chief_Minister_of_Tamil_Nadu%2C_Thiru_MK_Stalin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · M. K. Stalin",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/M._K._Stalin",
+   "symbolic": false
+  },
+  "audio": "data/audio/cbe313c028af.mp3",
+  "created_ts": 1797593412.044146,
+  "status": "published"
+ },
+ {
+  "headline": "இந்தியக் கரிசுரங்கத்தில் வெடிப்பு, பலியானோர் எண்ணிக்கை 42ஆக உயர்வு",
+  "lines": [
+   "இந்தியாவில் உள்ள ஒரு நிலக்கரி சுரங்கத்தில் ஏற்பட்ட வெடிப்பில் பலர் உயிரிழந்துள்ளனர்.",
+   "இதுவரை இறந்தோர் எண்ணிக்கை நாற்பத்திரண்டாக உயர்ந்துள்ளதாகத் தெரிவிக்கப்படுகிறது.",
+   "காணாமல் போன பணியாளர்களின் குடும்பத்தினர் பாதுகாப்புத் தடுப்புவேலிக்கு அருகே காத்திருக்கின்றனர்.",
+   "தங்கள் உறவினரை உயிருடன் மீட்க வேண்டும் என்று பாதிக்கப்பட்ட குடும்பத்தினர் வேண்டுகோள் விடுத்துள்ளனர்.",
+   "சம்பவ இடத்தில் மீட்புப் பணிகள் தொடர்ந்து நடைபெற்று வருவதாகத் தெரிவிக்கப்படுகிறது."
+  ],
+  "closing": "சுரங்கத்தில் சிக்கியிருப்பவர்களை உயிருடன் மீட்க முடியுமா என்பது இன்னும் உறுதியாகத் தெரியவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "india",
+  "entities": [
+   "இந்தியா",
+   "நிலக்கரி சுரங்கம்",
+   "மீட்புப் பணி"
+  ],
+  "confidence": 0.4,
+  "en": {
+   "headline": "Indian coal mine blast: death toll rises to 42",
+   "lines": [
+    "An explosion at a coal mine in India has left many workers dead.",
+    "The death toll has reportedly risen to 42 so far.",
+    "Families of missing workers are keeping vigil near the security barricade at the site.",
+    "Affected families have pleaded for their loved ones to be rescued alive.",
+    "Rescue operations are reported to be continuing at the site."
+   ],
+   "closing": "It remains unclear whether those still trapped in the mine can be rescued alive."
+  },
+  "front_cat": "mass_casualty",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": true,
+  "affected": "மாநிலம்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "5b0080ee08eb",
+  "topic_ta": "இந்தியா",
+  "published_at": "2026-12-18T16:55+05:30",
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair?traffic_source=rss"
+  ],
+  "image": {
+   "url": "data/bank/india02.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/5b0080ee08eb.mp3",
+  "created_ts": 1797593139.632365,
+  "status": "published"
+ },
+ {
   "id": "jobs_20261218",
   "headline": "இன்றைய வேலை அறிவிப்புகள் — 8 · அரசு & தனியார்",
   "lines": [
@@ -18794,571 +19277,6 @@
   },
   "audio": "data/audio/41cbc0840ebd.mp3",
   "created_ts": 1796406195.3206124,
-  "status": "published"
- },
- {
-  "headline": "பொக்சோ வழக்கு: ஏழு காவல் அதிகாரிகள் பெயர் வெளியிட உயர்நீதிமன்றம் உத்தரவு",
-  "lines": [
-   "சென்னை உயர்நீதிமன்றம், வீரமணி மீதான பொக்சோ சட்ட வழக்கில் ஈடுபட்ட ஏழு காவல் அதிகாரிகளின் பெயர்களை வெளியிடுமாறு சிறப்பு புலனாய்வுக் குழுவுக்கு உத்தரவிட்டுள்ளது.",
-   "நீதிபதி என்.ரமேஷ், முதன்மைக் குற்றஞ்சாட்டப்பட்டவர் வழக்கை மூடிவைக்க ₹23 கோடி மற்றும் 11 கிலோ தங்கம் வழங்கியுள்ளாரா என்பதை அறிந்து கொள்ள விரும்பினார்.",
-   "சம்பந்தப்பட்ட காவல் அதிகாரிகளும் இந்தத் தொகை மற்றும் தங்கத்தின் பலன் பெற்றுக் கொண்டனரா என்பதை வெளிப்படுத்த வேண்டும் என நீதிபதி தெரிவித்தார்.",
-   "சிறப்பு புலனாய்வுக் குழுவின் முதன்மை புலனாய்வு அதிகாரி ஆகஸ்ட் 12-ம் தேதிக்குள் விரிவான அறிக்கை தாக்கல் செய்ய உத்தரவிடப்பட்டுள்ளார்.",
-   "வழக்கின் அடுத்த கட்ட விசாரணை டிசம்பர் 12-ம் தேதிக்குப் பிறகு நடைபெறும்."
-  ],
-  "closing": "வழக்கின் அடுத்த கட்ட விசாரணை டிசம்பர் பன்னிரண்டாம் தேதிக்குப் பிறகு நடைபெறும் என எதிர்பார்க்கப்படுகிறது.",
-  "closing_type": "watch",
-  "sources": [
-   {
-    "name": "The Hindu TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "court",
-  "entities": [
-   "சென்னை உயர்நீதிமன்றம்",
-   "வீரமணி",
-   "சிறப்பு புலனாய்வுக் குழு",
-   "பொக்சோ சட்டம்",
-   "நீதிபதி என்.ரமேஷ்"
-  ],
-  "confidence": 0.7,
-  "en": {
-   "headline": "Madras HC orders SIT to disclose names of seven police officers in POCSO case",
-   "lines": [
-    "The Madras High Court directed the Special Investigation Team to disclose the names of seven police officers involved in the POCSO Act case against Veeramani.",
-    "The prime accused is alleged to have given twenty three crore rupees and eleven kilograms of gold to hush up the crime.",
-    "Justice N. Ramesh stated that it must be ascertained whether the concerned police officers also received a share of this money and gold.",
-    "The court directed the Chief Investigating Officer of the SIT to submit a detailed status report on the matter.",
-    "The court has ordered that this report be filed by December twelfth."
-   ],
-   "closing": "The next hearing in the case is expected to take place after December twelfth."
-  },
-  "front_cat": "court_landmark",
-  "image_query": "",
-  "wiki_subject": "Madras High Court",
-  "person_en": "",
-  "urgent": false,
-  "affected": "மாநிலம்",
-  "flags": [
-   "single_source"
-  ],
-  "id": "f63168ee32cd",
-  "topic_ta": "நீதிமன்றம்",
-  "published_at": "2026-12-04T23:11+05:30",
-  "links": [
-   "https://www.thehindu.com/news/national/tamil-nadu/disclose-the-names-of-all-seven-police-officers-involved-in-pocso-act-case-against-veeramani-madras-high-court-directs-sit/article71777944.ece"
-  ],
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Chennai_High_Court.jpg/3840px-Chennai_High_Court.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credit": "விக்கிமீடியா · Madras High Court",
-   "license": "CC / பொதுச் சொத்து",
-   "page": "https://en.wikipedia.org/wiki/Madras_High_Court",
-   "symbolic": false
-  },
-  "audio": "data/audio/f63168ee32cd.mp3",
-  "created_ts": 1796406102.9600368,
-  "status": "published"
- },
- {
-  "headline": "இந்தோனேசியா பப்புவா பகுதி கலவரத்தில் 62 பேர் பலி",
-  "lines": [
-   "இந்தோனேசியாவின் பப்புவா பகுதியில் நடந்த கலவரத்தில் குறைந்தது அறுபத்திரண்டு பேர் உயிரிழந்ததாக காவல்துறை தெரிவித்தது.",
-   "உயிரிழந்தோரில் ஐம்பதுக்கும் மேற்பட்டோர் சாதாரண மக்கள் என்று அதிகாரிகள் உறுதிப்படுத்தினர்.",
-   "கலவரம் குறித்த விவரங்களை காவல்துறை அதிகாரபூர்வமாக வெளியிட்டுள்ளது.",
-   "கலவரம் ஏற்பட்ட சூழல் மற்றும் காரணம் தொடர்பான முழுமையான தகவல்கள் இதுவரை வெளியாகவில்லை.",
-   "சம்பவம் குறித்த விசாரணை தொடர்வதாகவும், மேலும் தகவல்கள் எதிர்காலத்தில் வெளியாகலாம் எனவும் தெரிகிறது."
-  ],
-  "closing": "கலவரத்திற்கு வழிவகுத்த உண்மையான காரணம் குறித்து இன்னும் தெளிவான விளக்கம் வெளியாகவில்லை.",
-  "closing_type": "question",
-  "sources": [
-   {
-    "name": "BBC World",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "இந்தோனேசியா",
-   "பப்புவா",
-   "காவல்துறை"
-  ],
-  "confidence": 0.45,
-  "en": {
-   "headline": "62 killed in deadly riots in Indonesia's Papua region",
-   "lines": [
-    "Police in Indonesia said at least sixty two people were killed in riots in the Papua region.",
-    "Officials confirmed that more than fifty of those killed were civilians.",
-    "Police have released an official statement on the details of the unrest.",
-    "Full details on the circumstances and cause of the riots have not yet been made public.",
-    "Investigation into the incident is reportedly ongoing, with more information expected later."
-   ]
-  },
-  "front_cat": "mass_casualty",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": false,
-  "affected": "நாடு",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "725d3593bf5f",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-12-04T23:09+05:30",
-  "links": [
-   "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
-  ],
-  "image": {
-   "url": "data/bank/world08.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/725d3593bf5f.mp3",
-  "created_ts": 1796405973.9719436,
-  "status": "published"
- },
- {
-  "headline": "ஸ்பெயின் கேனரி தீவுகளுக்கு நவம்பரில் சாதனை அளவு புலம்பெயர்வோர் வருகை",
-  "lines": [
-   "மேற்கு ஆப்பிரிக்காவிலிருந்து படகுகளில் பயணித்த 15,754 புலம்பெயர்வோர் நவம்பர் மாதத்தில் ஸ்பெயினின் கேனரி தீவுகளை அடைந்துள்ளனர்.",
-   "இது ஒரு மாதத்தில் பதிவான மிக அதிக எண்ணிக்கை என ஸ்பெயின் உள்துறை அமைச்சகம் தெரிவித்துள்ளது.",
-   "மேற்கு ஆப்பிரிக்க நாடுகளான செனகல் உள்ளிட்ட பகுதிகளிலிருந்து இந்தப் படகுப் பயணங்கள் தொடர்ந்து அதிகரித்து வருவதாக அமைச்சகம் தெரிவித்துள்ளது.",
-   "இந்த ஆபத்தான கடல் பயணத்தின் போது பலர் உயிரிழக்கும் சம்பவங்களும் தொடர்ச்சியாக நடைபெறுகின்றன.",
-   "ஸ்பெயின் அதிகாரிகள் மற்றும் உதவி அமைப்புகள் இந்தப் பயணிகளுக்கான பாதுகாப்பான வழிகள் குறித்து தொடர்ந்து கவனம் செலுத்தி வருகின்றனர்."
-  ],
-  "closing": "கேனரி தீவுகள் வழியாக ஐரோப்பாவை அடைய முயலும் பாதை, உலகிலேயே மிகவும் ஆபத்தான புலம்பெயர்வுப் பாதைகளில் ஒன்றாகக் கருதப்படுகிறது.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "BBC World",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "ஸ்பெயின்",
-   "கேனரி தீவுகள்",
-   "செனகல்",
-   "மேற்கு ஆப்பிரிக்கா"
-  ],
-  "confidence": 0.55,
-  "en": {
-   "headline": "Record number of migrants reach Spain's Canary Islands in November",
-   "lines": [
-    "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November.",
-    "This is the highest monthly figure ever recorded, according to Spain's interior ministry.",
-    "The ministry said the number of sea crossings from countries including Senegal has continued to rise.",
-    "Many migrants have died during these dangerous sea journeys, with such incidents recurring regularly.",
-    "Spanish authorities and aid groups continue to focus on finding safer routes for these travellers."
-   ],
-   "closing": "The route to the Canary Islands is considered one of the most dangerous migration paths to Europe in the world."
-  },
-  "front_cat": "routine",
-  "image_query": "",
-  "wiki_subject": "Canary Islands migrant crisis",
-  "person_en": "",
-  "urgent": false,
-  "affected": "உலகம்",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "19af242b35b6",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-12-04T23:08+05:30",
-  "links": [
-   "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss"
-  ],
-  "image": {
-   "url": "data/bank/crime14.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/19af242b35b6.mp3",
-  "created_ts": 1796405938.4003072,
-  "status": "published"
- },
- {
-  "headline": "ரஷ்யாவின் அணு ஆராய்ச்சி மையத்தில் வெடிவிபத்து — ஐந்து பேர் பலி",
-  "lines": [
-   "ரஷ்யாவின் சரோவ் நகரில் உள்ள அணு ஆயுத ஆராய்ச்சி மற்றும் வளர்ச்சி மையத்தில் வெடிவிபத்து ஏற்பட்டது.",
-   "இந்த விபத்தில் ஐந்து பேர் உயிரிழந்ததாக அவசரகால அதிகாரிகள் தெரிவித்தனர்.",
-   "சம்பவத்திற்குப் பிறகு பொதுமக்களுக்கு எந்தவிதமான அச்சுறுத்தலும் இல்லை என்று அதிகாரிகள் உறுதிபடக் கூறியுள்ளனர்.",
-   "சரோவ் நகரம் ரஷ்யாவின் முக்கிய அணு ஆயுத ஆராய்ச்சி மையங்களில் ஒன்றாகக் கருதப்படுகிறது.",
-   "வெடிவிபத்துக்கான காரணம் குறித்த விரிவான விசாரணை தொடரும் என்று எதிர்பார்க்கப்படுகிறது."
-  ],
-  "closing": "சரோவ் நகரம் ரஷ்யாவின் மூடப்பட்ட அணு நகரங்களில் ஒன்றாக இருப்பது குறிப்பிடத்தக்கது.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "BBC World",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "ரஷ்யா",
-   "சரோவ்",
-   "அணு ஆராய்ச்சி மையம்",
-   "அவசரகால அதிகாரிகள்"
-  ],
-  "confidence": 0.7,
-  "en": {
-   "headline": "Explosion at Russian nuclear research centre kills five",
-   "lines": [
-    "An explosion occurred at a nuclear weapons development and research facility in Sarov, central Russia.",
-    "Five people were killed in the accident, emergency officials confirmed.",
-    "Officials assured the public there is no threat following the incident.",
-    "Sarov is known as one of Russia's key nuclear weapons research and development hubs.",
-    "A detailed investigation into the cause of the explosion is expected to continue."
-   ],
-   "closing": "Sarov is considered one of Russia's closed nuclear cities."
-  },
-  "front_cat": "mass_casualty",
-  "image_query": "",
-  "wiki_subject": "Sarov",
-  "person_en": "",
-  "urgent": false,
-  "affected": "ஊர்",
-  "flags": [
-   "single_source"
-  ],
-  "id": "21a6cb4d8951",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-12-04T23:06+05:30",
-  "links": [
-   "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
-  ],
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8F_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8F_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C._%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%2C_%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg/3840px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credit": "விக்கிமீடியா · Sarov",
-   "license": "CC / பொதுச் சொத்து",
-   "page": "https://en.wikipedia.org/wiki/Sarov",
-   "symbolic": false
-  },
-  "audio": "data/audio/21a6cb4d8951.mp3",
-  "created_ts": 1796405776.6306913,
-  "status": "published"
- },
- {
-  "id": "jobs_20261204",
-  "headline": "இன்றைய வேலை அறிவிப்புகள் — 12 · அரசு & தனியார்",
-  "lines": [
-   "சத்தீஸ்கர் வனத்துறையில் வனக் காவலர் பணியிடங்களுக்கு (1484 இடங்கள்) விண்ணப்பங்கள் வரவேற்கப்படுகின்றன.",
-   "தேசிய பேரிடர் மேலாண்மை நிறுவனம் (NIDM) நிர்வாக உதவியாளர் / இளநிலை உதவியாளர் (3 இடங்கள்) பணிக்கு விண்ணப்பிக்க கடைசி நாள் 2027-02-02 ஆகும்.",
-   "மாவட்ட காலநிலை மாற்ற இயக்கம் - கரூரில் தொழில்நுட்ப உதவியாளர் பணிக்கு விண்ணப்பிக்க கடைசி நாள் 2026-12-16 ஆகும்.",
-   "உத்தரபிரதேச காவல்துறை ஆட்சேர்ப்பு வாரியம் (UPPRPB) சப் இன்ஸ்பெக்டர் / பிளாட்டூன் கமாண்டர் (1668 இடங்கள்) பணிக்கு விண்ணப்பிக்க கடைசி நாள் 2027-01-04 ஆகும்.",
-   "சிக்கிம் நடவடிக்கை SKIMS அமைப்பில் தொடர்பு அலுவலர் பணிக்கு விண்ணப்பிக்க கடைசி நாள் 2026-12-10 ஆகும்."
-  ],
-  "closing": "விண்ணப்பிக்கும் முன் அதிகாரப்பூர்வ அறிவிப்பை சரிபார்க்கவும்; பணம் கேட்கும் எந்த அறிவிப்பையும் இங்கு பட்டியலிடவில்லை.",
-  "closing_type": "watch",
-  "sources": [
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-04"
-   },
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-04"
-   },
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-04"
-   },
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-04"
-   }
-  ],
-  "topic": "jobs",
-  "topic_ta": "வேலை · தேர்வு",
-  "entities": [
-   "சத்தீஸ்கர் வனத்துறை",
-   "தேசிய பேரிடர் மேலாண்மை நிறுவனம் (NIDM)",
-   "மாவட்ட காலநிலை மாற்ற இயக்கம் - கரூர்",
-   "உத்தரபிரதேச காவல்துறை ஆட்சேர்ப்பு வாரியம் (UPPRPB)"
-  ],
-  "confidence": 0.8,
-  "flags": [],
-  "jobs": [
-   {
-    "org": "சத்தீஸ்கர் வனத்துறை",
-    "post": "வனக் காவலர்",
-    "count": "1484",
-    "last_date": null,
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/cg-forest-guard-written-exam-candidate-list-2026-3087592"
-   },
-   {
-    "org": "தேசிய பேரிடர் மேலாண்மை நிறுவனம் (NIDM)",
-    "post": "நிர்வாக உதவியாளர் / இளநிலை உதவியாளர்",
-    "count": "3",
-    "last_date": "2027-02-02",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/nidm-administrative-assistant-junior-assistant-recruitment-2027-3087591"
-   },
-   {
-    "org": "மாவட்ட காலநிலை மாற்ற இயக்கம் - கரூர்",
-    "post": "தொழில்நுட்ப உதவியாளர்",
-    "count": null,
-    "last_date": "2026-12-16",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/district-climate-change-mission-technical-assistant-recruitment-2026-3087589"
-   },
-   {
-    "org": "உத்தரபிரதேச காவல்துறை ஆட்சேர்ப்பு வாரியம் (UPPRPB)",
-    "post": "சப் இன்ஸ்பெக்டர் / பிளாட்டூன் கமாண்டர்",
-    "count": "1668",
-    "last_date": "2027-01-04",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/up-police-si-recruitment-2026-3087587"
-   },
-   {
-    "org": "சிக்கிம் நடவடிக்கை SKIMS",
-    "post": "தொடர்பு அலுவலர்",
-    "count": null,
-    "last_date": "2026-12-10",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/skims-liaison-officer-regulatory-coordination-recruitment-2026-3087582"
-   },
-   {
-    "org": "அகில இந்திய மருத்துவ அறிவியல் நிறுவனம் (AIIMS)",
-    "post": "திட்ட ஆராய்ச்சி விஞ்ஞானி I (மகப்பேறு மற்றும் மகளிர் மருத்துவம்)",
-    "count": null,
-    "last_date": "2026-12-17",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/aiims-project-research-scientist-i-medical-recruitment-2026-3087563"
-   },
-   {
-    "org": "ஜார்க்கண்ட் கல்வி ஆராய்ச்சி மற்றும் பயிற்சி கவுன்சில் (JCERT)",
-    "post": "துணை இயக்குநர்",
-    "count": "3",
-    "last_date": "2026-12-28",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/jcert-recruitment-2026-deputy-director-academic-expert-3087580"
-   },
-   {
-    "org": "தேசிய சோதனை முகமை (NTA)",
-    "post": "கண்காணிப்பாளர்",
-    "count": null,
-    "last_date": "2026-12-08",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/nta-invigilator-recruitment-2026-3087408"
-   },
-   {
-    "org": "கே.வி.கே. காரைக்கால் (ICAR)",
-    "post": "ஆலோசகர்",
-    "count": null,
-    "last_date": "2026-12-18",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/kvk-karaikal-consultant-recruitment-2026-3087576"
-   },
-   {
-    "org": "ஜில்லா பரிஷத் லாத்தூர்",
-    "post": "யோகா ஆசிரியர்",
-    "count": "2",
-    "last_date": "2026-12-09",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/zp-latur-yoga-teacher-recruitment-2026-3087572"
-   },
-   {
-    "org": "கௌஹாத்தி பல்கலைக்கழகம் (GU)",
-    "post": "இளநிலை ஆராய்ச்சி பணியாளர் / கள பணியாளர்",
-    "count": "3",
-    "last_date": "2026-12-14",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/gu-recruitment-2026-field-worker-junior-research-fellow-3087570"
-   },
-   {
-    "org": "தேசிய கைத்தறி மேம்பாட்டுக் கழகம் (NHDC)",
-    "post": "திட்ட உதவியாளர் / திட்ட இயக்குநர் மற்றும் பிற பதவிகள்",
-    "count": "7",
-    "last_date": "2026-12-14",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/nhdc-recruitment-2026-project-assistant-project-director-3087410"
-   }
-  ],
-  "image": null,
-  "status": "published",
-  "published_at": "2026-12-04T14:23+05:30",
-  "created_ts": 1796374387.1861393,
-  "audio": "data/audio/jobs_20261204.mp3"
- },
- {
-  "id": "art_health_20261204",
-  "headline": "குளிர்காலத்தில் உடல்நலம்: தடுப்பு வழிகளும் ஊட்டச்சத்தும்",
-  "lines": [
-   "டிசம்பர் மாதத்தில் வானிலை மாற்றத்தால் சளி, இருமல், காய்ச்சல் போன்ற பருவகால நோய்கள் அதிகரிக்கின்றன.",
-   "மழைக்குப் பின் தேங்கிய நீரில் கொசு இனப்பெருக்கம் ஏற்படுவதால் டெங்கு, சிக்குன்குனியா பரவும் அபாயம் உள்ளது.",
-   "வீட்டைச் சுற்றி தண்ணீர் தேங்காமல் பார்த்துக்கொள்வதும், கொசு வலைகளைப் பயன்படுத்துவதும் பாதுகாப்பான நடைமுறைகள்.",
-   "சித்த மருத்துவத்தில் பரிந்துரைக்கப்படும் மிளகு, இஞ்சி, துளசி கலந்த காபி போன்றவை உடல் வெப்பத்தைப் பராமரிக்க உதவும் என பாரம்பரிய அறிவு கூறுகிறது.",
-   "தமிழ்நாடு அரசின் ஆரம்ப சுகாதார நிலையங்களில் இலவச காய்ச்சல் பரிசோதனை மற்றும் மருந்துகள் கிடைக்கின்றன."
-  ],
-  "closing": "சிறு முன்னெச்சரிக்கை நடவடிக்கைகள் பெரும் நோய்களைத் தடுக்க உதவும்.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "துலாமுள் தொகுப்பு",
-    "doc": null,
-    "date": "2026-12-04"
-   }
-  ],
-  "topic": "health",
-  "topic_ta": "சுகாதாரம்",
-  "entities": [
-   "சுகாதாரம்",
-   "பருவகாலம்"
-  ],
-  "confidence": 0.9,
-  "flags": [],
-  "front_cat": "routine",
-  "urgent": false,
-  "affected": "",
-  "kind": "article",
-  "image": null,
-  "status": "published",
-  "published_at": "2026-12-04T14:22+05:30",
-  "created_ts": 1796374365.5197563,
-  "audio": "data/audio/art_health_20261204.mp3"
- },
- {
-  "headline": "பிரதமர் வருகைக்கு முன் திருப்பரங்குன்றம் கோயிலில் பாதுகாப்பு சோதனை",
-  "lines": [
-   "மதுரை அருகே உள்ள திருப்பரங்குன்றம் முருகன் கோயிலில் அதிகாரிகள் பாதுகாப்பு சோதனையை மேற்கொண்டனர்.",
-   "பிரதமர் நரேந்திர மோடியின் வருகையை முன்னிட்டு இந்தச் சோதனை நடத்தப்பட்டது.",
-   "கோயில் வளாகம் முழுவதும் வெடிகுண்டு தடுப்புக் குழுவினர் ஆய்வு செய்தனர்.",
-   "பாதுகாப்பு ஏற்பாடுகளை அதிகாரிகள் நேரில் சென்று பரிசோதித்தனர்.",
-   "பிரதமரின் வருகை நெருங்கும் வேளையில் பாதுகாப்பு நடவடிக்கைகள் தொடரும் என எதிர்பார்க்கப்படுகிறது."
-  ],
-  "closing": "பிரதமர் வருகையை முன்னிட்டு பாதுகாப்புப் படையினர் கோயில் பகுதியில் தீவிர கண்காணிப்பில் ஈடுபட்டுள்ளனர்.",
-  "closing_type": "watch",
-  "sources": [
-   {
-    "name": "Dinamani TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "tn",
-  "entities": [
-   "திருப்பரங்குன்றம்",
-   "மதுரை",
-   "நரேந்திர மோடி",
-   "பாதுகாப்பு அதிகாரிகள்"
-  ],
-  "confidence": 0.5,
-  "en": {
-   "headline": "Security tightened at Tirupparankundram Temple ahead of PM visit",
-   "lines": [
-    "Officials conducted a security inspection at Tirupparankundram Murugan Temple near Madurai.",
-    "The check was carried out ahead of Prime Minister Narendra Modi's scheduled visit.",
-    "A bomb detection and disposal team inspected the entire temple premises.",
-    "Officials personally reviewed the security arrangements made at the site.",
-    "Security measures are expected to continue as the Prime Minister's visit approaches."
-   ],
-   "closing": "Security personnel have stepped up vigilance around the temple ahead of the Prime Minister's visit."
-  },
-  "front_cat": "routine",
-  "image_query": "temple security check india",
-  "wiki_subject": "Tirupparankundram",
-  "person_en": "",
-  "urgent": false,
-  "affected": "மாவட்டம்",
-  "flags": [
-   "single_source"
-  ],
-  "id": "076823d40c5d",
-  "topic_ta": "தமிழ்நாடு",
-  "published_at": "2026-12-04T14:22+05:30",
-  "links": [
-   "https://www.dinamani.com/tamilnadu/2026/Dec/04/pm-modi-visit-officials-inspection-in-tirupparankundram-temple"
-  ],
-  "image": {
-   "url": "data/bank/crime24.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/076823d40c5d.mp3",
-  "created_ts": 1796374348.288525,
-  "status": "published"
- },
- {
-  "headline": "வட்டி விகிதம் உயர்வு எதிர்பார்ப்பில் இந்திய அரசுப் பத்திரங்கள் சரிவு",
-  "lines": [
-   "இந்திய ரிசர்வ் வங்கியின் வரவிருக்கும் வட்டி விகித முடிவுக்கு முன் இந்திய அரசுப் பத்திரங்களின் மதிப்பு சரிந்தது.",
-   "வட்டி விகிதம் 25 அடிப்படைப் புள்ளிகள் அல்லது 50 அடிப்படைப் புள்ளிகள் உயரும் என முதலீட்டாளர்கள் மாறுபட்ட கருத்துக் கொண்டுள்ளனர்.",
-   "சில்லறை பணவீக்கம் இந்திய ரிசர்வ் வங்கியின் ஏற்புடைய வரம்பைத் தாண்டியுள்ளதாக வெளியிடப்பட்டது.",
-   "இது பணவீக்கத்தைக் கட்டுப்படுத்த கொள்கை வகுப்பாளர்கள் மீது கூடுதல் அழுத்தத்தை ஏற்படுத்தியுள்ளது.",
-   "அமெரிக்க கருவூலப் பத்திரங்களின் வருமானம் உயர்ந்துள்ளதால், வளரும் நாடுகளின் கடன் பத்திரங்கள் மீதான ஈர்ப்பை முதலீட்டாளர்கள் மறுபரிசீலனை செய்கின்றனர்."
-  ],
-  "closing": "இந்திய ரிசர்வ் வங்கியின் முடிவு வெளிவரும்போது, வட்டி விகித உயர்வு அளவு தெளிவாகும்.",
-  "closing_type": "watch",
-  "sources": [
-   {
-    "name": "ET Markets",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "economy",
-  "entities": [
-   "இந்திய ரிசர்வ் வங்கி",
-   "இந்திய அரசுப் பத்திரங்கள்",
-   "சில்லறை பணவீக்கம்",
-   "அமெரிக்க கருவூலப் பத்திரங்கள்"
-  ],
-  "confidence": 0.65,
-  "en": {
-   "headline": "Indian Government Bonds Slip Ahead of RBI Rate Decision",
-   "lines": [
-    "Indian government bonds fell in value ahead of the Reserve Bank of India's upcoming interest rate decision.",
-    "Investors are divided over whether the rate hike will be twenty five basis points or fifty basis points.",
-    "Reports indicate that retail inflation has exceeded the Reserve Bank of India's acceptable tolerance limit.",
-    "This has added further pressure on policymakers to bring inflation under control.",
-    "Rising yields on US Treasury bonds have also made investors reconsider the attractiveness of emerging market debt."
-   ],
-   "closing": "The exact scale of the rate hike will become clear once the Reserve Bank of India announces its final decision."
-  },
-  "front_cat": "price_policy",
-  "image_query": "Reserve Bank of India building",
-  "wiki_subject": "Reserve Bank of India",
-  "person_en": "",
-  "urgent": false,
-  "affected": "நாடு",
-  "flags": [
-   "single_source"
-  ],
-  "id": "6f50861649ec",
-  "topic_ta": "பொருளாதாரம்",
-  "published_at": "2026-12-04T14:21+05:30",
-  "links": [
-   "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-market-braces-for-pivotal-rbi-verdict/articleshow/136440011.cms"
-  ],
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Seal_of_the_Reserve_Bank_of_India.svg/500px-Seal_of_the_Reserve_Bank_of_India.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-   "credit": "விக்கிமீடியா · Reserve Bank of India",
-   "license": "CC / பொதுச் சொத்து",
-   "page": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
-   "symbolic": false
-  },
-  "audio": "data/audio/6f50861649ec.mp3",
-  "created_ts": 1796374304.8223112,
   "status": "published"
  }
 ]
