@@ -1,15 +1,15 @@
-[expire] 2312d5406eea
+[expire] 7e3f52f82664
 [fetch] RBI: 9 புதியவை
 [fetch] ET Markets: 26 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 9 புதியவை
-[fetch] Dinamani TN: 27 புதியவை
-[fetch] BBC Tamil: 9 புதியவை
-[fetch] BBC World: 15 புதியவை
-[fetch] Al Jazeera: 23 புதியவை
-[fetch] ESPNcricinfo: 18 புதியவை
+[fetch] The Hindu TN: 14 புதியவை
+[fetch] Dinamani TN: 23 புதியவை
+[fetch] BBC Tamil: 14 புதியவை
+[fetch] BBC World: 13 புதியவை
+[fetch] Al Jazeera: 22 புதியவை
+[fetch] ESPNcricinfo: 19 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 13 புதியவை
+[fetch] The Hindu Cinema: 14 புதியவை
 [fetch] Cinema Express: 30 புதியவை
 [fetch] The Hindu Tech: 25 புதியவை
 [fetch] Wired: 30 புதியவை
@@ -17,27 +17,27 @@
 [fetch] The Hindu Faith: 1 புதியவை
 [fetch] The Hindu Health: 14 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 30 புதியவை
+[fetch] FreeJobAlert: 28 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
-[fetch] Dinamani Health: 2 புதியவை
+[fetch] Dinamani Health: 1 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
 [fetch] ICAR: 0 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 12 புதியவை
-[fetch] The Hindu Legal: 28 புதியவை
+[fetch] Bar and Bench: 5 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
-[fetch] Dinamani Sports: 29 புதியவை
+[fetch] Dinamani Sports: 27 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 28 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
@@ -57,54 +57,29 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f7711a38210>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 28 புதியவை
-[fetch] Dinamani Govt: 27 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fd4d1eeb210>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
+[fetch] Dinamani Govt: 23 புதியவை
 [fetch] Times Govt Schemes: 17 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 27 புதியவை
+[fetch] TN Police News: 28 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 685 → நிகழ்வுகள் 624
-[triage] 624 → 58 | காலி: india:3, world:2, health:2, cinema:2, sports:2
-[திருத்தம்] காஸா நடுப்பகுதியில் இஸ்ரேலிய வான்தாக்குத → காஸா நடுப்பகுதியில் இஸ்ரேலிய வான்தாக்குத
-[tts-edge] b9ede1a99412: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] காஸா நடுப்பகுதியில் இஸ்ரேலிய வான்தாக்குதலில் தாய், பதின்வயது மகள் உயிரிழப்பு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiAz3aDXRY7bV9Vs6AapE'}
-[image] களஞ்சியம் (2 சொல்): சிரியாவில் ஐநா காவல் பணியில் நேபாள
-[tts-edge] eba9c2f45636: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] சிரியாவில் ஐநா காவல் பணியில் நேபாள வீரர்கள் நால்வர் பலி
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: ஆக்கிரமிக்கப்பட்ட மேற்குக் கரையில்
-[publish] ஆக்கிரமிக்கப்பட்ட மேற்குக் கரையில் பெரிய அளவிலான ராணுவ நடவடிக்கையைத் தொடங்கிய இஸ்ரேல்
-[image] களஞ்சியம் (2 சொல்): திருநெல்வேலியில் இளம்பெண் கூட்டு ப
-[publish] திருநெல்வேலியில் இளம்பெண் கூட்டு பாலியல் வன்கொடுமை: நான்கு பேர் கைது
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] அமெரிக்காவின் உள்நாட்டுக் குடியேற்றக் கொள்கை தொடர்பான செய்தி
-[skip] ஃபிஜி நாட்டின் வறட்சி நிலைமை தமிழ்நாடு அல்லது இந்திய வாசகர்க
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiAzLdce2cLUzwTtMEv4Q'}
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[image] களஞ்சியம் (2 சொல்): ஈக்வடாரில் வெள்ளப்பெருக்கு: பதினொர
-[publish] ஈக்வடாரில் வெள்ளப்பெருக்கு: பதினொரு பேர் பலி, பலர் காணாமல்
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: மேற்குக் கரையில் ஐம்பது சோதனைச் சா
-[publish] மேற்குக் கரையில் ஐம்பது சோதனைச் சாவடிகளை இஸ்ரேல் மூடியது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiAzZCfZpYMawmdvxaHDa'}
-[publish] தஞ்சாவூர் டெல்டாவில் வறட்சி ஆய்வு செய்த அமைச்சர்கள்; விவசாயிகள் அதிருப்தி
-[skip] மூலத்தில் உண்மையான செய்தி உள்ளடக்கம் இல்லை - தலைப்பு மற்றும்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiAzhBMAXsc88QHFHoeW2'}
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[publish] ஸ்ரீவில்லிபுத்தூரில் செய்தியாளர் செல்போன் பறிப்பு, பத்திரிகையாளர் மன்றம் கண்டனம்
-[image] களஞ்சியம் (3 சொல்): இதய நோய் பாதித்த குழந்தைக்காக 170 
-[publish] இதய நோய் பாதித்த குழந்தைக்காக 170 கிமீ ஆம்புலன்ஸ் பயணம்
-[image] களஞ்சியம் (3 சொல்): தமிழ்நாடு பாதுகாப்புத் தொழில் வழித
-[publish] தமிழ்நாடு பாதுகாப்புத் தொழில் வழித்தடத் திட்டம் விரைவுபடுத்த எல்.முருகன் கோரிக்கை
+[run] புதியவை 678 → நிகழ்வுகள் 616
+[triage] 616 → 51 | காலி: india:3, health:2, cinema:2, sports:2, assembly:2
+[skip] உத்தரப் பிரதேசம் மற்றும் பீகார் மாநிலங்களின் உள்ளூர் அரசு வே
+[skip] கர்நாடகாவின் கொடகு மாவட்டத்தில் நடந்த உள்ளூர் யானைத் தாக்குத
+[skip] கர்நாடகா மாநிலத்தின் உள்ளூர் அரசியல்/நிதி ஒதுக்கீடு தொடர்பான
+[skip] ஆந்திரப் பிரதேசத்தின் உள்ளூர் அரசியல் செய்தி - தமிழ்நாட்டுடன
+[skip] தமிழ்நாட்டு வாசகரின் உடனடி செயல்/தீர்மானத்தை எதிர்பார்க்காத 
+[skip] பஞ்ச்சாபி சினிமா — தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல்லை. தம
+[skip] வெளிநாட்டுத் தொடர் — தென்னாபிரிக்கா உள்நாட்டு ODI, இந்திய பெ
+[skip] வெளிநாட்டு ஆய்வு / பொதுவான சுகாதாரக் கட்டுரை — தமிழ்நாட்டு வ
+[skip] Percy Jackson is an American English-language series, not Ta
+[skip] வெளிநாட்டுத் test cricket — ஆங்கிலேய அணির உள்நாட்டு/আন্তর்জা
 [market] தங்கம் 22K ₹11206 · சென்செக்ஸ் 83654
 [weather] புதுப்பிக்கப்பட்டது
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
-  warnings.warn(message, FutureWarning)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
-  warnings.warn(message, FutureWarning)
-[push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 1 · எழுதியவை 10
+[done] feed 300 · pending 0 · எழுதியவை 0
