@@ -1,5 +1,80 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "பொன் மாளிகை வாசலில் காத்திருப்பு",
+  "book": 1,
+  "book_ta": "புது வெள்ளம்",
+  "arc": "தஞ்சைக் கோட்டைக்குள்",
+  "day": 102,
+  "file": "data/comic/2026-12-20.png",
+  "summary": "வந்தியத்தேவன் பொன் மாளிகை வாயிலில் காவலரால் நிறுத்தப்பட்டு, கடைசியில் உள்ளே அழைக்கப்படுகிறான்.",
+  "next_hint": "உள்ளே என்ன காத்திருக்கிறது?",
+  "hidden": false,
+  "script": {
+   "title_ta": "பொன் மாளிகை வாசலில் காத்திருப்பு",
+   "panels": [
+    {
+     "scene_en": "extreme wide shot of the golden-roofed Pon Maligai palace at dusk, grand gopuram towers glowing in fading sunlight, vandiyathevan as in reference image walking alone toward the distant entrance, tiny figure dwarfed by the massive structure, sense of awe and anticipation, evening sky",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "சக்கரவர்த்தியைக் காண பொன் மாளிகை நோக்கி நடை",
+     "bubbles": []
+    },
+    {
+     "scene_en": "wide shot at the ornate entrance gate of Pon Maligai, two palace guards (extras) with spears blocking vandiyathevan as in reference image, one guard questioning him sternly, torches lit on either side of the gate, tense standoff, evening light",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "",
+     "bubbles": [
+      {
+       "speaker": "காவலன்",
+       "side": "L",
+       "text_ta": "யார் நீ? உள்ளே செல்ல உனக்கு ஆணை உண்டா?"
+      },
+      {
+       "speaker": "vandiyathevan",
+       "side": "R",
+       "text_ta": "ஆதித்த கரிகாலன் அனுப்பிய தூதுவன் நான்!"
+      }
+     ]
+    },
+    {
+     "scene_en": "medium shot inside a dim antechamber of Pon Maligai, vandiyathevan as in reference image standing restlessly near a carved pillar, faint oil lamps flickering, shadows long across the stone floor, mood of tense waiting, night falling outside",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "நேரம் தாழ்கிறது, காத்திருப்பு நீள்கிறது",
+     "bubbles": [
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "நந்தினி சொன்னது உண்மையாகுமா, இல்லையா?"
+      }
+     ]
+    },
+    {
+     "scene_en": "close-up on a heavy carved wooden door slowly creaking open, a palace attendant (extra) peeking through with a lamp, vandiyathevan's tense face half-lit in foreground as in reference image, dramatic shadow play, suspenseful night mood",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "",
+     "bubbles": [
+      {
+       "speaker": "பணியாளன்",
+       "side": "R",
+       "text_ta": "சக்கரவர்த்தி தங்களை உள்ளே அழைக்கிறார்..."
+      }
+     ]
+    }
+   ],
+   "summary_ta": "வந்தியத்தேவன் பொன் மாளிகை வாயிலில் காவலரால் நிறுத்தப்பட்டு, கடைசியில் உள்ளே அழைக்கப்படுகிறான்.",
+   "tomorrow_ta": "உள்ளே என்ன காத்திருக்கிறது?",
+   "story_so_far_ta": "கடம்பூர் சூழ்ச்சியைக் கண்ட வந்தியத்தேவன் நந்தினியின் மோதிரத்துடன் தஞ்சைக் கோட்டைக்குள் நுழைந்து, பழுவூர் மாளிகைக்கு அழைத்துச் செல்லப்பட்டான். நந்தினியின் அழகும் பேச்சும் அவனை மயக்க, அவள் கூர்மையான வினாக்களால் ஆதித்த கரிகாலனின் ஓலை குறித்து எச்சரிக்கையுடன் பதில் சொன்னான். அவள் நோக்கம் குறித்து சந்தேகம் கொண்ட வந்தியத்தேவன், நந்தினி திடீரென பேச்சை மாற்றி சக்கரவர்த்தியிடம் அவனை அழைத்துச் செல்ல ஏற்பாடு செய்ததைக் கண்டு வியப்புற்றான். அதன்படி பொன் மாளிகை நோக்கி சென்ற வந்தியத்தேவனை வாயிலில் காவலர் நிறுத்தி வினவினர்; ஆதித்த கரிகாலனின் தூதுவன் என அடையாளம் கூற, உள்ளே காத்திருக்க அனுமதிக்கப்பட்டான். நீண்ட நேரம் பதற்றத்துடன் காத்திருந்த அவனை, இறுதியாக ஒரு பணியாளன் வந்து சக்கரவர்த்தி அழைப்பதாகத் தெரிவித்தான்."
+  }
+ },
+ {
   "date": "2026-12-19",
   "title": "நந்தினியின் புதிய சூழ்ச்சி",
   "book": 1,
