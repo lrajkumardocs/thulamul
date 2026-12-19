@@ -1,24 +1,23 @@
-[expire] 49a03adad4ba
-[fetch] RBI: 0 புதியவை
+[fetch] RBI: 10 புதியவை
 [fetch] ET Markets: 28 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 19 புதியவை
-[fetch] Dinamani TN: 29 புதியவை
-[fetch] BBC Tamil: 6 புதியவை
-[fetch] BBC World: 9 புதியவை
-[fetch] Al Jazeera: 18 புதியவை
-[fetch] ESPNcricinfo: 22 புதியவை
+[fetch] The Hindu TN: 14 புதியவை
+[fetch] Dinamani TN: 24 புதியவை
+[fetch] BBC Tamil: 5 புதியவை
+[fetch] BBC World: 13 புதியவை
+[fetch] Al Jazeera: 21 புதியவை
+[fetch] ESPNcricinfo: 21 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 16 புதியவை
+[fetch] The Hindu Cinema: 15 புதியவை
 [fetch] Cinema Express: 30 புதியவை
 [fetch] The Hindu Tech: 25 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 17 புதியவை
+[fetch] The Hindu Faith: 2 புதியவை
+[fetch] The Hindu Health: 16 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 26 புதியவை
-[fetch] Sarkari Result: 10 புதியவை
+[fetch] FreeJobAlert: 21 புதியவை
+[fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
@@ -29,23 +28,23 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 1 புதியவை
-[fetch] The Hindu Legal: 27 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
+[fetch] The Hindu Legal: 25 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 27 புதியவை
+[fetch] The Hindu National: 25 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
-[fetch] Indian Express India: 30 புதியவை
+[fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
 [fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
-[fetch] Indian Express Cinema: 2 புதியவை
+[fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
 [fetch] Sportstar: 30 புதியவை
@@ -57,78 +56,64 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f0082f4db10>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 27 புதியவை
-[fetch] Dinamani Govt: 29 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f82ab694d50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 25 புதியவை
+[fetch] Dinamani Govt: 24 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 25 புதியவை
+[fetch] TN Police News: 26 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 712 → நிகழ்வுகள் 658
-[triage] 658 → 58 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[skip] இது பேடிஎம் மற்றும் விண்ஸோ இடையேயான நிறுவனத் தொடர்பான என்சிஎ
-[skip] இந்திய பொது நிர்வாக நிறுவனம் (IIPA) புது தில்லியில் அமைந்துள
-[திருத்தம்] தண்டை நோயுக்கு தண்ணீர்ப்பூக்கள் சிகிச்சை → தண்டை நோயுக்கு தண்ணீர்க்கோஷ சிகிச்சை: உச
-[tts-edge] 13ca15c7ec09: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] தண்டை நோயுக்கு தண்ணீர்க்கோஷ சிகிச்சை: உச்ச நீதிமன்றம் நிறுத்தக் கோரியது
-[skip] வெளிநாட்டுப் படம் — தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பாத
-[skip] வெளிநாட்டுத் தொடர் — இந்தியா vs ஸ்றீலங்கா ODI தொடர் முடிவு ச
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci9tAMNMFox6pNb2PPSPn'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci9tD8nQDPuVxYitASWEi'}
-[skip] உலக நிகழ்வு என்றாலும் தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் ப
-[தரம்] தமிழ் அல்லாத எழுத்து: িയ → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): பத்து லட்சத்திற்கு மேல் கொள்முதலுக
-[tts-edge] 210a3eed4adb: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] பத்து லட்சத்திற்கு மேல் கொள்முதலுக்கு ஆன்லைன் டெண்டர் கட்டாயம்
-[publish] பிஎஸ்இ பரிவர்த்தனைக் கட்டணங்களை 2027 ஜனவரி முதல் திருத்தம்
-[திருத்தம்] கரிவேட்டியில் சிஐஎஸ்எஃப் படையினருக்கும்  → கரிவேட்டியில் சிஐஎஸ்எஃப் படையினருக்கும் 
-[தரம்] தமிழ் அல்லாத எழுத்து: लএকস → ஒரு திருத்தம்
-[publish] கரிவேட்டியில் சிஐஎஸ்எஃப் படையினருக்கும் கிராம மக்களுக்கும் மோதல்; 11 பேர் காயம்
-[skip] மூலத்தில் தேதி மற்றும் சூழல் தெளிவாக இல்லை; ஒரே வரித் தகவல் 
+[run] புதியவை 658 → நிகழ்வுகள் 615
+[triage] 615 → 50 | காலி: tn:4, india:4, crime:3, jobs:3, cinema:3
+[skip] இவை டெல்லியில் அமைந்துள்ள ICAR-IARI மற்றும் ICAR-IASRI நிறுவ
+[skip] Hindi cinema release and box office collections are not rele
+[skip] வெளிநாட்டுத் தொடர் — নিউজিল্যান্ড vs বাংলাদেশ ওডিআই தমিழ்நாட
+[tts-edge] 19efffe07c58: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] நீலகிரிக்கு முதல்வர் விஜய் முதல் அதிகாரப்பூர்வ பயணம், 55 கோடி நல உதவி
+[திருத்தம்] ரிசர்வ் வங்கி பணவியல் கொள்கைக் குழு கூட் → இந்திய ரிசர்வ் வங்கி பணவியல் கொள்கைக் கு
+[தரம்] தமிழ் அல்லாத எழுத்து: হರ; மூலத்தில் இல்லாத எண்: 14 → ஒரு திருத்தம்
+[tts-edge] e59a65624c35: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] இந்திய ரிசர்வ் வங்கி பணவியல் கொள்கைக் குழு கூட்டக் குறிப்பு வெளியீடு
+[publish] செயற்கை நுண்ணறிவு காலத்தில் எழுத்தின் பொறுப்பு முக்கியம் என குடியரசுத் தலைவர்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci9tVVpdd2mvyCmetkReQ'}
-[image] களஞ்சியம் (4 சொல்): அதிமுக பொதுக்குழு முடிவுகள் வழக்கு
-[publish] அதிமுக பொதுக்குழு முடிவுகள் வழக்கு தீர்ப்புக்கு உட்பட்டவை என உயர்நீதிமன்ற உத்தரவு
+[திருத்தம்] அதிகாரி மரணம்: சிபி-சிஐடி விசாரணை வேண்டு → அதிகாரி மரணம்: சிபி-சிஐடி விசாரணை வேண்டு
+[hold] அதிகாரி மரணம்: சிபி-சிஐடி விசாரணை வேண்டும் - நயினார் நாகேந்திரன் கோரிக்கை
+[திருத்தம்] புதுச்சேரி பல்மருத்துவக் கல்லூரி சைபர் ம → புதுச்சேரி பல்மருத்துவக் கல்லூரி சைபர் ம
+[image] களஞ்சியம் (2 சொல்): புதுச்சேரி பல்மருத்துவக் கல்லூரி ச
+[publish] புதுச்சேரி பல்மருத்துவக் கல்லூரி சைபர் மோசடி வழக்கில் மூவர் கைது; ₹8.84 கோடி இழப்பு
+[skip] ஒரு தலைப்பு மட்டுமே தரப்பட்டுள்ளது, முழு செய்தி உள்ளடக்கம் இ
+[skip] வெளிநாட்டுத் தகவல் — கூட்டிணையக் கவசப் படைப்பிரிவு நடவடிக்கை
+[skip] கியூபா அரசு மற்றும் அமெரிக்க அரசின் பொருளாதாரக் கொள்கைச் செய
+[image] களஞ்சியம் (3 சொல்): எரிபொருள் விலையேற்றம், இந்திய கடன்
+[publish] எரிபொருள் விலையேற்றம், இந்திய கடன்பத்திரச் சந்தையில் நிலைகுலைவு
+[skip] வெளிநாட்டுக் செய்திச் சம்பவம். லெபனான் மற்றும் ஐக்கிய நாடுகள
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiA9eH8PTSYp4NQX2PonG'}
+[skip] அமெரிக்க உள்நாட்டு விவசாயக் கொள்கை — தமிழ்நாட்டு/இந்திய வாசக
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[image] களஞ்சியம் (2 சொல்): தமிழகத்தை வறட்சி மாநிலமாக அறிவிக்க
-[publish] தமிழகத்தை வறட்சி மாநிலமாக அறிவிக்க காங்கிரஸ் கோரிக்கை
-[image] களஞ்சியம் (2 சொல்): ரூ.10 லட்சத்துக்கு மேல் இணையவழி ஒப
-[publish] ரூ.10 லட்சத்துக்கு மேல் இணையவழி ஒப்பந்தப்புள்ளி கட்டாயம்
-[skip] மூலம் ஒரு தலைப்பு வரி மட்டுமே கொண்டுள்ளது; வழக்கின் பின்னணி,
-[தரம்] தமிழ் அல்லாத எழுத்து: য়া → ஒரு திருத்தம்
-[publish] இலங்கை ஜனாதிபதி குடியரசு தினத்திற்கு இந்தியா வருகிறார்
-[skip] வெளிநாட்டுத் தகவல் — இஸ்রேல்-பாலஸ்தீன்갈등 தமிழ்நாட்டு வாசகரின
-[skip] லெபனான்-ஐஸ்ரேல் பிரச்சினை தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட
-[skip] செர்பியாவிலான ஆயுதக் கூடம் வெடிப்பு — செர்பியா உள்ளூர் நிகழ்
-[skip] வெளிநாட்டுத் தகவல் — இஸ்ரேல்-பலஸ்தீன் மோதல் தமிழ்நாட்டு/இந்த
-[திருத்தம்] மூன்று மாவட்டங்களில் குழந்தைகள் நல குழு  → மூன்று மாவட்டங்களில் குழந்தைகள் நல குழु 
-[தரம்] தமிழ் அல்லாத எழுத்து: ु → ஒரு திருத்தம்
-[publish] மூன்று மாவட்டங்களில் குழந்தைகள் நல குழு பணியிடங்களுக்கு விண்ணப்பம் வரவேற்பு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci9txbgcAvj7Cuez2Vfoy'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Ci9u1ykjWkNn4JTMg9RjL'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiA9kK2A98UYBkpoVXV1A'}
+[image] களஞ்சியம் (3 சொல்): சென்செக்ஸ் எழுநூறு புள்ளிகள் சரிவு
+[publish] சென்செக்ஸ் எழுநூறு புள்ளிகள் சரிவு, நிஃப்டி இருநூற்று ஐம்பது புள்ளிகள் வீழ்ச்சி
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] மூலத்தில் தலைப்பு மட்டுமே கொடுக்கப்பட்டுள்ளது, செய்தியை உருவ
-[திருத்தம்] எம்எல்ஏ மாரிமுத்துவின் அரசு கார் அரசாணைய → எம்எல்ஏ மாரிமுத்துவின் அரசு கார் அரசாணைய
-[image] களஞ்சியம் (2 சொல்): எம்எல்ஏ மாரிமுத்துவின் அரசு கார் அ
-[publish] எம்எல்ஏ மாரிமுத்துவின் அரசு கார் அரசாணையில் சிபிஐ பெயரளிப்பு சர்ச்சை
-[comic] கதை: நந்தினியின் புதிய சூழ்ச்சி
-[comic] பலகை 1 தயார்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.95) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.95) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-19.png · நாள் 101
-[rasi] ராசிபலன் தயார்
-[market] தங்கம் 22K ₹11181 · சென்செக்ஸ் 83912
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, முழு உள்ளடக்கம் இல்லை; செய
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiA9zuzyoDnUjhNV9w5M3'}
+[திருத்தம்] மத்திய அரசின் ஆளும் மொழியாக தமிழ் உயர்த் → மத்திய அரசின் ஆளும் மொழியாக தமிழ் உயர்த்
+[publish] மத்திய அரசின் ஆளும் மொழியாக தமிழ் உயர்த்தப்பட வேண்டும்: ஜி.கே.வாசன்
+[திருத்தம்] இந்துக்கள் உரிமைக்காக தினசரி போராட்டம்:  → ஹிந்துக்கள் உரிமைக்காக தினமும் அறப் போரா
+[publish] ஹிந்துக்கள் உரிமைக்காக தினமும் அறப் போராட்டம்: நயினார் நாகேந்திரன்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiAABboQRRTzRMToKLdMk'}
+[brief] காலை brief தயார்
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: இலங்கை ஜனாதிபதி வருகை: இராஜதந்திரமா, தமிழர் நலனா?
+[market] தங்கம் 22K ₹11196 · சென்செக்ஸ் 83912
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 0 · எழுதியவை 10
+[push] 1 அறிவிப்புகள்
+[done] feed 300 · pending 1 · எழுதியவை 9
