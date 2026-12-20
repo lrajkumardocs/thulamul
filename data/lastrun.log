@@ -1,23 +1,23 @@
-[fetch] RBI: 0 புதியவை
-[fetch] ET Markets: 16 புதியவை
+[fetch] RBI: 9 புதியவை
+[fetch] ET Markets: 9 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 17 புதியவை
+[fetch] The Hindu TN: 21 புதியவை
 [fetch] Dinamani TN: 30 புதியவை
 [fetch] BBC Tamil: 10 புதியவை
 [fetch] BBC World: 9 புதியவை
-[fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 18 புதியவை
+[fetch] Al Jazeera: 20 புதியவை
+[fetch] ESPNcricinfo: 19 புதியவை
 [fetch] The Hindu Sport: 25 புதியவை
-[fetch] The Hindu Cinema: 3 புதியவை
+[fetch] The Hindu Cinema: 0 புதியவை
 [fetch] Cinema Express: 30 புதியவை
-[fetch] The Hindu Tech: 18 புதியவை
+[fetch] The Hindu Tech: 17 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 0 புதியவை
 [fetch] The Hindu Health: 7 புதியவை
 [fetch] The Hindu Agriculture: 1 புதியவை
-[fetch] FreeJobAlert: 7 புதியவை
-[fetch] Sarkari Result: 10 புதியவை
+[fetch] FreeJobAlert: 5 புதியவை
+[fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
@@ -28,23 +28,23 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] Bar and Bench: 1 புதியவை
+[fetch] The Hindu Legal: 28 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] The Hindu National: 28 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
-[fetch] Indian Express India: 29 புதியவை
+[fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
 [fetch] Dinamani India: 28 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
-[fetch] Indian Express Cinema: 3 புதியவை
+[fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
 [fetch] Sportstar: 30 புதியவை
@@ -56,64 +56,37 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fbe977a3850>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 30 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fdc1bd6fed0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 28 புதியவை
 [fetch] Dinamani Govt: 30 புதியவை
-[fetch] Times Govt Schemes: 10 புதியவை
+[fetch] Times Govt Schemes: 13 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 27 புதியவை
+[fetch] TN Police News: 26 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 653 → நிகழ்வுகள் 596
-[triage] 596 → 55 | காலி: crime:4, world:2, jobs:2, health:2, cinema:2
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: சொராபுதீன் என்கவுன்டர் வழக்கு: தீர
-[tts-edge] bea59d22a31c: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[hold] சொராபுதீன் என்கவுன்டர் வழக்கு: தீர்ப்பை ஒத்திவைத்த உச்ச நீதிமன்றம்
-[திருத்தம்] உக்ரைனின் ஜாபோரிஷியாவில் ரஷியத் தாக்குதல → உக்ரைனின் சாპோரிஷியாவில் ரஷியத் தாக்குதல
-[தரம்] தமிழ் அல்லாத எழுத்து: პ → ஒரு திருத்தம்
-[tts-edge] 42911cac4fd0: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] உக்ரைனின் சாபோரிஷியாவில் ரஷியத் தாக்குதலில் நான்கு பேர் பலி
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] மூலத்தில் போதுமான விவரங்கள் இல்லை - குறிப்பிட்ட எண்கள், தேதி
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiD6oKGHmExKtgt5Z2qZN'}
-[skip] அமெரிக்காவின் உள்நாட்டு குடியேற்றக் கொள்கை தொடர்பான செய்தி; 
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiD6roy2eovevXvZL1ref'}
-[skip] இது ஒரு பகுப்பாய்வுக் கட்டுரை, குறிப்பிட்ட நிகழ்வு அல்ல. உண்
-[திருத்தம்] இந்தியா பாகிஸ்தான் எல்லைச் சம்பவம், இருத → இந்தியா-பாகிஸ்தான் எல்லைச் சம்பவம்: இருத
-[hold] இந்தியா-பாகிஸ்தான் எல்லைச் சம்பவம்: இருதரப்பு தூதர்களை அழைப்பு
-[skip] இது அமெரிக்காவின் உள்ளூர் வானிலை எச்சரிக்கை செய்தி; தமிழ்நாட
-[skip] மூலத்தில் தலைப்பு மற்றும் ஒரு வரி சுருக்கம் மட்டுமே உள்ளது; 
-[திருத்தம்] ஜித்தா எரிவாயு நிலையத்தில் ஹூதி ட்ரோன் த → ஜெட்டாவில் உள்ள எரிவாயு நிலையத்தில் ஹூதி
-[publish] ஜெட்டாவில் உள்ள எரிவாயு நிலையத்தில் ஹூதி ட்ரோன் தாக்குதல் என சவுதி கூட்டணி தகவல்
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: ஆஸ்திரேலியா உள்துறை அமைச்சகத்தில் 
-[publish] ஆஸ்திரேலியா உள்துறை அமைச்சகத்தில் இணையத் தாக்குதல்
-[skip] தமிழ்நாட்டு உள்நாட்டு அரசியல் — தலைப்பு மற்றும் உள்ளடக்கம் த
-[skip] வெளிநாட்டுத் தரப்பிலான குறிப்பிட்ட அரசியல் நடவடிக்கை — தமிழ்
-[skip] வெளிநாட்டுப் பிரச்சாரத்திற்கான PR ஆய்வு; தமிழ்நாட்டு/இந்திய 
-[skip] கேரளத்தில் நடந்த உள்ளூர் குற்றச் சம்பவம்; தமிழ்நாட்டுக்கு நே
-[skip] மாலத்தீவ்-சாகோஸ் தீவு தகராறு பிரிட்டிஷ் ஆட்சியின் வரலாற்றுக்
-[skip] ইরানের உள்নாட்டு ஆற்றல் ந위திமை தமிழ்நாட்டு/இந்திய வாசகரின் அ
-[skip] வெளிநாட்டுத் தொடர்பான ক্রিকெட்; தமிழ்நாடு/இந்தியா/உலகব் பொது
-[skip] மதுரா கன்ட் மற்றும் நாளந்தா பள்ளிகளில் உள்ள வேலைவாய்ப்புகள் 
-[skip] இது ஒரு பாட்காஸ்ட் அத்தியாயத்தின் பொதுவான சுருக்கம்; குறிப்ப
-[skip] தெலங்கானா மாநில உள்ளூர் அரசுத் திட்டச் செய்தி - தமிழ்நாட்டுட
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Highway roads on Chennai’s outskirts need lighti
-[skip] வெளிநாட்டுத் திரையுலக வசூல் செய்தி — தமிழ்நாடு/இந்தியா/தமிழ்
-[skip] வெளிநாட்டுத் தொடர் (ஆஸ்திரேலிய உள்நாட்டு டோமেஸ்டிக் ஹாக்கி அ
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Temple funds cannot be used to pay salaries, pen
-[skip] மகாராஷ்டிர மாநிலத்தின் அம்பாஜோகை உபவிভাग அலுவலகத்தின் உள்ளூர
-[skip] பொது சுகாதார தகவல் — தமிழ்நாட்டு வாசகரைக் குறিப்பாக பாதிக்கு
-[திருத்தம்] ப്രാസിലியൻ চলচ্ചित്র 'ഗുഗു വേൾഡ്' 31-ാം  → பிரேசிலியப் படம் 'குகுவின் உலகம்' 31-ஆம்
-[தரம்] தமிழ் அல்லாத எழுத்து: এംഅഇഈകഗങ → ஒரு திருத்தம்
-[publish] பிரேசிலியப் படம் 'குகுவின் உலகம்' 31-ஆம் ஐஎஃப்எஃப்கேவில் சிறந்த படம்
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Senior citizen assaulted and robbed in her house
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: ‘Security guards should be deployed at Thiruneer
-[filler] tech கட்டுரை
+[run] புதியவை 604 → நிகழ்வுகள் 568
+[triage] 568 → 48 | காலி: crime:4, jobs:2, health:2, assembly:2, india:1
+[திருத்தம்] காசாவில் இஸ்ரேலிய தாக்குதலில் நான்கு பேர → காசாவில் இஸ்ரேலிய தாக்குதலில் நான்கு பேர
+[tts-edge] 35e154b11af9: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] காசாவில் இஸ்ரேலிய தாக்குதலில் நான்கு பேர் பலி; ஐசன்கோட் நெதன்யாகுவின் கொள்கைகளைத் தொடர்ந்து பின்பற்றுவார்
+[tts-edge] ec5eaab00a11: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] காஸாவில் கடும் குளிரால் நான்காவது குழந்தை உயிரிழப்பு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiDRmz73quDGQe7YjwUxY'}
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Margazhi Music Season 2026: Your annual guide to
+[skip] மகாராஷ்டிர மாநிலத்தின் உள்ளூர் வேலை அறிவிப்பு — தமிழ்நாட்டுக
+[skip] வெளிநாட்டு ஆய்வு அறிக்கை — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக
+[skip] நேர்காணல் மட்டுமே; படத்தின் வெளியீடு, தொடக்கம், வசூல், பாடல்
+[skip] வெளிநாட்டுத் தொடர் (ইংল্যান্ড vs தென்னாப்ரிக்கா) தமிழ்நாட்டு
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Vandalur Zoo invites applications for Zoo Ambass
+[skip] ஒடிசா மாநிலத்தின் பல்கலைக்கழக அலுவலக வேலை — தமிழ்நாட்டுக்கு 
+[skip] வெளிநாட்டுப் பொதுவான গবேषணை — தமிழ்நாட்டு/இந்திய வாசகரைப் பா
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Royal Bengal tigress Nethra dies at Vandalur Zoo
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Man arrested for supplying methamphetamine in Ko
+[filler] crime கட்டுரை
 [image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11206 · சென்செக்ஸ் 83654
+[market] தங்கம் 22K ₹11204 · சென்செக்ஸ் 83654
 [weather] புதுப்பிக்கப்பட்டது
-[done] feed 300 · pending 2 · எழுதியவை 6
+[done] feed 300 · pending 2 · எழுதியவை 2
