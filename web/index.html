@@ -441,6 +441,7 @@ body{max-width:none;background:var(--paper)}
   .nask-btns button{flex:1;font-family:inherit;font-size:15px;padding:12px 0;border-radius:10px;border:1px solid var(--rule);cursor:pointer}
   .nask-btns .no{background:var(--paper2);color:var(--ink2)}
   .nask-btns .yes{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
+  .nerr{margin-top:12px;font-size:13px;line-height:1.65;color:#B3261E;word-break:break-word}
 </style>
 </head>
 <body>
@@ -502,6 +503,7 @@ body{max-width:none;background:var(--paper)}
       <button class="no" id="nask-no">இப்போது வேண்டாம்</button>
       <button class="yes" id="nask-yes">ஆம், வேண்டும்</button>
     </div>
+    <div id="nask-err" class="nerr" hidden></div>
   </div>
 </div>
 
@@ -1634,15 +1636,25 @@ Promise.all([
     no.onclick=done;
     yes.onclick=async()=>{
       yes.disabled=true; yes.textContent='இயக்குகிறோம்…';
+      const em=document.getElementById('nask-err');
+      if(em){ em.textContent=''; em.hidden=true; }
       try{
-        await ensurePush();
+        if(!('Notification' in window)) throw new Error('இந்த உலாவியில் அறிவிப்பு வசதி இல்லை');
+        const perm=await Notification.requestPermission();
+        if(perm!=='granted') throw new Error('அனுமதி தரப்படவில்லை (நிலை: '+perm+'). உலாவி அமைப்பில் இந்தத் தளத்துக்கு Notifications → Allow ஆக்குங்கள்.');
+        const t=await ensurePush();
+        if(!t) throw new Error('push token கிடைக்கவில்லை');
         localStorage.setItem('bell_front','1');
         await saveTopics();
       }catch(e){
-        yes.textContent='இயக்க முடியவில்லை';
-        setTimeout(done,1600); return;
+        const txt=(e&&(e.message||e.code))||String(e);
+        if(em){ em.textContent='பிழை: '+txt; em.hidden=false; }
+        yes.disabled=false; yes.textContent='மீண்டும் முயல்';
+        return;
       }
-      done();
+      if(em){ em.style.color='var(--ok,#2E7D32)'; em.textContent='அறிவிப்பு இயக்கப்பட்டது ✓'; em.hidden=false; }
+      yes.textContent='முடிந்தது ✓';
+      setTimeout(done,1400);
     };
   }
   function maybeAsk(){
