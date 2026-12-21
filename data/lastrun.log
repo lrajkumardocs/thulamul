@@ -1,22 +1,22 @@
 [fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 23 புதியவை
+[fetch] ET Markets: 20 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 25 புதியவை
+[fetch] The Hindu TN: 28 புதியவை
 [fetch] Dinamani TN: 30 புதியவை
 [fetch] BBC Tamil: 11 புதியவை
-[fetch] BBC World: 26 புதியவை
+[fetch] BBC World: 29 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 24 புதியவை
+[fetch] ESPNcricinfo: 22 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 5 புதியவை
-[fetch] Cinema Express: 24 புதியவை
+[fetch] The Hindu Cinema: 2 புதியவை
+[fetch] Cinema Express: 23 புதியவை
 [fetch] The Hindu Tech: 17 புதியவை
-[fetch] Wired: 29 புதியவை
+[fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 5 புதியவை
-[fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 30 புதியவை
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 4 புதியவை
+[fetch] The Hindu Agriculture: 1 புதியவை
+[fetch] FreeJobAlert: 21 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -28,7 +28,7 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 6 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
 [fetch] The Hindu Legal: 30 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
@@ -41,7 +41,7 @@
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 28 புதியவை
+[fetch] Dinamani India: 29 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
@@ -56,7 +56,7 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fdbdd71a910>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fade8c83490>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 30 புதியவை
 [fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
@@ -65,50 +65,62 @@
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 28 புதியவை
+[fetch] TN Police News: 29 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 696 → நிகழ்வுகள் 631
-[triage] 631 → 58 | காலி: india:3, crime:3, cinema:3, sports:3, economy:2
-[skip] வெளிநாட்டுத் தொடர் — தமிழ்நாட்டு/இந்திய திரையுலக செய்தி அல்ல
-[skip] வெளிநாட்டுக் கிரிக்கெட் — இலங்கை அணியின் உள்நாட்டு தயாரிப்பு
-[skip] கேரளா வன ஆராய்ச்சி நிறுவனம் மற்றும் ஐஐடி பிலாய் (சத்தீஸ்கர்)
-[திருத்தம்] கன்னியாகுமரி, சியுடிஎன்னில் வேலைவாய்ப்பு → கன்னியாகுமரி, சியுடிএன்னில் வேலைவாய்ப்பு
-[தரம்] தமிழ் அல்லாத எழுத்து: এ → ஒரு திருத்தம்
-[tts-edge] e1d530c02b93: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] கன்னியாகுமரி, சியுடிஎன்னில் வேலைவாய்ப்பு அறிவிப்புகள் வெளியீடு
-[skip] குஜராத் மாநில பாஜக கட்சிப் பொறுப்பாளர் நியமனம் - தமிழ்நாட்டு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiFBpQkZMj1wbtqbcrUs4'}
-[தரம்] தமிழ் அல்லாத எழுத்து: थाএতবযিে → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): குருகிராம் குடியிருப்பில் தீ விபத்
-[tts-edge] b1bee63f96ae: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] குருகிராம் குடியிருப்பில் தீ விபத்து, பதினாறாம் மாடியிலிருந்து குதித்த பெண் உயிரிழப்பு
-[skip] கேரள மாநிலத்தின் உள்ளூர் மதுக்கொள்கை முடிவு, தமிழ்நாட்டுடன் 
-[skip] Gujarat அரசு/கட்சிச் செய்தி — தமிழ்நாட்டுக்கு நேரடித் தொடர்ப
-[திருத்தம்] மதுரைக் கிறிஸ்தவ கல்லூரியில் உலக ஒன் ஹெல → மதராஸ் கிறிஸ்தவ கல்லூரியில் உலக ஒன் ஹெல்
-[publish] மதராஸ் கிறிஸ்தவ கல்லூரியில் உலக ஒன் ஹெல்த் மாநாடு
-[skip] இது மகாராஷ்டிரா, புனே நீதிமன்றத்தில் நடக்கும் உள்ளூர் வழக்கு
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: First responder bike ambulances handle over 2.50
-[skip] Marathi cinema, not Tamil. While Hombale Films is a known pr
-[skip] IPL 2027 என்பது எதிர்கால அறிவிப்பு; நடப்பு நிகழ்வு அல்ல. தமி
-[skip] ஹரியாணாவின் குருகிராமில் நடந்த உள்ளூர் விபத்து — தமிழ்நாட்டு
-[skip] வெளிநாட்டு ஊடக வெளியீடு; தமிழ்நாட்டு/இந்திய வாசகருக்கான குறி
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Madras Christian College hosts Global One Health
-[skip] கன്నড திரைப்படம் — தமிழ்நாட்டு வாசகரின் முக்கிய ஆர்வத்திற்கு
-[skip] வெளிநாட்டு உள்நாட்டு லீக் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதி
-[image] களஞ்சியம் (2 சொல்): இந்த வாரம் ஆறு ஐபிஓக்கள் மூலம் 4,0
-[publish] இந்த வாரம் ஆறு ஐபிஓக்கள் மூலம் 4,089 கோடி ரூபாய் திரட்ட திட்டம்
-[திருத்தம்] அமெரிக்க டாலருக்கு எதிராக ரூபாய் மதிப்பு → அமெரிக்க டாலருக்கு எதிராக ரூபாய் 4 பைசு 
-[நகல்] ஏற்கனவே வெளியானது: அமெரிக்க டாலருக்கு எதிராக ரூபாய் 14 பைசா உயர்வு 92.24 ஆக பதி
-[filler] sports கட்டுரை
-[jobs] தொகுப்பு 5
-[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
-[image] 2 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11116 · சென்செக்ஸ் 83166
+[run] புதியவை 682 → நிகழ்வுகள் 623
+[triage] 623 → 77 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] வெளிநாட்டுச் சட்டப் பகுப்பாய்வு — தமிழ்நாட்டு வாசகரின் அன்றா
+[skip] வெளிநாட்டுத் திரையுலகம் — பிரேம் நாத் பிரபல ஹிந்தி/உर्दू சின
+[skip] ஆஸ்திரேலிய உள்நாட்டு சோதனை நிகழ்வு — தமிழ்நாட்டு/இந்திய வாசக
+[திருத்தம்] மேகதாது திட்ட பரிந்துரையை திரும்பப் பெற  → மேகதாது திட்டப் பரிந்துரையை திரும்பப் பெ
+[tts-edge] 8f799a8852b4: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] மேகதாது திட்டப் பரிந்துரையை திரும்பப் பெற விஜய் பிரதமருக்குக் கடிதம்
+[திருத்தம்] மேகதாது திட்டம் குறித்து அனைத்துக் கட்சி → மேகதாது குறித்து அனைத்துக் கட்சிக் கூட்ட
+[image] களஞ்சியம் (2 சொல்): மேகதாது குறித்து அனைத்துக் கட்சிக்
+[tts-edge] 5a84d8c34696: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] மேகதாது குறித்து அனைத்துக் கட்சிக் கூட்டம் டிசம்பர் 28 அன்று
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] Mekedatu dam: Tamil Nadu will not permit → மேகதாது அணை: தமிழ்நாடு அனுமதி தரமாட்டோம்
+[image] களஞ்சியம் (2 சொல்): மேகதாது அணை: தமிழ்நாடு அனுமதி தரமா
+[publish] மேகதாது அணை: தமிழ்நாடு அனுமதி தரமாட்டோம்; வேளாண் அமைச்சர் குரல்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiFjp2PdS1L5TGEzWn9G2'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiFjsN5st3yzDrx7pyjud'}
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரமான உரை இல்லை - எம்.எல
+[skip] மூலத்தில் தலைப்பு மட்டுமே கிடைத்துள்ளது; இடம், எப்போது கண்டு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiFjxrR6nP5Q5Huo1vmxY'}
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, போதிய விவரம் இல்லை; யார் க
+[skip] மூலத்தில் தலைப்பைத் தவிர போதிய விவரங்கள் இல்லை — கூட்டம் எப்
+[publish] மேக்கேதாடு ஆழ்துளைக் கிணறு விவகாரம், அனைத்துக் கட்சி கூட்டம் கோரிக்கை
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[தரம்] தமிழ் அல்லாத எழுத்து: ় → ஒரு திருத்தம்
+[publish] மலையடிப்பட்டியில் 3,000 ஆண்டு பழமையான எலும்புக்கூடு கண்டுபிடிப்பு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiFkGsa41hLMw2qDaQekP'}
+[publish] சட்டப் பேரவை உறுப்பினர் சம்பள உயர்வு குறித்து அண்ணாமலை விமர்சனம்
+[தரம்] தமிழ் அல்லாத எழுத்து: ु → ஒரு திருத்தம்
+[publish] கடலூர் மாவட்டத்தில் பயிர் சேத ஆய்வு நடத்திய அமைச்சர்கள் குழு
+[image] களஞ்சியம் (2 சொல்): நாங்குநேரி சிறப்புப் பொருளாதார மண்
+[publish] நாங்குநேரி சிறப்புப் பொருளாதார மண்டலத்தில் 1,534 ஏக்கர் நிலம் திரும்பப் பெறும் தமிழ்நாடு அரசு
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: தமிழகத்தில் விரைவு நடவடிக்கை காவல்
+[publish] தமிழகத்தில் விரைவு நடவடிக்கை காவல் படை அறிமுகம்
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: மேகதாது ஆழ்துளைக் கிணறு: இரு மாநில மோதல் மீண்டும் முனைப்பு
+[comic] கதை: ஓலை சக்கரவர்த்தியின் கையில்
+[comic] பலகை 1 தயார்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.86) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.96) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2 தயார்
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2026-12-22.png · நாள் 104
+[rasi] ராசிபலன் தயார்
+[market] தங்கம் 22K ₹11105 · சென்செக்ஸ் 83166
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] 0 அறிவிப்புகள்
-[image] 1 குறியீட்டுப் படங்கள் சேர்க்கப்பட்டன
-[done] feed 300 · pending 0 · எழுதியவை 4
+[done] feed 300 · pending 0 · எழுதியவை 9
