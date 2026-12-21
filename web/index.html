@@ -1340,8 +1340,8 @@ function loginHtml(){
      <label class="fl">மின்னஞ்சல் முகவரி<input id="em" type="email" inputmode="email" placeholder="yourname@gmail.com" autocomplete="email"></label>
      <button class="btn" id="send-link">உள்நுழைவு இணைப்பை அனுப்பு</button>
    </div>
-   <button class="lopt" id="lo-p"><i><svg viewBox="0 0 24 24" fill="none" stroke="#4A5160" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></i><span><b>தொலைபேசி எண்</b><small>SMS-ல் 6 இலக்க OTP வரும்</small></span></button>
-   <div class="lpane" id="pane-phone" hidden>
+   <button class="lopt" id="lo-p" hidden><i><svg viewBox="0 0 24 24" fill="none" stroke="#4A5160" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></i><span><b>தொலைபேசி எண்</b><small>SMS-ல் 6 இலக்க OTP வரும்</small></span></button>
+   <div class="lpane" id="pane-phone" hidden data-off="1">
      <label class="fl">தொலைபேசி எண்<input id="ph" type="tel" inputmode="numeric" maxlength="10" placeholder="9876543210" autocomplete="tel"></label>
      <button class="btn" id="send-otp">OTP அனுப்பு</button>
      <div id="otp-wrap" hidden>
