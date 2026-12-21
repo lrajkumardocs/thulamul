@@ -421,6 +421,20 @@ body{max-width:none;background:var(--paper)}
   .mh,.phead{position:relative !important}
   body{max-width:none !important;overflow:auto !important}
 }
+  /* உள்நுழைவு தாவல்கள் */
+  .lseg{display:flex;border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:14px 0 4px}
+  .lseg button{flex:1;font-family:inherit;font-size:14px;padding:10px 0;border:0;background:var(--paper2);color:var(--ink2);cursor:pointer}
+  .lseg button.on{background:var(--ink);color:var(--paper);font-weight:600}
+  /* அறிவிப்பு கேட்கும் பெட்டி */
+  .nask{position:fixed;inset:0;z-index:9000;background:rgba(10,14,20,.55);display:flex;align-items:flex-end;justify-content:center}
+  .nask[hidden]{display:none}
+  .nask-box{background:var(--paper2);color:var(--ink);width:100%;max-width:520px;border-radius:16px 16px 0 0;padding:22px 20px 26px;box-shadow:0 -8px 28px rgba(0,0,0,.25)}
+  .nask-box b{display:block;font-size:17px;line-height:1.5;margin-bottom:8px}
+  .nask-box p{font-size:14px;line-height:1.7;color:var(--ink2);margin:0 0 16px}
+  .nask-btns{display:flex;gap:10px}
+  .nask-btns button{flex:1;font-family:inherit;font-size:15px;padding:12px 0;border-radius:10px;border:1px solid var(--rule);cursor:pointer}
+  .nask-btns .no{background:var(--paper2);color:var(--ink2)}
+  .nask-btns .yes{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
 </style>
 </head>
 <body>
@@ -473,6 +487,17 @@ body{max-width:none;background:var(--paper)}
     <div class="imprint"><b>முத்தமிழ் கலைக்கூடம் வெளியீடு</b><br><span class="muted">© <span id="cy"></span> முத்தமிழ் கலைக்கூடம். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை. All rights reserved.</span><a id="ad-wa" hidden></a><a id="ad-mail" hidden></a></div>
   </div>
 </section>
+
+<div class="nask" id="notif-ask" hidden>
+  <div class="nask-box">
+    <b>இன்றைய இதழ் வந்ததும் அறிவிப்பு வேண்டுமா?</b>
+    <p>புதிய இதழ் தயாரானதும் ஒரு அறிவிப்பு வரும். “மேலும்” பக்கத்தில் எப்போது வேண்டுமானாலும் நிறுத்தலாம்.</p>
+    <div class="nask-btns">
+      <button class="no" id="nask-no">இப்போது வேண்டாம்</button>
+      <button class="yes" id="nask-yes">ஆம், வேண்டும்</button>
+    </div>
+  </div>
+</div>
 
 <nav class="nav" id="nav">
   <a href="#home" data-n="home"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 10h16M9 10v9"/></svg>முதல் பக்கம்</a>
@@ -1300,8 +1325,20 @@ function loginHtml(){
   return `<div style="padding-top:16px">
    <h1 style="font-size:22px">மனு உதவி</h1>
    <div class="mp" style="margin-top:8px">உங்களுடைய எந்தப் பிரச்சனையாக இருந்தாலும், அதைச் சம்பந்தப்பட்ட துறைக்கு எடுத்துச் செல்வதுதான் இந்தப் பக்கத்தின் நோக்கம்.</div>
-   <label class="fl">மின்னஞ்சல் முகவரி<input id="em" type="email" inputmode="email" placeholder="yourname@gmail.com" autocomplete="email"></label>
-   <button class="btn" id="send-link">உள்நுழைவு இணைப்பை அனுப்பு</button>
+   <div class="lseg"><button id="lm-e" class="on">மின்னஞ்சல்</button><button id="lm-p">தொலைபேசி</button></div>
+   <div id="pane-email">
+     <label class="fl">மின்னஞ்சல் முகவரி<input id="em" type="email" inputmode="email" placeholder="yourname@gmail.com" autocomplete="email"></label>
+     <button class="btn" id="send-link">உள்நுழைவு இணைப்பை அனுப்பு</button>
+   </div>
+   <div id="pane-phone" hidden>
+     <label class="fl">தொலைபேசி எண்<input id="ph" type="tel" inputmode="numeric" maxlength="10" placeholder="9876543210" autocomplete="tel"></label>
+     <button class="btn" id="send-otp">OTP அனுப்பு</button>
+     <div id="otp-wrap" hidden>
+       <label class="fl">OTP (6 இலக்கம்)<input id="otp" type="tel" inputmode="numeric" maxlength="6" autocomplete="one-time-code"></label>
+       <button class="btn" id="verify-otp">சரிபார்த்து உள்நுழை</button>
+     </div>
+     <div id="rcap"></div>
+   </div>
    <div class="small" id="auth-msg" style="margin-top:10px;line-height:1.7"></div>
    <details class="med" style="margin-top:18px"><summary>நிபந்தனைகள்</summary>
      <div class="note" style="margin-top:8px"><b>எதற்கு:</b> உள்ளாட்சி · குடிநீர் · மின்சாரம் · ரேஷன் · பட்டா · ஆக்கிரமிப்பு · போக்குவரத்து · RTO · கல்வி · மருத்துவம் · அரசுத் திட்டம் · காவல் துறை · நுகர்வோர் · வங்கி · தொழிலாளர் · மாசு · விவசாயம் · ஓய்வூதியம் · மகளிர்/குழந்தை · RTI — 24 வகை.</div>
@@ -1312,9 +1349,14 @@ function loginHtml(){
    <div style="height:40px"></div></div>`;
 }
 function wireLogin(){
-  const b=$('#send-link'); if(!b) return;
   const msg=$('#auth-msg');
-  b.addEventListener('click',async()=>{
+  const pe=$('#pane-email'), pp=$('#pane-phone'), be=$('#lm-e'), bp=$('#lm-p');
+  if(be&&bp){
+    be.onclick=()=>{be.classList.add('on');bp.classList.remove('on');pe.hidden=false;pp.hidden=true;if(msg)msg.textContent='';};
+    bp.onclick=()=>{bp.classList.add('on');be.classList.remove('on');pp.hidden=false;pe.hidden=true;if(msg)msg.textContent='';};
+  }
+  const b=$('#send-link');
+  if(b) b.addEventListener('click',async()=>{
     const em=($('#em').value||'').trim().toLowerCase();
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(em)){ msg.textContent='சரியான மின்னஞ்சல் முகவரி கொடுங்கள்.'; return; }
     b.disabled=true; msg.textContent='இணைப்பை அனுப்புகிறோம்…';
@@ -1324,6 +1366,36 @@ function wireLogin(){
       msg.innerHTML=`<b>${esc(em)}</b> முகவரிக்கு உள்நுழைவு இணைப்பு அனுப்பப்பட்டது.<br>அந்த மின்னஞ்சலைத் திறந்து இணைப்பைத் தொடுங்கள் — இதே பக்கம் திரும்பி, தானாக உள்நுழையும்.<br><span class="muted">வரவில்லையா? Promotions / Spam folder-ஐயும் பாருங்கள்.</span>`;
       b.disabled=false; b.textContent='மீண்டும் அனுப்பு';
     }catch(e){ msg.textContent='பிழை: '+((e&&e.message)||e); b.disabled=false; }
+  });
+  const so=$('#send-otp');
+  if(so) so.addEventListener('click',async()=>{
+    const raw=($('#ph').value||'').replace(/\D/g,'');
+    if(raw.length!==10){ msg.textContent='10 இலக்க தொலைபேசி எண் கொடுங்கள்.'; return; }
+    so.disabled=true; msg.textContent='OTP அனுப்புகிறோம்…';
+    try{
+      if(!window._rv){
+        window._rv=new FB.RecaptchaVerifier(FB.auth,'rcap',{size:'invisible'});
+        await window._rv.render();
+      }
+      confirmationResult=await FB.signInWithPhoneNumber(FB.auth,'+91'+raw,window._rv);
+      const w=$('#otp-wrap'); if(w) w.hidden=false;
+      msg.innerHTML=`<b>+91 ${esc(raw)}</b> எண்ணுக்கு OTP அனுப்பப்பட்டது. கீழே இடுங்கள்.`;
+      so.textContent='மீண்டும் அனுப்பு'; so.disabled=false;
+      const oi=$('#otp'); if(oi) oi.focus();
+    }catch(e){
+      msg.textContent='OTP அனுப்ப முடியவில்லை: '+((e&&e.message)||e);
+      so.disabled=false;
+      if(window._rv){ try{window._rv.clear();}catch(_){} window._rv=null; }
+    }
+  });
+  const vo=$('#verify-otp');
+  if(vo) vo.addEventListener('click',async()=>{
+    const code=($('#otp').value||'').replace(/\D/g,'');
+    if(code.length!==6){ msg.textContent='6 இலக்க OTP கொடுங்கள்.'; return; }
+    if(!confirmationResult){ msg.textContent='முதலில் OTP அனுப்புங்கள்.'; return; }
+    vo.disabled=true; msg.textContent='சரிபார்க்கிறோம்…';
+    try{ await confirmationResult.confirm(code); }
+    catch(e){ msg.textContent='OTP தவறு அல்லது காலாவதியானது. மீண்டும் முயலுங்கள்.'; vo.disabled=false; }
   });
 }
 async function completeEmailSignIn(){
@@ -1521,6 +1593,43 @@ Promise.all([
   try{renderHome();}catch(err){console.error('renderHome',err);const p=$('#paper');if(p)p.innerHTML='<div class="page"><div class="empty">ஏற்றுவதில் சிக்கல்: '+esc(err.message)+'</div></div>';}
   try{route(location.hash||'#home');}catch(err){console.error('route',err);}
   try{localWeather();}catch(err){}});
+
+// ===== அறிவிப்பு: முதல் முறை ஒரு முறை மட்டும் கேட்பது =====
+(function(){
+  const KEY='notif_asked';
+  function anyBellOn(){ try{ return PAGES.some(k=>localStorage.getItem('bell_'+k)==='1'); }catch(_){ return false; } }
+  function show(){
+    const box=document.getElementById('notif-ask'); if(!box) return;
+    const yes=document.getElementById('nask-yes'), no=document.getElementById('nask-no');
+    if(!yes||!no) return;
+    box.hidden=false;
+    const done=()=>{ try{localStorage.setItem(KEY,'1');}catch(_){ } box.hidden=true; };
+    no.onclick=done;
+    yes.onclick=async()=>{
+      yes.disabled=true; yes.textContent='இயக்குகிறோம்…';
+      try{
+        await ensurePush();
+        localStorage.setItem('bell_front','1');
+        await saveTopics();
+      }catch(e){
+        yes.textContent='இயக்க முடியவில்லை';
+        setTimeout(done,1600); return;
+      }
+      done();
+    };
+  }
+  function maybeAsk(){
+    try{
+      if(localStorage.getItem(KEY)==='1') return;
+      if(anyBellOn()){ localStorage.setItem(KEY,'1'); return; }
+      if(!('Notification' in window)) return;
+      if(Notification.permission==='denied'){ localStorage.setItem(KEY,'1'); return; }
+    }catch(_){ return; }
+    setTimeout(show,2500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',maybeAsk);
+  else maybeAsk();
+})();
 </script>
 </body>
 </html>
