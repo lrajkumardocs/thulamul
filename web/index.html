@@ -421,10 +421,16 @@ body{max-width:none;background:var(--paper)}
   .mh,.phead{position:relative !important}
   body{max-width:none !important;overflow:auto !important}
 }
-  /* உள்நுழைவு தாவல்கள் */
-  .lseg{display:flex;border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:14px 0 4px}
-  .lseg button{flex:1;font-family:inherit;font-size:14px;padding:10px 0;border:0;background:var(--paper2);color:var(--ink2);cursor:pointer}
-  .lseg button.on{background:var(--ink);color:var(--paper);font-weight:600}
+  /* உள்நுழைவு — மூன்று வழி */
+  .lopt{display:flex;align-items:center;gap:12px;width:100%;font-family:inherit;font-size:15.5px;text-align:left;
+    padding:15px 16px;margin:10px 0;border:1px solid var(--rule);border-radius:12px;background:var(--paper2);color:var(--ink);cursor:pointer}
+  .lopt:active{background:var(--brass2)}
+  .lopt.on{border-color:var(--ink);border-width:2px;padding:14px 15px}
+  .lopt i{width:24px;height:24px;flex:none;display:flex;align-items:center;justify-content:center;font-style:normal}
+  .lopt i svg{width:21px;height:21px;display:block}
+  .lopt b{font-weight:600}
+  .lopt small{display:block;font-size:12px;color:var(--ink3);font-weight:400;margin-top:2px}
+  .lpane{padding:2px 2px 6px}
   /* அறிவிப்பு கேட்கும் பெட்டி */
   .nask{position:fixed;inset:0;z-index:9000;background:rgba(10,14,20,.55);display:flex;align-items:flex-end;justify-content:center}
   .nask[hidden]{display:none}
@@ -509,11 +515,11 @@ body{max-width:none;background:var(--paper)}
 
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
-import { getAuth, RecaptchaVerifier, signInWithPhoneNumber, onAuthStateChanged, signOut, sendSignInLinkToEmail, isSignInWithEmailLink, signInWithEmailLink } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
+import { getAuth, RecaptchaVerifier, signInWithPhoneNumber, onAuthStateChanged, signOut, sendSignInLinkToEmail, isSignInWithEmailLink, signInWithEmailLink, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-auth.js";
 import { getFirestore, collection, addDoc, query, where, orderBy, getDocs, doc, updateDoc, deleteDoc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-firestore.js";
 import { getMessaging, getToken, onMessage, isSupported } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-messaging.js";
 const fb = initializeApp({apiKey:"AIzaSyB3aUM0tQKByUaUg4jMGpHFDuVokkjFXg8",authDomain:"thulamul.firebaseapp.com",projectId:"thulamul",storageBucket:"thulamul.firebasestorage.app",messagingSenderId:"1075780759307",appId:"1:1075780759307:web:d10b25f39a1b54bc96fc0e"});
-window.FB = {app:fb, auth:getAuth(fb), db:getFirestore(fb), RecaptchaVerifier, signInWithPhoneNumber, onAuthStateChanged, signOut, sendSignInLinkToEmail, isSignInWithEmailLink, signInWithEmailLink, collection, addDoc, query, where, orderBy, getDocs, doc, updateDoc, deleteDoc, setDoc, serverTimestamp, getMessaging, getToken, onMessage, isSupported};
+window.FB = {app:fb, auth:getAuth(fb), db:getFirestore(fb), GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, RecaptchaVerifier, signInWithPhoneNumber, onAuthStateChanged, signOut, sendSignInLinkToEmail, isSignInWithEmailLink, signInWithEmailLink, collection, addDoc, query, where, orderBy, getDocs, doc, updateDoc, deleteDoc, setDoc, serverTimestamp, getMessaging, getToken, onMessage, isSupported};
 window.dispatchEvent(new Event('fb-ready'));
 </script>
 <script>
@@ -1303,6 +1309,7 @@ let DEPTS=null, cuser=null, cstep=1, cdata={}, confirmationResult=null, myPets=[
 fetch(BASE+'pipeline/departments.json?'+Math.floor(Date.now()/6e4)).then(r=>r.json()).then(d=>DEPTS=d).catch(()=>{});
 window.addEventListener('fb-ready',()=>{
   completeEmailSignIn();
+  try{ FB.getRedirectResult(FB.auth).catch(()=>{}); }catch(_){ }
   FB.onAuthStateChanged(FB.auth,u=>{cuser=u;const el=$('#c-user');
     if(el) el.innerHTML=u?`${esc(u.email||u.phoneNumber||'')} · <a href="#complaint" id="c-logout" class="brass">வெளியேறு</a>`:'';
     const lo=$('#c-logout'); if(lo) lo.onclick=async(ev)=>{ev.preventDefault();try{await FB.signOut(FB.auth);}catch(_){}
@@ -1325,12 +1332,14 @@ function loginHtml(){
   return `<div style="padding-top:16px">
    <h1 style="font-size:22px">மனு உதவி</h1>
    <div class="mp" style="margin-top:8px">உங்களுடைய எந்தப் பிரச்சனையாக இருந்தாலும், அதைச் சம்பந்தப்பட்ட துறைக்கு எடுத்துச் செல்வதுதான் இந்தப் பக்கத்தின் நோக்கம்.</div>
-   <div class="lseg"><button id="lm-e" class="on">மின்னஞ்சல்</button><button id="lm-p">தொலைபேசி</button></div>
-   <div id="pane-email">
+   <button class="lopt" id="lo-g"><i><svg viewBox="0 0 48 48"><path fill="#4285F4" d="M45.1 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.3 6.6v5.5h7c4.1-3.8 6.6-9.4 6.6-16.1z"/><path fill="#34A853" d="M24 46c5.8 0 10.7-1.9 14.3-5.2l-7-5.5c-1.9 1.3-4.4 2.1-7.3 2.1-5.6 0-10.4-3.8-12.1-8.9H4.7v5.6C8.3 41.4 15.6 46 24 46z"/><path fill="#FBBC05" d="M11.9 28.5c-.4-1.3-.7-2.7-.7-4.1s.2-2.8.7-4.1v-5.6H4.7C3.2 17.6 2.4 20.7 2.4 24s.8 6.4 2.3 9.3l7.2-4.8z"/><path fill="#EA4335" d="M24 10.5c3.2 0 6 1.1 8.2 3.2l6.2-6.2C34.7 4 29.8 2 24 2 15.6 2 8.3 6.6 4.7 14.7l7.2 5.6c1.7-5.1 6.5-8.8 12.1-8.8z"/></svg></i><span><b>Google கணக்கில் உள்நுழை</b><small>ஒரே தொடுதல் — OTP தேவையில்லை</small></span></button>
+   <button class="lopt" id="lo-e"><i><svg viewBox="0 0 24 24" fill="none" stroke="#4A5160" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></i><span><b>வேறு மின்னஞ்சல் முகவரி</b><small>உள்நுழைவு இணைப்பு அனுப்பப்படும்</small></span></button>
+   <div class="lpane" id="pane-email" hidden>
      <label class="fl">மின்னஞ்சல் முகவரி<input id="em" type="email" inputmode="email" placeholder="yourname@gmail.com" autocomplete="email"></label>
      <button class="btn" id="send-link">உள்நுழைவு இணைப்பை அனுப்பு</button>
    </div>
-   <div id="pane-phone" hidden>
+   <button class="lopt" id="lo-p"><i><svg viewBox="0 0 24 24" fill="none" stroke="#4A5160" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></i><span><b>தொலைபேசி எண்</b><small>SMS-ல் 6 இலக்க OTP வரும்</small></span></button>
+   <div class="lpane" id="pane-phone" hidden>
      <label class="fl">தொலைபேசி எண்<input id="ph" type="tel" inputmode="numeric" maxlength="10" placeholder="9876543210" autocomplete="tel"></label>
      <button class="btn" id="send-otp">OTP அனுப்பு</button>
      <div id="otp-wrap" hidden>
@@ -1350,11 +1359,29 @@ function loginHtml(){
 }
 function wireLogin(){
   const msg=$('#auth-msg');
-  const pe=$('#pane-email'), pp=$('#pane-phone'), be=$('#lm-e'), bp=$('#lm-p');
-  if(be&&bp){
-    be.onclick=()=>{be.classList.add('on');bp.classList.remove('on');pe.hidden=false;pp.hidden=true;if(msg)msg.textContent='';};
-    bp.onclick=()=>{bp.classList.add('on');be.classList.remove('on');pp.hidden=false;pe.hidden=true;if(msg)msg.textContent='';};
+  const pe=$('#pane-email'), pp=$('#pane-phone');
+  const oe=$('#lo-e'), op=$('#lo-p'), og=$('#lo-g');
+  function openPane(which){
+    if(msg) msg.textContent='';
+    if(pe) pe.hidden = which!=='e';
+    if(pp) pp.hidden = which!=='p';
+    if(oe) oe.classList.toggle('on', which==='e');
+    if(op) op.classList.toggle('on', which==='p');
+    setTimeout(()=>{ const f=which==='e'?$('#em'):(which==='p'?$('#ph'):null); if(f) f.focus(); },80);
   }
+  if(oe) oe.onclick=()=>openPane(pe&&pe.hidden?'e':'');
+  if(op) op.onclick=()=>openPane(pp&&pp.hidden?'p':'');
+  if(og) og.onclick=async()=>{
+    if(!window.FB||!FB.GoogleAuthProvider){ msg.textContent='சில நொடி கழித்து முயற்சிக்கவும்.'; return; }
+    og.disabled=true; if(msg) msg.textContent='Google கணக்கைத் திறக்கிறோம்…';
+    const prov=new FB.GoogleAuthProvider();
+    prov.setCustomParameters({prompt:'select_account'});
+    try{ await FB.signInWithPopup(FB.auth, prov); }
+    catch(e){
+      try{ await FB.signInWithRedirect(FB.auth, prov); }
+      catch(e2){ msg.textContent='Google உள்நுழைவு தோல்வி: '+((e2&&e2.message)||e2); og.disabled=false; }
+    }
+  };
   const b=$('#send-link');
   if(b) b.addEventListener('click',async()=>{
     const em=($('#em').value||'').trim().toLowerCase();
@@ -1603,7 +1630,7 @@ Promise.all([
     const yes=document.getElementById('nask-yes'), no=document.getElementById('nask-no');
     if(!yes||!no) return;
     box.hidden=false;
-    const done=()=>{ try{localStorage.setItem(KEY,'1');}catch(_){ } box.hidden=true; };
+    const done=()=>{ try{localStorage.setItem(KEY,String(Date.now()));}catch(_){ } box.hidden=true; };
     no.onclick=done;
     yes.onclick=async()=>{
       yes.disabled=true; yes.textContent='இயக்குகிறோம்…';
@@ -1620,10 +1647,11 @@ Promise.all([
   }
   function maybeAsk(){
     try{
-      if(localStorage.getItem(KEY)==='1') return;
-      if(anyBellOn()){ localStorage.setItem(KEY,'1'); return; }
+      if(anyBellOn()) return;
+      const last=parseInt(localStorage.getItem(KEY)||'0',10);
+      if(last && (Date.now()-last) < 7*24*3600*1000) return;
       if(!('Notification' in window)) return;
-      if(Notification.permission==='denied'){ localStorage.setItem(KEY,'1'); return; }
+      if(Notification.permission==='denied') return;
     }catch(_){ return; }
     setTimeout(show,2500);
   }
