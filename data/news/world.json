@@ -1,5 +1,133 @@
 [
  {
+  "headline": "செர்பியா வெடிவிபத்தில் உயிரிழப்பு எண்ணிக்கை இருபதாக உயர்வு",
+  "lines": [
+   "செர்பியாவில் ஏற்பட்ட வெடிவிபத்தில் உயிரிழந்தோர் எண்ணிக்கை இருபதாக உயர்ந்துள்ளது.",
+   "இந்த விபத்தில் பலர் படுகாயமடைந்ததாகவும் தெரிவிக்கப்படுகிறது.",
+   "நாசவேலை சாத்தியத்தை செர்பிய அதிகாரிகள் தள்ளுபடி செய்யவில்லை.",
+   "இந்த வெடிவிபத்துடன் தங்களுக்குத் தொடர்பில்லை என ரஷ்யா மறுத்துள்ளது.",
+   "இந்தக் குற்றச்சாட்டுகள் அடிப்படையற்றவை என க்ரெம்ளின் கூறியுள்ளது."
+  ],
+  "closing": "இந்த வெடிவிபத்தின் உண்மையான காரணம் குறித்த விசாரணை தொடர்கிறது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "BBC World",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "world",
+  "entities": [
+   "செர்பியா",
+   "ரஷ்யா",
+   "க்ரெம்ளின்"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "Serbia blast death toll rises to twenty, Russia denies role",
+   "lines": [
+    "The death toll from an explosion in Serbia has risen to twenty.",
+    "Several others are reported to have been injured in the blast.",
+    "Serbian authorities have said they have not ruled out sabotage.",
+    "Russia has denied any involvement in the explosion.",
+    "The Kremlin called the accusations baseless, as investigations continue."
+   ],
+   "closing": "The exact cause of the explosion remains under investigation."
+  },
+  "front_cat": "mass_casualty",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "நாடு",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "27cd38fd1743",
+  "topic_ta": "உலகம்",
+  "published_at": "2026-12-23T01:22+05:30",
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+  ],
+  "image": {
+   "url": "data/bank/world08.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/27cd38fd1743.mp3",
+  "created_ts": 1797969140.2949147,
+  "status": "published"
+ },
+ {
+  "headline": "ரஷ்யா உக்ரைன் முதல் கிறிஸ்துமஸ் போர்நிறுத்தத்திற்கு முன் பாலங்கள் மீதான தாக்குதல்களை அதிகரித்தன",
+  "lines": [
+   "ரஷ்யாவும் உக்ரைனும் முதல் கிறிஸ்துமஸ் போர்நிறுத்தத்திற்கு முன் பாலங்கள் மீதான தாக்குதல்களை அதிகரித்துள்ளன.",
+   "இதே நேரத்தில், தாங்கள் உருவாக்கிய புதிய ஆயுதக்குண்டை வெற்றிகரமாக ஏவியதாக உக்ரைன் தெரிவித்துள்ளது.",
+   "இரு நாடுகளும் இந்த வாரம் பாலங்கள் மற்றும் உள்கட்டமைப்பு மீது தாக்குதல்கள் நடத்தியதாக தகவல்கள் தெரிவிக்கின்றன.",
+   "இந்தத் தாக்குதல்கள், கிறிஸ்துமஸ் சமயத்தில் முதல் முறையாக அறிவிக்கப்பட்ட போர்நிறுத்த திட்டத்திற்கு முன்பாக நடந்துள்ளன.",
+   "போர்நிறுத்தம் எவ்வளவு காலம் நீடிக்கும் என்பது குறித்து தெளிவான அறிவிப்பு இதுவரை இல்லை."
+  ],
+  "closing": "இந்த மோதல் 2022ஆம் ஆண்டு ரஷ்யா உக்ரைன் மீது படையெடுத்ததில் தொடங்கியது என்பது குறிப்பிடத்தக்கது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "BBC World",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "world",
+  "entities": [
+   "ரஷ்யா",
+   "உக்ரைன்",
+   "கிறிஸ்துமஸ் போர்நிறுத்தம்",
+   "பாலங்கள்",
+   "ஏவுகணை"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "Russia, Ukraine step up bridge attacks ahead of Christmas ceasefire",
+   "lines": [
+    "Russia and Ukraine have intensified attacks on bridges ahead of their first Christmas ceasefire.",
+    "At the same time, Ukraine said it successfully tested a new domestically produced ballistic missile.",
+    "Reports indicate both countries carried out strikes on bridges and infrastructure this week.",
+    "These attacks come ahead of the first ever announced Christmas-period ceasefire plan.",
+    "There is no clear announcement yet on how long the ceasefire will last."
+   ],
+   "closing": "It is worth noting that this conflict began when Russia invaded Ukraine in 2022.",
+   "closing_type": "background"
+  },
+  "id": "80cd6461c4df",
+  "flags": [
+   "single_source"
+  ],
+  "topic_ta": "உலகம்",
+  "published_at": "2026-12-23T01:21+05:30",
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+  ],
+  "image": {
+   "url": "data/bank/world03.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/80cd6461c4df.mp3",
+  "created_ts": 1797969086.620923,
+  "front_cat": "routine",
+  "image_query": "",
+  "person_en": "",
+  "wiki_subject": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
   "headline": "ஜோர்டானில் பயங்கரவாதக் குற்றத்திற்கு ஒன்பது பேருக்கு மரண தண்டனை நிறைவேற்றம்",
   "lines": [
    "ஜோர்டான் நாட்டில் பயங்கரவாதம் தொடர்பான குற்றங்களில் தண்டிக்கப்பட்ட ஒன்பது பேருக்கு மரண தண்டனை நிறைவேற்றப்பட்டுள்ளது.",
