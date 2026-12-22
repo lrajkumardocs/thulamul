@@ -1,50 +1,50 @@
 [fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 27 புதியவை
+[fetch] ET Markets: 28 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 18 புதியவை
-[fetch] Dinamani TN: 24 புதியவை
-[fetch] BBC Tamil: 12 புதியவை
-[fetch] BBC World: 28 புதியவை
-[fetch] Al Jazeera: 25 புதியவை
+[fetch] The Hindu TN: 16 புதியவை
+[fetch] Dinamani TN: 29 புதியவை
+[fetch] BBC Tamil: 10 புதியவை
+[fetch] BBC World: 18 புதியவை
+[fetch] Al Jazeera: 24 புதியவை
 [fetch] ESPNcricinfo: 21 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 1 புதியவை
-[fetch] Cinema Express: 22 புதியவை
+[fetch] The Hindu Cinema: 2 புதியவை
+[fetch] Cinema Express: 24 புதியவை
 [fetch] The Hindu Tech: 19 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 6 புதியவை
+[fetch] The Hindu Health: 5 புதியவை
 [fetch] The Hindu Agriculture: 1 புதியவை
-[fetch] FreeJobAlert: 22 புதியவை
-[fetch] Sarkari Result: 10 புதியவை
+[fetch] FreeJobAlert: 30 புதியவை
+[fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
-[fetch] Dinamani Health: 1 புதியவை
+[fetch] Dinamani Health: 0 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
 [fetch] ICAR: 0 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 4 புதியவை
-[fetch] The Hindu Legal: 29 புதியவை
+[fetch] Bar and Bench: 19 புதியவை
+[fetch] The Hindu Legal: 30 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 29 புதியவை
+[fetch] The Hindu National: 30 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
-[fetch] Indian Express India: 30 புதியவை
+[fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 29 புதியவை
+[fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
-[fetch] Indian Express Cinema: 5 புதியவை
+[fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
 [fetch] Sportstar: 30 புதியவை
@@ -56,80 +56,75 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fe05d8b2910>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 24 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f6ed5983050>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 30 புதியவை
+[fetch] Dinamani Govt: 29 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 24 புதியவை
+[fetch] TN Police News: 23 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 709 → நிகழ்வுகள் 643
-[triage] 643 → 78 | காலி: india:4, crime:4, world:3, economy:3, court:3
-[skip] மேற்கு வங்க அரசியல்வாதி தொடர்பான கல்கத்தா உயர்நீதிமன்ற வழக்க
-[skip] AIIMS பாட்னா (பீகார்) மற்றும் MAHATRANSCO (மகாராஷ்டிரா) ஆகிய
-[skip] தெலங்கானா மாநிலத்தின் உள்ளூர் மருத்துவ விவரம் — தமிழ்நாட்டுக
-[skip] Bigg Boss என்பது ரியালிটி டিவி நிகழ்வு, சினிமாச் செய்தி அல்ல
-[skip] வெளிநாட்டுத் தொலைக்காட்சி/வெளிநாட்டு விளையாட்டு நிகழ்வு — தம
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiG9JKyW8owrVrCzjwc97'}
-[skip] இது பஞ்சாப் மாநிலத்தின் உள்ளூர்ப் பிரச்சினை தொடர்பான செய்தி;
-[skip] உலக செய்தி, ஆனால் தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பாதிக
-[skip] வெளிநாட்டுக் சைபர் தாக்குதல்கள் பற்றிய பொதுவான செய்தி — தமிழ
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiG9NCh4fPskUR4zpnwCN'}
-[skip] தமிழ்நாட்டுச் செய்திதான் என்றாலும், துறை குறிப்பு 'world' என
-[tts-edge] a65fa360d9f3: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] ஆக்கிரமிப்பாளர்களுக்கு மாற்று இடம் தர வேண்டாம் என சென்னை உயர்நீதிமன்றம் உத்தரவு
-[skip] உலக நிகழ்வு — ஆனால் தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்விற்குத்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiG9XDuEyVUmYuhRRJ9kv'}
-[skip] வெளிநாட்டுத் தகவல் நெருக்கமான ஸ்থানীய அளவிலான இராணுவ நடவடிக்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiG9aZDBhtmRLJurDjmre'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiG9dg9ykcNh9TfEECvZk'}
-[skip] வெளிநாட்டுச் செய்திச் சாலை விபத்து / பேரிடர் — தமிழ்நாட்டுக்
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] வெளிநாட்டுச் செய்திகளில் தமிழ்நாட்டுக்கோ, இந்தியாவுக்கோ நேரட
-[tts-edge] ea12b683ad40: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] தமிழ்நாடு எம்எல்ஏக்களுக்கு மாதம் இரண்டு லட்சம் ரூபாய் வரை நிர்வாகச் செலவு
-[skip] அமெரிக்கச் சட்ட வழக்கு — தமிழ்நாட்டுக்கோ, இந்தியாவுக்கோ தொடர
-[திருத்தம்] முன்னாள் அமைச்சர் அர. சக்கரபாணி இல்லத்தி → முன்னாள் அமைச்சர் அர. சக்கரபாணி இல்லத்தி
-[தரம்] தமிழ் அல்லாத எழுத்து: कि → ஒரு திருத்தம்
-[publish] முன்னாள் அமைச்சர் அர. சக்கரபாணி இல்லத்தில் லஞ்ச ஒழிப்புத் துறை சோதனை
-[skip] வெளிநாட்டுத் தலைவர்களின் சாமான்ய சந்திப்பு — தமிழ்நாட்டு/இந்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, முழு விவரங்கள் இல்லாததால் 
-[skip] உலக செய்திகளில் மிகச் சிறிய நகரத்தின் உள்ளூர்த் தகராறு; தமிழ
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] வெளிநாட்டுத் உள்நாட்டு விவகாரம் — தமிழ்நாட்டு/இந்திய வாசகரின
-[image] களஞ்சியம் (3 சொல்): துணைவேந்தர் பணியிடங்கள் காலி, ஆறு 
-[publish] துணைவேந்தர் பணியிடங்கள் காலி, ஆறு லட்சம் மாணவர்கள் பட்டத்திற்குக் காத்திருப்பு
-[skip] வெளிநாட்டுத் உள்ளூர் விபத்து — தமிழ்நாடு/இந்தியா வாசகரைப் பா
-[திருத்தம்] பொன்முடி விடுதலையை எதிர்த்த மனு விசாரணைக → பொன்முடி விடுதலையை எதிர்த்த மனு விசாரணைக
-[image] களஞ்சியம் (2 சொல்): பொன்முடி விடுதலையை எதிர்த்த மனு வி
-[publish] பொன்முடி விடுதலையை எதிர்த்த மனு விசாரணைக்குப் பட்டியலிட
-[image] களஞ்சியம் (2 சொல்): உளுந்தூர்பேட்டை அருகே கார் மோதி ஆட
-[publish] உளுந்தூர்பேட்டை அருகே கார் மோதி ஆட்டோ ஓட்டுநர் பலி
-[skip] மூலத்தில் தலைப்பு மற்றும் முரண்பட்ட ஒரு வரி மட்டுமே உள்ளது; 
-[திருத்தம்] விவசாயிகளுக்கு நிவாரணம் இல்லை எம்எல்ஏக்க → விவசாயிகளுக்கு நிவாரணம் இல்லை, எம்எல்ஏக்
-[publish] விவசாயிகளுக்கு நிவாரணம் இல்லை, எம்எல்ஏக்களுக்கு கூடுதல் நிதி ஏன்? — இந்திய கம்யூனிஸ்ட் கட்சி கண்டனம்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiGAHT1kqdQLFQaaRUuLj'}
-[திருத்தம்] எம்எல்ஏக்கள் ஊதியம் மக்கள் சராசரியைவிட ப → எம்எல்ஏக்களின் ஊதியம் மக்கள் சராசரியைவிட
-[publish] எம்எல்ஏக்களின் ஊதியம் மக்கள் சராசரியைவிட 16 மடங்கு அதிகம் என கே.அண்ணாமலை கேள்வி
-[skip] வெளிநாட்டு உள்নாட்டுக் குற்றச் செய்தி — தமிழ்நாட்டுக்கோ இந்த
-[skip] தமிழ்நாட்டு வாசகரிடம் பொருத்தமே இருந்தாலும், இது உள்நாட்டு அ
-[skip] செர்பியாவில் ஆயிரக்கணக்கான கிமீ தொலைவில் நடந்த உள்ளூர் விசார
-[skip] வட மேற்கு அமெரிக்காவின் உள்ளூர் வெWeather சம்பந்தமான செய்திக
-[skip] வெளிநாட்டுத் உள்ளூர் அரசியல் — லெபানான் உள்நாட்டு மோதல். தமி
-[skip] வெளிநாட்டு உள்நாட்டு விவசாயக் கொள்கைக் குற்றம் — தமிழ்நாட்டு
-[skip] வெளிநாட்டுத் தகவல் — தாய்லாந்து பொலிசார் நடவடிக்கை, தமிழ்நாட
-[brief] காலை brief தயார்
-[jobs] தொகுப்பு 9
-[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
-[market] தங்கம் 22K ₹11037 · சென்செக்ஸ் 82787
+[run] புதியவை 687 → நிகழ்வுகள் 633
+[triage] 633 → 62 | காலி: india:4, world:3, economy:3, health:3, cinema:3
+[skip] வெளிநாட்டுச் செய்தி — அமெரிக்கா (Iowa மாநிலம்) Meta நிறுவனத்
+[திருத்தம்] சாருக்ரூக் கான் காயம் ஏற்றிருந்தும் 'கிங → சாக்ரু கான் காயம் ஏற்றிருந்தும் 'கிங்' ப
+[தரம்] தமிழ் அல்லாத எழுத்து: नमेু → ஒரு திருத்தம்
+[tts-edge] 02e31eba728d: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] சாக்ரு கான் காயம் ஏற்றிருந்தும் 'கிங்' படப்பிடிப்பை நிறைவேற்றினார்
+[skip] வெளிநாட்டுத் தொடர் — Zimbabwe vs India ODI தொடர் இந்திய அணிய
+[skip] உலக சுகாதாரக் குறிப்பு என்றாலும், தமிழ்நாட்டு/இந்திய வாசகரைப
+[திருத்தம்] அக்கோ காப்பீட்டு நிறுவனம் பங்குச் சந்தைய → அக்கோ பங்குச் சந்தையில் பட்டியலிட திட்டம
+[தரம்] தமிழ் அல்லாத எழுத்து: ొ → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): அக்கோ பங்குச் சந்தையில் பட்டியலிட 
+[tts-edge] 5613fb9c1eaf: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] அக்கோ பங்குச் சந்தையில் பட்டியலிட திட்டம்
+[skip] வெளிநாட்டுத் தனிநபர் உரிமைக் குறிப்பு — தமிழ்நாட்டு/இந்திய வ
+[திருத்தம்] ஆக்கோ காப்பீட்டு நிறுவனம் பங்குச் சந்தை  → ஆக்கோ காப்பீட்டு நிறுவனம் ₹1,350 கோடி தி
+[தரம்] தமிழ் அல்லாத எழுத்து: ি; மூலத்தில் இல்லாத எண்: 1250, 1.9 → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): ஆக்கோ காப்பீட்டு நிறுவனம் ₹1,350 க
+[publish] ஆக்கோ காப்பீட்டு நிறுவனம் ₹1,350 கோடி திரட்ட ஐபிஓ விண்ணப்பம்.
+[skip] வெளிநாட்டுக் உள்ளூர் அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரின் அ
+[skip] பிற மாநில சம்பந்தமான சூழல்ப் பிரச்சினை. தமிழ்நாட்டுக்கு நேரட
+[skip] வெளிநாட்டுப் போர்க்கச் சம்பவம் — தமிழ்நாட்டு/இந்திய வாசகரின்
+[skip] வெளிநாட்டுத் தபால் அளவிலான பாதுகாப்பு நிதி அறிவிப்பு — தமிழ்
+[skip] யேமனில் சவுதி জোட்டு மற்றும் ஹூதி படையினரிடையேயான போர் — தமி
+[image] களஞ்சியம் (2 சொல்): ஐசிஎம்ஆர், அமலாக்கத் துறையில் நூற்
+[publish] ஐசிஎம்ஆர், அமலாக்கத் துறையில் நூற்றுக்கும் மேற்பட்ட பணியிடங்கள்
+[தரம்] தமிழ் அல்லாத எழுத்து: ী → ஒரு திருத்தம்
+[publish] இன்ஸ்டாகிராம், முகநூல் இடுகை நீக்கம் தொடர்பாக மெட்டாவை அழைத்த மத்திய அரசு
+[skip] டெல்லி மாநில அரசின் உள்ளூர் பேருந்து விபத்து தொடர்பான பாதுகா
+[skip] கேரளாவின் கொச்சி மெட்ரோ நேர நீட்டிப்பு - தமிழ்நாட்டு வாசகருக
+[skip] ஆப்கானிஸ்தான் பிரீமியர் லீக் (APL) தேதி மாற்றம் - வெளிநாட்டு
+[திருத்தம்] தமிழகத்தில் தடைசெய்யப்பட்ட அமைப்புகள் மற → தமிழ்நாட்டில் தடைசெய்யப்பட்ட அமைப்புகள் 
+[தரம்] தமிழ் அல்லாத எழுத்து: এ → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): தமிழ்நாட்டில் தடைசெய்யப்பட்ட அமைப்
+[publish] தமிழ்நாட்டில் தடைசெய்யப்பட்ட அமைப்புகள் மறுமலர்ச்சி முயற்சி; என்ஐஏ சோதனை
+[skip] வரலாற்றுச் சிந்தனை, புராணக் கதை — செய்திக் கதை அல்ல। தமிழ்நா
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Councillors object to Chennai Corporation proper
+[skip] கர்நாடக மாநிலத்தின் உள்ளூர் நீதிமன்ற வழக்கு; தமிழ்நாட்டுக்கு
+[skip] மலையாள நടிகர் ஒருவரின் உள்ளூர் நீதிமுறைச் சம்பவம். தமிழ்நாட்
+[skip] BBL (Big Bash League) ஆஸ்திரேலியாவின் உள்நாட்டுத் தொடர். தமி
+[skip] வேறு மாநிலத்தை முக்கியமாகப் பாதிக்கும் பொதுவான அரசு அரசியல் 
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Christmas celebrated in Chennai with varied flav
+[தரம்] தமிழ் அல்லாத எழுத்து: े → ஒரு திருத்தம்
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: ஐஐடி இந்தூர்: 4 ஆதரவு பணியாளர் பதவ
+[publish] ஐஐடி இந்தூர்: 4 ஆதரவு பணியாளர் பதவிகளுக்கு விண்ணப்பம் அழைப்பு
+[திருத்தம்] வேதாந்தா அலுமினியம் நிறுவனம் 3,400 கோடி  → வேதாந்தா அலுமினியம் நிறுவனம் 3,400 கோடி 
+[தரம்] தமிழ் அல்லாத எழுத்து: রি → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): வேதாந்தா அலுமினியம் நிறுவனம் 3,400
+[publish] வேதாந்தா அலுமினியம் நிறுவனம் 3,400 கோடி பங்கு மீள்கொள்முதல் அறிவிப்பு; டிசம்பர் 29 ஐ பதிவு நாளாக நிர்ணயம்.
+[skip] பொதுவான சுகாதார அறிவுரைச் செய்தி — தமிழ்நாட்டுக்கு நேரடித் த
+[skip] வட இந்திய திரையுலக செய்தி — தமிழ்நாட்டு வாசகரின் அறிவுறுத்தல
+[filler] health கட்டுரை
+[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
+[market] தங்கம் 22K ₹11039 · சென்செக்ஸ் 82756
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] 2 அறிவிப்புகள்
+[push] 0 அறிவிப்புகள்
 [done] feed 300 · pending 0 · எழுதியவை 8
