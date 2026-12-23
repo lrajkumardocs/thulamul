@@ -1,5 +1,629 @@
 [
  {
+  "id": "art_tech_20261223",
+  "headline": "UPI, ஆதார் பாதுகாப்பு: அன்றாடம் கவனிக்க வேண்டிய அடிப்படை பழக்கங்கள்",
+  "lines": [
+   "UPI பரிவர்த்தனை செய்யும் போது உங்கள் UPI பின் எண்ணை யாருடனும் பகிர வேண்டாம்.",
+   "ஆதார் எண்ணை தேவையில்லாத இடங்களில் கொடுப்பதை தவிர்க்கவும், UIDAI வழங்கும் Masked Aadhaar பயன்படுத்தலாம்.",
+   "தெரியாத எண்களில் இருந்து வரும் QR கோட் அல்லது லிங்க் மூலம் பணம் அனுப்பும் முன் அதை உறுதிப்படுத்திக் கொள்ளவும், ஏனெனில் QR ஸ்கேன் செய்வது பணம் பெறுவதற்கும் பயன்படுத்தப்படலாம்.",
+   "மொபைல் போனில் Two-Factor Authentication (இரு-நிலை சரிபார்ப்பு) இயக்கி வைப்பது கணக்கு பாதுகாப்பை அதிகரிக்கும்.",
+   "பொது Wi-Fi நெட்வொர்க்கில் வங்கி பயன்பாடுகளை பயன்படுத்தும் போது கூடுதல் கவனம் தேவை, ஏனெனில் பாதுகாப்பற்ற நெட்வொர்க்குகள் தரவு திருட்டுக்கு வாய்ப்பளிக்கலாம்."
+  ],
+  "closing": "சிறிய பாதுகாப்பு பழக்கங்களே பெரிய மோசடிகளை தடுக்கும்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "துலாமுள் தொகுப்பு",
+    "doc": null,
+    "date": "2026-12-23"
+   }
+  ],
+  "topic": "tech",
+  "topic_ta": "தொழில்நுட்பம்",
+  "entities": [
+   "UPI பாதுகாப்பு"
+  ],
+  "confidence": 0.9,
+  "flags": [],
+  "front_cat": "routine",
+  "urgent": false,
+  "affected": "",
+  "kind": "article",
+  "image": null,
+  "status": "published",
+  "published_at": "2026-12-23T12:42+05:30",
+  "created_ts": 1798009970.7836716,
+  "audio": "data/audio/art_tech_20261223.mp3"
+ },
+ {
+  "headline": "கேட் 2026 முடிவு வெளியீடு: மாணவர்கள் மதிப்பெண்கள் சரிபார்க்க வேண்டும்",
+  "lines": [
+   "பொதுநுழைவுத் தேர்வு (கேட்) 2026ன் முடிவுகள் வெளியிடப்பட்டுள்ளன.",
+   "மாணவர்கள் தங்கள் மாபனப்படுத்திய மதிப்பெண்கள் (scaled scores) மற்றும் சதவீத தரவரிசையை சரிபார்க்க வேண்டும்.",
+   "வாக்கிய வாசனை ஆற்றல் (VARC), தரவு பகுப்பாய்வு மற்றும் தர்க்க சிந்தனை (DILR), அளவு திறன் (QA) ஆகிய மூன்று பிரிவுகளில் தனித்தனி மதிப்பெண்கள் மற்றும் ஒட்டுமொத்த சதவீத தரவரிசை இணையதளத்தில் உள்ளன.",
+   "இந்திய மேலாண்மை நிறுவனங்களில் (ஐஐஎம்) சேர்க்கைக்கு இந்த மதிப்பெண்கள் அடிப்படையாகப் பயன்படுத்தப்படும்.",
+   "மதிப்பெண் அறிக்கையை அதிகாரப்பூர்வ இணையதளத்திலிருந்து நேரடியாக பதிவிறக்கம் செய்யலாம்."
+  ],
+  "closing": "பொதுநுழைவுத் தேர்வு மதிப்பெண்களின் அடிப்படையில் ஒவ்வொரு இந்திய மேலாண்மை நிறுவனமும் தனித்தனி தேர்வு செயல்முறையை நடத்தும்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "NDTV India",
+    "doc": null,
+    "date": "2026-12-23"
+   }
+  ],
+  "topic": "jobs",
+  "entities": [
+   "கேட் தேர்வு",
+   "இந்திய மேலாண்மை நிறுவனங்கள்",
+   "தேர்வு குழு"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "CAT 2026 Result Declared, Students Advised to Check Scorecards",
+   "lines": [
+    "The committee conducting the Common Admission Test has released the CAT 2026 results.",
+    "Students have been asked to check their section wise scores and overall percentile.",
+    "Separate scores for verbal ability, data interpretation and logical reasoning, and quantitative ability sections have been published online.",
+    "Officials said these scores will form the basis for admission to Indian Institutes of Management.",
+    "The exam committee has announced that the scorecard can be downloaded directly from the official website."
+   ],
+   "closing": "The exam committee said that individual Indian Institutes of Management will conduct their own separate selection process based on the CAT scores."
+  },
+  "front_cat": "exam_jobs_deadline",
+  "image_query": "students exam results india",
+  "wiki_subject": "Common Admission Test",
+  "person_en": "",
+  "urgent": true,
+  "affected": "நாடு",
+  "flags": [
+   "single_source"
+  ],
+  "id": "a59efea76876",
+  "topic_ta": "வேலை · தேர்வு",
+  "published_at": "2026-12-23T12:42+05:30",
+  "links": [
+   "https://www.ndtv.com/education/cat-result-2026-live-updates-direct-link-to-download-scorecard-iim-selection-rules-explained-12497744#publisher=newsstand"
+  ],
+  "image": {
+   "url": "data/bank/edu05.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/a59efea76876.mp3",
+  "created_ts": 1798009957.8295555,
+  "status": "published"
+ },
+ {
+  "headline": "பிஈஎல் பயிற்சி பொறியாளர் பதவிக்கு 25 இட அழைப்பு",
+  "lines": [
+   "பாரத் எலக்ட்ரானிக்ஸ் லிமிடெட் (பிஈஎல்) நிறுவனம் 25 பயிற்சி பொறியாளர் பதவிகளுக்கான ஆன்லைன் விண்ணப்ப அழைப்பை வெளியிட்டுள்ளது.",
+   "விண்ணப்பதாரர்கள் bel-india.in இணையதளத்தில் விண்ணப்பிக்கலாம்.",
+   "விண்ணப்ப கடைசி நாள் 2027 ஜனவரி 6 ஆகும்.",
+   "இந்தப் பதவிகள் பாதுகாப்புத் துறை அரசுக்கு சொந்தமான நிறுவனத்தில் பொறியாளர்களாக பணிபுரிய வாய்ப்பளிக்கின்றன.",
+   "தகுதி மற்றும் பதவி விவரங்களுக்கு பிஈஎல் நிறுவனத்தின் அதிகாரப்பூர்வ அறிவிப்பை சரிபார்க்குமாறு விண்ணப்பதாரர்களுக்கு அறிவுறுத்தப்படுகிறது."
+  ],
+  "closing": "விண்ணப்பிக்க விரும்புவோர் bel-india.in இணையதளத்தில் உள்ள அதிகாரப்பூர்வ அறிவிப்பை ஆய்வு செய்து தகுதி நிபந்தனைகள் மற்றும் விண்ணப்ப செயல்முறை பற்றி தெரிந்துகொள்ள வேண்டும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "FreeJobAlert",
+    "doc": null,
+    "date": "2026-12-23"
+   }
+  ],
+  "topic": "jobs",
+  "entities": [
+   "பாரத் ইলেকট்রனிக்ஸ் லிமிடெட்",
+   "பயிற்சி பொறியாளர்",
+   "bel-india.in"
+  ],
+  "confidence": 0.92,
+  "en": {
+   "headline": "BEL Trainee Engineer recruitment for 25 positions",
+   "lines": [
+    "Bharat Electronics Limited (BEL) has announced online applications for 25 Trainee Engineer-I posts.",
+    "Candidates can apply through bel-india.in.",
+    "The application deadline is 6 January 2027.",
+    "These positions offer career opportunities as engineers in a defence public sector undertaking.",
+    "Applicants are advised to check the official BEL notification for eligibility criteria and details."
+   ],
+   "closing": "Interested candidates should visit bel-india.in and carefully review the official notification to understand eligibility requirements and application procedures."
+  },
+  "front_cat": "exam_jobs_deadline",
+  "image_query": "BEL Bharat Electronics",
+  "wiki_subject": "Bharat Electronics Limited",
+  "person_en": "",
+  "urgent": true,
+  "affected": "சிலர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "782f88192158",
+  "topic_ta": "வேலை · தேர்வு",
+  "published_at": "2026-12-23T12:40+05:30",
+  "links": [
+   "https://www.freejobalert.com/articles/bel-trainee-engineer-i-recruitment-2026-3093378"
+  ],
+  "image": {
+   "url": "data/bank/jobs02.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/782f88192158.mp3",
+  "created_ts": 1798009828.910569,
+  "status": "published"
+ },
+ {
+  "headline": "சென்செக்ஸ் மூன்று சதவீதம் சரிந்தும் பத்து பங்குகள் நானூறு சதவீதம் வரை உயர்வு",
+  "lines": [
+   "2026ஆம் ஆண்டில் சென்செக்ஸ் மற்றும் நிஃப்டி பங்குச் சந்தைக் குறியீடுகள் மூன்று சதவீதம் வரை சரிவைக் கண்டன.",
+   "ஆயினும் ஆயிரம் கோடி ரூபாய்க்கு மேல் மதிப்புள்ள சில நிறுவனங்களின் பங்குகள் 258 முதல் 429 சதவீதம் வரை உயர்ந்துள்ளன.",
+   "சிக்மா அட்வான்ஸ்டு சிஸ்டம்ஸ் நிறுவனத்தின் பங்கு 429 சதவீத உயர்வுடன் பட்டியலில் முதலிடம் பிடித்துள்ளது.",
+   "ஸ்டெர்லைட் டெக், ப்ரைசர் விஸ்டெக், பிளிஸ் ஜிவிஎஸ் பார்மா, பாஃப்னா பார்மாசூட்டிகல்ஸ், கியூபிட், மெனன் பேரிங்ஸ் உள்ளிட்ட நிறுவனங்களும் பெரிய உயர்வைப் பதிவு செய்துள்ளன.",
+   "இந்த்-சுவிஃப்ட் லேபரட்டரீஸ், ஸ்டாண்டர்ட் இன்ஜினியரிங் டெக்னாலஜி, நின்டெக் சிஸ்டம்ஸ், நுபூர் ரிசைக்லர்ஸ் ஆகியவையும் இந்தப் பட்டியலில் இடம்பெற்றுள்ளன."
+  ],
+  "closing": "ஒட்டுமொத்தச் சந்தை சரிவுக்கு இடையிலும் தனிப்பட்ட சில பங்குகள் பெரிய உயர்வு கண்டது முதலீட்டாளர்களிடையே கவனத்தை ஈர்த்துள்ளது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "ET Markets",
+    "doc": null,
+    "date": "2026-12-23"
+   }
+  ],
+  "topic": "economy",
+  "entities": [
+   "சென்செக்ஸ்",
+   "நிஃப்டி",
+   "சிக்மா அட்வான்ஸ்டு சிஸ்டம்ஸ்",
+   "ஸ்டெர்லைட் டெக்",
+   "பிளிஸ் ஜிவிஎஸ் பார்மா"
+  ],
+  "confidence": 0.75,
+  "en": {
+   "headline": "Sensex falls 3 percent but ten stocks rally up to 429 percent in 2026",
+   "lines": [
+    "In 2026, the Sensex and Nifty stock market indices fell by up to three percent.",
+    "However, shares of some companies valued above Rs 1,000 crore gained between 258 and 429 percent.",
+    "Sigma Advanced Systems topped the list with a 429 percent gain in its stock.",
+    "Sterlite Tech, Prizor Viztech, Bliss GVS Pharma, Bafna Pharmaceuticals, Cupid and Menon Bearings also recorded major gains.",
+    "Ind-Swift Laboratories, Standard Engineering Technology, Nintec Systems and Nupur Recyclers also featured on the list."
+   ],
+   "closing": "Despite the overall market decline, strong gains in a few individual stocks have drawn investor attention."
+  },
+  "front_cat": "routine",
+  "image_query": "stock market india trading",
+  "wiki_subject": "BSE SENSEX",
+  "person_en": "",
+  "urgent": false,
+  "affected": "நாடு",
+  "flags": [
+   "single_source"
+  ],
+  "id": "8eec8510b5ed",
+  "topic_ta": "பொருளாதாரம்",
+  "published_at": "2026-12-23T12:38+05:30",
+  "links": [
+   "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-stocks-sensex-nifty-down-3-but-these-10-stocks-rallied-up-to-430-in-2026-do-you-own-any/slideshow/136969638.cms"
+  ],
+  "image": {
+   "url": "data/bank/economy04.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/8eec8510b5ed.mp3",
+  "created_ts": 1798009739.3398001,
+  "status": "published"
+ },
+ {
+  "headline": "ஏழு முக்கிய கோவில்களில் வரவு செலவு தணிக்கைக்கு சென்னை உயர்நீதிமன்றம் உத்தரவு",
+  "lines": [
+   "தமிழ்நாட்டின் ஏழு முக்கிய கோவில்களில் அறநிலையத் துறையின் வரவு செலவு விவரங்களைத் தணிக்கை செய்யுமாறு சென்னை உயர்நீதிமன்றம் உத்தரவிட்டுள்ளது.",
+   "இந்த உத்தரவு குறிப்பிட்ட ஏழு பெரிய கோவில்களுக்கு மட்டும் பொருந்தும் என நீதிமன்றம் தெளிவுபடுத்தியுள்ளது.",
+   "கோவில்களின் நிதி நிர்வாகத்தில் தெளிவு கொண்டுவர இந்தத் தணிக்கை அவசியம் என நீதிமன்றம் கருத்து தெரிவித்தது.",
+   "தமிழ்நாட்டில் உள்ள பெரிய கோவில்களின் நிதி நிர்வாகத்தை அறநிலையத் துறை கண்காணித்து வருகிறது.",
+   "தணிக்கை அறிக்கையை நீதிமன்றத்தில் சமர்ப்பிக்குமாறு அறநிலையத் துறைக்கு உத்தரவிடப்பட்டுள்ளது."
+  ],
+  "closing": "இந்தத் தணிக்கை அறிக்கை எப்போது சமர்ப்பிக்கப்படும் என்பது தொடர்பாக இதுவரை தெளிவான அறிவிப்பு வெளியாகவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "court",
+  "entities": [
+   "சென்னை உயர்நீதிமன்றம்",
+   "அறநிலையத் துறை",
+   "தமிழ்நாடு கோவில்கள்"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "Madras High Court orders audit of income and expenditure in seven major temples",
+   "lines": [
+    "The Madras High Court has ordered an audit of the revenue and expenditure details of the Hindu Religious and Charitable Endowments Department in seven major temples of Tamil Nadu.",
+    "The court clarified that this order applies specifically to the seven identified large temples.",
+    "The court observed that the audit is necessary to bring transparency to the financial administration of these temples.",
+    "The HR&CE department oversees the financial administration of major temples across Tamil Nadu.",
+    "The department has been directed to submit the audit report to the court."
+   ],
+   "closing": "There has been no clear announcement yet as to when this audit report will be submitted."
+  },
+  "id": "2c6df28aa302",
+  "flags": [
+   "single_source"
+  ],
+  "topic_ta": "நீதிமன்றம்",
+  "published_at": "2026-12-23T12:35+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/23/high-court-orders-an-audit-of-the-income-and-expenditure-of-the-hindu-religious-and-charitable-endowments-department-in-7-major-temples"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Chennai_High_Court.jpg/3840px-Chennai_High_Court.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "விக்கிமீடியா · Madras High Court",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Madras_High_Court",
+   "symbolic": false
+  },
+  "audio": "data/audio/2c6df28aa302.mp3",
+  "created_ts": 1798009503.5535228,
+  "front_cat": "routine",
+  "image_query": "",
+  "person_en": "",
+  "wiki_subject": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
+  "headline": "அதித்ய மிட்டல் குழுமம் ராஜஸ்தான் ராயல்ஸை கையகப்படுத்தியது",
+  "lines": [
+   "அதித்ய மிட்டல் தலைமையிலான குழுமம் இந்திய பிரீமியர் லீக் அணியான ராஜஸ்தான் ராயல்ஸை கையகப்படுத்தியுள்ளது.",
+   "தற்போதைய உரிமையாளர் மனோஜ் பாடலேவிடமிருந்து மிட்டல் குழுமம் அணியை பொறுப்பேற்றுக்கொண்டுள்ளது.",
+   "சேரம் இன்ஸ்டிட்யூட்டின் தலைவர் ஆதார் பூநவாலாவும் புதிய கூட்டணியில் 19 சதவீத பங்கேற்பாளராக சேர்ந்துகொண்டுள்ளார்.",
+   "இப்பரிவர்த்தனை மிட்டல் குழுமத்தை விளையாட்டுத் துறையில் நுழைவதற்கான பெரும் படியாகும்.",
+   "ராஜஸ்தான் ராயல்ஸ் இந்திய பிரீமியர் லீக் தொடக்கத்திலேயே உருவான ஓர் அணியாகும்."
+  ],
+  "closing": "ராஜஸ்தான் ராயல்ஸ் வரலாற்றில் முன்னணி அணிகளின் ஒன்றாக மாற்றவேண்டுமென்ற நோக்கத்துடனேயே புதிய உரிமையாளர்கள் அணியை நிர்வகிக்கவிருக்கின்றனர்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "Sportstar",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "sports",
+  "entities": [
+   "ராஜஸ்தான் ராயல்ஸ்",
+   "அதித்ய மிட்டல்",
+   "மனோஜ் பாடலே",
+   "ஆதார் பூநவாலா",
+   "ভারதীய பிரீமியர் லীக"
+  ],
+  "confidence": 0.78,
+  "en": {
+   "headline": "Aditya Mittal-led group completes Rajasthan Royals acquisition",
+   "lines": [
+    "Aditya Mittal's consortium has completed the acquisition of Indian Premier League franchise Rajasthan Royals.",
+    "Mittal takes over from current owner Manoj Badale in this major change of ownership.",
+    "Serum Institute chief Adar Poonawalla joins the new ownership group with a 19 per cent stake.",
+    "The transaction marks Mittal's group entry into the sports industry from the biotechnology sector.",
+    "Rajasthan Royals is one of the founding franchises of the Indian Premier League since 2008."
+   ],
+   "closing": "The new owners are expected to chart a fresh direction for the franchise with renewed investment and strategic focus."
+  },
+  "front_cat": "routine",
+  "image_query": "Rajasthan Royals cricket",
+  "wiki_subject": "Rajasthan Royals",
+  "person_en": "",
+  "urgent": false,
+  "affected": "சிலர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "e868ef28524c",
+  "topic_ta": "விளையாட்டு",
+  "published_at": "2026-12-23T12:33+05:30",
+  "links": [
+   "https://sportstar.thehindu.com/cricket/aditya-mittal-westview-sports-buys-completes-acquisition-of-rajasthan-royals-ipl-team-rr/article71847931.ece"
+  ],
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5c/This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg/330px-This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "credit": "விக்கிமீடியா · Rajasthan Royals",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Rajasthan_Royals",
+   "symbolic": false
+  },
+  "audio": "data/audio/e868ef28524c.mp3",
+  "created_ts": 1798009440.5495126,
+  "status": "published"
+ },
+ {
+  "headline": "பல்கலைக்கழகத் துணைவேந்தர் தேர்வு விவகாரம், அரசை விமர்சித்த அன்புமணி",
+  "lines": [
+   "மாநிலப் பல்கலைக்கழகங்களுக்கான துணைவேந்தர் தேர்வுக் குழுக்களில் பல்கலைக்கழக மானியக் குழுவின் பிரதிநிதியைச் சேர்க்க தமிழ்நாடு அரசு முடிவு செய்துள்ளது.",
+   "இந்த முடிவை ஆளுநரின் அழுத்தத்திற்கு அரசு பணிந்ததன் விளைவாகக் கருதுவதாக பாமக நிறுவனர் அன்புமணி ராமதாஸ் தெரிவித்துள்ளார்.",
+   "இந்த முடிவை உடனடியாகத் திரும்பப் பெற வேண்டும் என்று அவர் தமிழ்நாடு அரசிடம் கோரிக்கை விடுத்துள்ளார்.",
+   "மாநிலப் பல்கலைக்கழகங்களின் சுயாட்சிக்கு இந்த நடவடிக்கை பாதகமாக அமையும் என்று அவர் கருத்து தெரிவித்துள்ளார்.",
+   "இந்தக் குற்றச்சாட்டு தொடர்பாக தமிழ்நாடு அரசு இதுவரை அதிகாரப்பூர்வமாக எதுவும் விளக்கம் அளிக்கவில்லை."
+  ],
+  "closing": "துணைவேந்தர் தேர்வுக் குழு அமைப்பு தொடர்பாக ஆளுநர் மற்றும் மாநில அரசுக்கு இடையே முன்னதாகவும் கருத்து வேறுபாடு நிலவி வந்துள்ளது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "tn",
+  "entities": [
+   "அன்புமணி ராமதாஸ்",
+   "பாமக",
+   "தமிழ்நாடு அரசு",
+   "பல்கலைக்கழக மானியக் குழு",
+   "ஆளுநர்"
+  ],
+  "confidence": 0.7,
+  "en": {
+   "headline": "Anbumani slams TN govt over V-C search committee decision",
+   "lines": [
+    "The Tamil Nadu government has decided to include a UGC representative in the Vice-Chancellor search committees for State universities.",
+    "PMK founder Anbumani Ramadoss alleged that this decision shows the government has succumbed to pressure from the Governor.",
+    "He demanded that the State government immediately withdraw this decision.",
+    "He said this move would harm the autonomy of State universities.",
+    "The Tamil Nadu government has not yet issued an official response to this allegation."
+   ],
+   "closing": "There has been prior friction between the Governor and the State government over the composition of Vice-Chancellor search committees."
+  },
+  "front_cat": "routine",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "Anbumani Ramadoss",
+  "urgent": false,
+  "affected": "மாநிலம்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "48eac04d6814",
+  "topic_ta": "தமிழ்நாடு",
+  "published_at": "2026-12-23T12:32+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-has-succumbed-to-pressure-from-governor-says-anbumani/article71845502.ece"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Anbumani_Ramadoss_briefing_the_media_after_his_meeting_with_the_Health_Ministers_of_Polio_affected_states_Delhi%2C_UP%2C_Bihar%2C_Uttaranchal%2C_Jharkhand%2C_MP%2C_Haryana_and_Maharashtra%2C_in_New_Delhi_on_September_21%2C_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · Anbumani Ramadoss",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Anbumani_Ramadoss",
+   "symbolic": false
+  },
+  "audio": "data/audio/48eac04d6814.mp3",
+  "created_ts": 1798009358.98837,
+  "status": "published"
+ },
+ {
+  "headline": "சென்னை பாரத் எலக்ட்ரானிக்ஸ் நிறுவனத்தில் தொண்ணூற்றொன்பது பயிற்சியாளர் பணியிடங்கள்",
+  "lines": [
+   "சென்னை நந்தம்பாக்கத்தில் உள்ள பாரத் எலக்ட்ரானிக்ஸ் லிமிடெட் (பெல்) நிறுவனம் பயிற்சியாளர் பணியிடங்களுக்கு நேரடி நேர்காணல் நடத்த உள்ளது.",
+   "பட்டதாரி பயிற்சியாளர் மற்றும் தொழில்நுட்பப் பயிற்சியாளர் பணியிடங்களுக்கு எண்பத்து நான்கு பேரும், ஐடிஐ பயிற்சியாளர் பணியிடத்திற்கு பதினைந்து பேரும் தேர்வு செய்யப்படுவார்கள்.",
+   "பட்டதாரி மற்றும் தொழில்நுட்பப் பயிற்சியாளர் நேர்காணல் 2027 ஆம் ஆண்டு ஜனவரி 11 மற்றும் 12 ஆம் தேதிகளில் நடைபெறும் என நிறுவன அறிவிப்பில் தெரிவிக்கப்பட்டுள்ளது.",
+   "ஐடிஐ பயிற்சியாளர் பணியிடத்திற்கான நேர்காணல் 2027 ஆம் ஆண்டு ஜனவரி 12 ஆம் தேதி நடைபெறும் என அறிவிக்கப்பட்டுள்ளது.",
+   "விண்ணப்பிக்க விரும்புவோர் காலை 9:30 மணிக்கு நந்தம்பாக்கம் நிறுவன அலுவலகத்தில் நேரடியாக ஆஜராக வேண்டும் என கேட்டுக்கொள்ளப்பட்டுள்ளனர்."
+  ],
+  "closing": "தகுதி விவரங்கள் மற்றும் முழு அறிவிப்பு bel-india.in இணையதளத்தில் வெளியிடப்பட்டுள்ளது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "FreeJobAlert",
+    "doc": "4788/002/REC/APP/HR&A/CHN/2026",
+    "date": null
+   },
+   {
+    "name": "FreeJobAlert",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "jobs",
+  "entities": [
+   "பாரத் எலக்ட்ரானிக்ஸ்",
+   "சென்னை",
+   "நந்தம்பாக்கம்",
+   "ஐடிஐ பயிற்சியாளர்",
+   "பட்டதாரி பயிற்சியாளர்"
+  ],
+  "confidence": 0.75,
+  "en": {
+   "headline": "Bharat Electronics Chennai to hold walk-in for 99 apprentice posts",
+   "lines": [
+    "Bharat Electronics Limited at Nandambakkam, Chennai will conduct walk-in interviews for apprentice posts.",
+    "Eighty four candidates will be selected for Graduate Apprentice and Technician Apprentice posts, while fifteen will be selected for ITI Apprentice posts.",
+    "The company notice states that the Graduate and Technician Apprentice interviews will be held on January 11 and 12 next year.",
+    "The notice also states that the interview for ITI Apprentice posts will be held on a single day, January 12.",
+    "Candidates wishing to apply are asked to report in person at the Nandambakkam office by 9:30 AM."
+   ],
+   "closing": "Eligibility details and the full notification have been published on the company's website."
+  },
+  "front_cat": "exam_jobs_deadline",
+  "image_query": "",
+  "wiki_subject": "Bharat Electronics",
+  "person_en": "",
+  "urgent": true,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "2fc7dca7abf7",
+  "topic_ta": "வேலை · தேர்வு",
+  "published_at": "2026-12-23T12:31+05:30",
+  "links": [
+   "https://www.freejobalert.com/articles/bel-recruitment-2026-iti-apprentice-3093340",
+   "https://www.freejobalert.com/articles/bel-recruitment-2026-graduate-apprentice-technician-apprentice-3093342"
+  ],
+  "image": {
+   "url": "data/bank/jobs03.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/2fc7dca7abf7.mp3",
+  "created_ts": 1798009320.5848584,
+  "status": "published"
+ },
+ {
+  "headline": "ஒடிசாவில் ஜெனரேட்டரிலிருந்து வெளிப்பட்ட விஷவாயு காரணமாக ஒன்பது தொழிலாளர்கள் பலி",
+  "lines": [
+   "ஒடிசா மாநிலத்தில் ஜெனரேட்டரிலிருந்து வெளிப்பட்ட விஷவாயுவை சுவாசித்து குறைந்தது ஒன்பது தொழிலாளர்கள் உயிரிழந்தனர்.",
+   "மூச்சுத் திணறல் காரணமாக இந்த உயிரிழப்புகள் ஏற்பட்டதாக கூறப்படுகிறது.",
+   "இந்த சம்பவம் தொடர்பாக விசாரணை நடத்த ஒடிசா முதல்வர் வருவாய் தொகுதி ஆணையரை நியமித்தார்.",
+   "ஜெனரேட்டரிலிருந்து விஷவாயு வெளிப்பட்ட சரியான காரணம் குறித்து அதிகாரப்பூர்வ விளக்கம் இதுவரை வெளியாகவில்லை.",
+   "வருவாய் தொகுதி ஆணையரின் விசாரணை அறிக்கை வெளியான பின்னரே சம்பவத்தின் முழு விவரங்கள் தெரியவரும் என எதிர்பார்க்கப்படுகிறது."
+  ],
+  "closing": "சம்பவம் நடந்த இடம் மற்றும் தொழிலாளர்களின் பணிச் சூழல் தொடர்பான விரிவான விவரங்கள் இதுவரை அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "doc": null,
+    "date": "2026-12-23"
+   },
+   {
+    "name": "The Hindu",
+    "doc": null,
+    "date": "2026-12-23"
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "ஒடிசா",
+   "தொழிலாளர்கள்",
+   "ஜெனரேட்டர்",
+   "வருவாய் கோட்ட ஆணையர்",
+   "ஒடிசா முதல்வர்"
+  ],
+  "confidence": 0.6,
+  "en": {
+   "headline": "At least nine labourers die of suffocation from generator gas in Odisha",
+   "lines": [
+    "At least nine labourers died in Odisha after inhaling toxic gas allegedly emitted from a generator.",
+    "Early information indicates that the deaths were caused by suffocation.",
+    "The Odisha Chief Minister ordered the Revenue Divisional Commissioner to conduct an enquiry into the incident.",
+    "No official explanation has yet been given for the exact cause of the toxic gas leak from the generator.",
+    "The full details of the incident are expected to emerge only after the Revenue Divisional Commissioner's inquiry report is released."
+   ],
+   "closing": "Detailed information regarding the exact location of the incident and the working conditions of the labourers has not yet been officially released.",
+   "closing_type": "watch"
+  },
+  "id": "bb2a3727d14c",
+  "flags": [],
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-23T12:30+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece",
+   "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece"
+  ],
+  "image": {
+   "url": "data/bank/crime02.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/bb2a3727d14c.mp3",
+  "created_ts": 1798009243.629668,
+  "front_cat": "routine",
+  "image_query": "",
+  "person_en": "",
+  "wiki_subject": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
+  "headline": "வங்கிச் சீர்திருத்த மசோதா நிலைக்குழுவுக்கு அனுப்பப்படும் என அறிவிப்பு",
+  "lines": [
+   "நாடாளுமன்ற விவகாரங்கள் துறை அமைச்சர் கிரண் ரிஜிஜு, வங்கிச் சீர்திருத்த மசோதாவை நிலைக்குழுவுக்கு அனுப்புவதாக அறிவித்தார்.",
+   "எதிர்க்கட்சிகளின் கோரிக்கையை ஏற்று இந்த முடிவு எடுக்கப்பட்டது என அவர் தெரிவித்தார்.",
+   "ஆதிவாசிகள் தொடர்பான பிரச்சினைகளை நவம்பர் 28, 2026 அன்று மக்களவையில் விவாதிக்க அரசு ஒப்புக்கொண்டது என அமைச்சர் கூறினார்.",
+   "இந்த விவாதம் மக்களவையில் நடைபெறும் என அவர் தெரிவித்தார்.",
+   "இதே விடயம் மாநிலங்களவையிலும் கவனயீர்ப்புத் தீர்மானம் அல்லது பொருத்தமான நடைமுறை வழியாக விவாதிக்கப்படும் என அமைச்சர் தெரிவித்தார்."
+  ],
+  "closing": "வங்கிச் சீர்திருத்த மசோதா மற்றும் ஆதிவாசிகள் தொடர்பான விவாதங்கள் குறித்து நாடாளுமன்றத்தில் அடுத்த கட்ட நடவடிக்கைகள் எப்படி அமையும் என்பதைக் கவனிக்க வேண்டும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu Legal",
+    "doc": null,
+    "date": null
+   },
+   {
+    "name": "The Hindu National",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "assembly",
+  "entities": [
+   "கிரண் ரிஜிஜு",
+   "வங்கிச் சீர்திருத்த மசோதா",
+   "நிலைக்குழு",
+   "மக்களவை",
+   "மாநிலங்களவை",
+   "ஆதிவாசிகள்"
+  ],
+  "confidence": 0.75,
+  "en": {
+   "headline": "Banking Reforms Bill to be sent to Standing Committee, says Rijiju",
+   "lines": [
+    "Parliamentary Affairs Minister Kiren Rijiju announced that the Banking Reforms Bill will be referred to the Standing Committee.",
+    "The decision was taken after accepting the Opposition's demand, he said.",
+    "The minister said the government had agreed to discuss issues concerning Adivasis in the Lok Sabha later this month.",
+    "He stated that the discussion would take place on December 28.",
+    "The same issue would also be discussed in the Rajya Sabha through a calling attention motion or another appropriate parliamentary procedure, the minister said."
+   ],
+   "closing": "It remains to be watched how the discussions on the Banking Reforms Bill and Adivasi issues progress in Parliament."
+  },
+  "front_cat": "assembly_event",
+  "image_query": "Kiren Rijiju",
+  "wiki_subject": "Kiren Rijiju",
+  "person_en": "Kiren Rijiju",
+  "urgent": false,
+  "affected": "நாடு",
+  "flags": [
+   "single_source"
+  ],
+  "id": "12e1eec2b9c0",
+  "topic_ta": "சட்டமன்றம்",
+  "published_at": "2026-12-23T12:28+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/kiren-rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847962.ece",
+   "https://www.thehindu.com/news/national/kiren-rijiju-says-banking-reforms-bill-to-be-referred-to-standing-committee-after-oppositions-demand/article71847962.ece"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Kiren_Rijiju_with_Modi_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · Kiren Rijiju",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Kiren_Rijiju",
+   "symbolic": false
+  },
+  "audio": "data/audio/12e1eec2b9c0.mp3",
+  "created_ts": 1798009114.8596423,
+  "status": "published"
+ },
+ {
   "id": "jobs_20261223",
   "headline": "இன்றைய வேலை அறிவிப்புகள் — 9 · அரசு & தனியார்",
   "lines": [
