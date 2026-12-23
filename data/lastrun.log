@@ -1,22 +1,22 @@
-[fetch] RBI: 10 புதியவை
+[fetch] RBI: 4 புதியவை
 [fetch] ET Markets: 0 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 20 புதியவை
-[fetch] Dinamani TN: 25 புதியவை
+[fetch] The Hindu TN: 13 புதியவை
+[fetch] Dinamani TN: 24 புதியவை
 [fetch] BBC Tamil: 10 புதியவை
-[fetch] BBC World: 17 புதியவை
-[fetch] Al Jazeera: 23 புதியவை
-[fetch] ESPNcricinfo: 20 புதியவை
+[fetch] BBC World: 14 புதியவை
+[fetch] Al Jazeera: 17 புதியவை
+[fetch] ESPNcricinfo: 17 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 4 புதியவை
+[fetch] The Hindu Cinema: 3 புதியவை
 [fetch] Cinema Express: 22 புதியவை
 [fetch] The Hindu Tech: 24 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 8 புதியவை
+[fetch] The Hindu Faith: 0 புதியவை
+[fetch] The Hindu Health: 5 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 30 புதியவை
+[fetch] FreeJobAlert: 28 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -28,15 +28,15 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 12 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] Bar and Bench: 14 புதியவை
+[fetch] The Hindu Legal: 26 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] The Hindu National: 26 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
@@ -56,81 +56,99 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f8d974d1c50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 30 புதியவை
-[fetch] Dinamani Govt: 25 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f3e7b355c50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 26 புதியவை
+[fetch] Dinamani Govt: 24 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 26 புதியவை
+[fetch] TN Police News: 25 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 656 → நிகழ்வுகள் 608
-[triage] 608 → 39 | காலி: india:4, jobs:3, health:3, cinema:3, sports:3
-[skip] வெளிநாட்டுப் பெண்கள் கிரிக்கெட் வெளிநாட்டுத் தொடர் — தமிழ்நா
-[skip] ராம்பூர் ராஜா நூலகம் (உத்தரப் பிரதேசம்) மற்றும் DoPT உயர்மட்
-[skip] உச்ச நீதிமன்ற தீர்ப்பு, தேசிய அளவிலான பெரும் கொள்கை மாற்றம்,
-[skip] வெளிநாட்டுத் திரையுலக செய்தி — தமிழ்நாட்டு வாசகரின் அன்றாட வ
-[திருத்தம்] 24 மாவட்டங்கள் வறட்சி பாதிப்பு அறிவிப்பு → 24 மாவட்டங்கள் வறட்சி பாதிப்பு அறிவிப்பு
-[image] களஞ்சியம் (3 சொல்): 24 மாவட்டங்கள் வறட்சி பாதிப்பு அறி
-[tts-edge] 73641daccf36: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] 24 மாவட்டங்கள் வறட்சி பாதிப்பு அறிவிப்பு; ₹1,000 கோடி நிவாரணம்
-[skip] மூலத்தில் உள்ள தகவல் உண்மைக்குப் பொருந்தவில்லை — தமிழ்நாட்டு
-[skip] வங்கதேசத்தின் உள் அரசியல். தமிழ்நாடு/இந்தியாவுடன் நேரடித் தொ
-[skip] உலக நிகழ்வு — தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பாதிக்கவி
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] பாংகளாদேশ் உள் அரசியல்; தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வ
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] உலக நிகழ்வு — தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பாதிக்கவி
-[skip] மூலத்தில் போதிய தகவல் இல்லை, ஒரே வரி மட்டுமே உள்ளது; மேலும் 
-[skip] வெளிநாட்டுத் தரப்பிடைய இரு நாட்டுக் கொள்கைச் சூழலுக்குத் தமி
-[திருத்தம்] ஈரான் மீது உடனடி இராணுவ நடவடிக்கை இல்லை  → ஈரான் மீது உடனடி இராணுவ நடவடிக்கை இல்லை 
-[tts-edge] 2751d19d40d6: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] ஈரான் மீது உடனடி இராணுவ நடவடிக்கை இல்லை என ட்ரம்ப் அறிவிப்பு
-[image] களஞ்சியம் (2 சொல்): ஆஸ்கர் விருது பெற்ற ஹாலிவுட் நடிகர
-[publish] ஆஸ்கர் விருது பெற்ற ஹாலிவுட் நடிகர் கிளிண்ட் ஈஸ்ட்வுட் 96 வயதில் காலமானார்
-[skip] IPL சொத்துவுரிமை மாற்றம் — தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இ
-[skip] வெளிநாட்டுத் தொடர்; தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ்வ
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiJ9g1eK3YHp5Ch4zDbXy'}
-[திருத்தம்] மார்கழி பஜனைக்கு அனுமதி மறுப்பு - தமிழ்ந → மார்கழி பஜனைக்கு அனுமதி மறுப்பு — தமிழ்ந
-[image] களஞ்சியம் (2 சொல்): மார்கழி பஜனைக்கு அனுமதி மறுப்பு — 
-[publish] மார்கழி பஜனைக்கு அனுமதி மறுப்பு — தமிழ்நாட்டிடம் நிலவரக் குறிப்பு கோரிய எம்.எச்.ஆர்.சி.
-[திருத்தம்] குடிநீர் தரம்: சென்னை உயர் நீதிமன்றத்தில → குடிநீர் தரம்: சென்னை உயர்நீதிமன்றத்தில்
-[தரம்] தமிழ் அல்லாத எழுத்து: डबमलसीू् → ஒரு திருத்தம்
-[publish] குடிநீர் தரம்: சென்னை உயர்நீதிமன்றத்தில் வாரியத்திற்கு உத்தரவு கோரி மனு
-[திருத்தம்] புதுக்கோட்டை சட்டவிரோத குவாரி குற்றச்சாட → புதுக்கோட்டை மாவட்டத்தில் சட்டவிரோத குவா
-[image] களஞ்சியம் (3 சொல்): புதுக்கோட்டை மாவட்டத்தில் சட்டவிரோ
-[publish] புதுக்கோட்டை மாவட்டத்தில் சட்டவிரோத குவாரி குற்றச்சாட்டு - முன்னாள் அமைச்சர் மீது வழக்கு
-[திருத்தம்] மேகதாட்டு திட்டம் தொடர்பான கூட்டத்தில் த → மேகதாட்டு திட்டம் தொடர்பான கூட்டத்தில் த
-[image] களஞ்சியம் (2 சொல்): மேகதாட்டு திட்டம் தொடர்பான கூட்டத்
-[publish] மேகதாட்டு திட்டம் தொடர்பான கூட்டத்தில் தமிழ்நாடு மவுனம் காத்ததாக குற்றச்சாட்டு
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: நாடாளுமன்ற குளிர்கால கூட்டத்தொடர்:
-[publish] நாடாளுமன்ற குளிர்கால கூட்டத்தொடர்: மூன்றாம் நாள் ஜிஎஸ்டி மசோதா விவாதம்
-[publish] முகமது ஷமி அரசியலில் இணையும் வாய்ப்பு, அம்ரோஹாவில் போட்டி
-[skip] DOPT துணைச் செயலாளர் பணியிடம் உயர்மட்ட அதிகாரிகள் பதவி உயர்வ
-[skip] மகாராஷ்டிரா மாநிலத்தின் உள்ளூர் கூட்டணி அரசியல் செய்தி; தமிழ
-[skip] ராஜஸ்தான் பல்கலைக்கழகத்தின் உள்ளூர் தேர்வு முடிவுகள் - தமிழ்
-[skip] ஜார்க்கண்ட் மாநிலத்தின் உள்ளூர் சுரங்க விபத்து செய்தி; உயிரி
-[skip] வெளிநாட்டுப் பத்திரிகை, தமிழ்நாட்டு அரசு அறிவிப்பு அல்ல, தமி
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: The Madras in Baroda
-[skip] தேசிய அளவிலான சுகாதாரக் குறிப்பை தமிழ்நாட்டுக்கு நேரடிப் பொர
-[skip] நடிகர் வ்யக்തிগত கருத்து / சோசியல் மீடியா சர்ச்சை — செய்தி அ
-[skip] பத்திரிகை குறிப்பைக் கூட்டுவதற்கு மூல உரை முழுமையாக தேவை. தல
+[run] புதியவை 611 → நிகழ்வுகள் 573
+[triage] சேமித்த மதிப்பெண் (547) — புதிய அழைப்பு இல்லை
+[triage] 573 → 80 | காலி: india:3, cinema:3, sports:3, economy:2, jobs:2
+[skip] வெளிநாட்டுத் தொலைக்காட்சி தொடர் — தமிழ்நாட்டு/இந்திய வாசகரின
+[skip] 2027 ஒலிம்பிக் தயாரிப்பு பற்றிய பொதுவான பகுப்பாய்வுக் கட்டுர
+[skip] டெல்லி மேம்பாட்டு ஆணையம் மற்றும் சண்டிகர் CSIR-IMTECH ஆகியவற
+[skip] இரண்டு மூலங்களும் பஞ்சாப் (மொஹாலி) மற்றும் உத்தரப் பிரதேசம் 
+[skip] டெல்லி பல்கலைக்கழகம் மற்றும் அருணாச்சல பிரதேச NIT ஆகியவை தமி
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiJCXQ14i3Gd4X3yeduWS'}
+[தரம்] தமிழ் அல்லாத எழுத்து: ा → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): கர்நாடகாவில் ஆறரை கோடி ஆண்டுகள் பழ
+[tts-edge] 171f74da06ee: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] கர்நாடகாவில் ஆறரை கோடி ஆண்டுகள் பழமையான ஆமை புதைபடிவம் கண்டுபிடிப்பு
+[திருத்தம்] துர்காபூர் எஃகு ஆலையில் விஷவாயு கசிவு, ந → துர்காபூர் எஃகு ஆலையில் விஷவாயு சுவாசித்
+[tts-edge] 80bec6daff01: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] துர்காபூர் எஃகு ஆலையில் விஷவாயு சுவாசித்து நான்கு தொழிலாளர்கள் பலி
+[publish] ஒடிசாவில் ஒன்பது தொழிலாளர்கள் மூச்சுத் திணறி உயிரிழப்பு
+[skip] கன்னட சினிமா (Sandalwood) பற்றிய ஆண்டு இறுதி மதிப்பாய்வு, தம
+[skip] இது மகாராஷ்டிர மாநில சுற்றுலாத் துறையின் உள்ளூர் அரசு அறிவிப
+[skip] இது ஆந்திரப் பிரதேசத்தின் அனகாபள்ளி மாவட்ட பழங்குடி கிராமத்த
+[skip] பஞ்சாப் மாநிலத்துடன் தொடர்புடைய உள்ளூர் நடிகர்/அரசியல்வாதிகள
+[தரம்] தமிழ் அல்லாத எழுத்து: এ; மூலத்தில் இல்லாத எண்: 99 → ஒரு திருத்தம்
+[image] களஞ்சியம் (3 சொல்): பாரத் எலக்ட்ரானிக்ஸ் நிறுவனத்தில் 
+[publish] பாரத் எலக்ட்ரானிக்ஸ் நிறுவனத்தில் பயிற்சியாளர் பணியிடங்கள் - நேரடி நேர்காணல்
+[skip] இது ரிசர்வ் வங்கியின் இரவுநேர மாறு வட்டி மறுவாங்கல் ஏலம் தொட
+[skip] பश்ச்சிம வங்கம் மாநிலத்தின் உள்ளூர் வேலை அறிவிப்பு; தமிழ்நாட
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiJCrF1Ms2PrnTwayE71Q'}
+[skip] தமிழ்நாட்டு வாசகரைப் பாதிக்கும் நிகழ்வு இல்லை — மாநிலம் குறி
+[skip] சினிமாவிற்கான செய்தி அல்ல. 'Dhurandhar' என்ற படம் தமிழ்நாட்ட
+[skip] வெளிநாட்டுத் தலைமுறை விளையாட்டு வীரர்களின் ব্যক্তিগত মতামত —
+[skip] இது பிரதான டீலர்களுக்கான அரசுப் பத்திரங்கள் பிணையான ஏலம் பற்
+[skip] மூலத்தில் போதிய விவரம் இல்லை — தலைப்பு மட்டுமே கிடைத்துள்ளது
+[skip] கர্நாटകத்தின் உள்ளூர் விজ்ঞான আবிষ்கரణம். தமிழ்நாட்டுவாசகருக
+[skip] வதந்தி, ஊகம், மீடியா சர்ச்சை — கிளஸ்டர் பகுப்பினை தவிர்க்க; 
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, உதயநிதி ஸ்டாலின் என்ன பேசி
+[skip] வெளிநாட்டுக் செய்தி — தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல்லை.
 [skip] வெளிநாட்டுத் திரையுலக நபரின் மரணம் — தமிழ்நாட்டு வாசகரின் அன
-[skip] இது ரிசர்வ் வங்கியின் வழக்கமான இடைவங்கி பணப்புழக்க மேலாண்மை 
-[skip] இது அசாம், பீகார், சத்தீஸ்கர், குஜராத் ஆகிய மாநிலங்களின் அரச
-[brief] காலை brief தயார்
-[filler] health கட்டுரை
-[jobs] தொகுப்பு 9
-[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[skip] CRPF is a central force headquartered in Delhi. This is an a
+[skip] ஒடிசா மாநிலத்தின் உள்ளூர் விபத்து — தமிழ்நாட்டுக்கு நேரடித் 
+[skip] வெளிநாட்டுத் தொழிற்சாலை / தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல
+[skip] கன്னட சினிமா — தমிழ்நாட்டுக்கு நேரடித் தொடர்பு இல்லை. தமிழ்ந
+[skip] உத்தரகண்ட மாநிலத்தின் உள்ளூர் வேலைவாய்ப்பு அறிவிப்பு — தமிழ்
+[skip] மகாராஷ்ட்ர மாநிலத்தின் MTDC (महाराष्ट्र पर्यटन विकास निगम) ப
+[skip] வெளிநாட்டு ரயில்வே (கோவா, மகாராஷ்ட்ர) தேர்வ — தமிழ்நாட்டு வா
+[skip] உள్లూర్ అండ్రాప్రదేశ్ రోడ్డు సेवा విషయం — తెలుగు రాష్ట్రం, త
+[image] களஞ்சியம் (2 சொல்): பிஇஎல்-ல் பயிற்சி பொறியாளர் பதவிக்
+[publish] பிஇஎல்-ல் பயிற்சி பொறியாளர் பதவிக்கு விண்ணப்பம் வரவேற்கப்படுகிறது
+[skip] பஞ்சாப் மாநிலத்தைச் சேர்ந்த நபரின் மீதான அமலாக்கத் துறை நடவட
+[திருத்தம்] கேட் 2026 தேர்வு முடிவு வெளியீடு, மதிப்ப → கேட் 2026 முடிவு வெளியீடு, மதிப்பெண் அட்
+[தரம்] தமிழ் அல்லாத எழுத்து: ত → ஒரு திருத்தம்
+[image] களஞ்சியம் (3 சொல்): கேட் 2026 முடிவு வெளியீடு, மதிப்பெ
+[publish] கேட் 2026 முடிவு வெளியீடு, மதிப்பெண் அட்டை பதிவிறக்கம் தொடங்கியது
+[skip] தெலங்கானா மாநிலத்தின் உள்ளூர் வேலைவாய்ப்பு அறிவிப்பு — தமிழ்
+[skip] அறிவிப்பு அல்ல, காலநிலை நிবந்தனை. govt செய்திக்குப் பொருந்தா
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: பாராளுமன்ற குளிர்கால கூட்டத்தொடரில
+[publish] பாராளுமன்ற குளிர்கால கூட்டத்தொடரில் கேள்வி நேரம் சீராக நடைபெற்றது
+[skip] தெலங்கானா / ছत্തीसगढ़ — தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல்ல
+[skip] அரசியல் கூற்று / எதிர்க் கட்சி விமர்சனம் — 'govt' (அரசு அறிவ
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiJDDKQ7TwX1qkstcSoMX'}
+[publish] உணவு விநியோக ஆப்களில் மறைமுகக் கட்டணம் - ராகவ் சட்டா குற்றச்சாட்டு
+[skip] பஞ்சாப் பிராந்திய பாடகர்/நடிகர் தொடர்பான உள்ளூர் அமலாக்கத் த
+[skip] SSC NER (North Eastern Region) தேர்வு — அசாம் மற்றும் வடகிழக
+[skip] இது உத்தரப் பிரதேச மாநில தேர்தலுக்கான காங்கிரஸ் கட்சியின் உள
+[skip] வெளிநாட்டுத் தேர்வு அல்ல; ஆனால் இந்தியா முழுதும் நடக்கும் மத
+[skip] மூலத்தில் இடம், நாடு, இறப்பு எண்ணிக்கை உள்ளிட்ட அடிப்படை விவ
+[skip] முम्बई பல்கலைக்கழகத்தின் முடிவு — மகாராஷ்ட்ரத்தில் அமைந்திரு
+[skip] பஞ்சாபி பாடகர் தொடர்பான அமலாக்கத் துறை சோதனை செய்தி; தமிழ்நா
+[தரம்] தமிழ் அல்லாத எழுத்து: এ → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): பொறியியல் திட்டங்கள் நிறுவனம் பட்ட
+[publish] பொறியியல் திட்டங்கள் நிறுவனம் பட்டதாரி பயிற்சியாளர் நியமனம்
+[skip] மேற்கு வங்காளத்தின் உள்ளூர் அரசியல் செய்தி (அசன்சோல் சுரங்கப
+[skip] மேற்கு வங்காளத்தின் உள்ளூர் அரசியல் சர்ச்சை; தமிழ்நாட்டுடன் 
+[skip] ஜம்மு காஷ்மீர் மாநிலத்தின் உள்ளூர் நிர்வாக ஊழியர் தொடர்பான ச
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: பழங்குடியின பிரச்சினைகள் குறித்து 
+[publish] பழங்குடியின பிரச்சினைகள் குறித்து நாடாளுமன்றத்தில் விவாதம்
+[filler] tech கட்டுரை
 [image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11059 · சென்செக்ஸ் 82515
+[market] தங்கம் 22K ₹11062 · சென்செக்ஸ் 82516
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] 2 அறிவிப்புகள்
-[done] feed 300 · pending 0 · எழுதியவை 9
+[push] subs=6 sent=0 skipped=1 failed=2 err=Device unregistered.
+[done] feed 300 · pending 0 · எழுதியவை 10
