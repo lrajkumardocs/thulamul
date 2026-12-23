@@ -1,22 +1,22 @@
 [fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 26 புதியவை
+[fetch] ET Markets: 24 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 25 புதியவை
-[fetch] Dinamani TN: 30 புதியவை
-[fetch] BBC Tamil: 11 புதியவை
-[fetch] BBC World: 20 புதியவை
-[fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 20 புதியவை
+[fetch] The Hindu TN: 22 புதியவை
+[fetch] Dinamani TN: 29 புதியவை
+[fetch] BBC Tamil: 10 புதியவை
+[fetch] BBC World: 14 புதியவை
+[fetch] Al Jazeera: 24 புதியவை
+[fetch] ESPNcricinfo: 19 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 0 புதியவை
-[fetch] Cinema Express: 23 புதியவை
+[fetch] The Hindu Cinema: 1 புதியவை
+[fetch] Cinema Express: 22 புதியவை
 [fetch] The Hindu Tech: 16 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 10 புதியவை
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 9 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 30 புதியவை
+[fetch] FreeJobAlert: 25 புதியவை
 [fetch] Sarkari Result: 10 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -28,20 +28,20 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 2 புதியவை
-[fetch] The Hindu Legal: 29 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
+[fetch] The Hindu Legal: 28 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 29 புதியவை
+[fetch] The Hindu National: 28 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 30 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 30 புதியவை
+[fetch] Dinamani India: 29 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 6 புதியவை
@@ -56,69 +56,65 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f5fa95f8990>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 30 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f4c68318e90>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 28 புதியவை
+[fetch] Dinamani Govt: 29 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 27 புதியவை
+[fetch] TN Police News: 26 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 727 → நிகழ்வுகள் 654
-[triage] 654 → 77 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiHLsjZnLmLyXu1vV36Ei'}
-[skip] LBSNAA (மசூரி) மற்றும் IIT டெல்லி ஆகியவை தமிழ்நாட்டில் அமைந்
-[skip] வெளிநாட்டு நிறுவனத்தின் (Regenix) தயாரிப்பு அறிவிப்பு. தமிழ்
-[skip] முழு உள்ளடக்கம் இல்லை — தலைப்பு மட்டுமே உள்ளது, செய்திச் சொற
-[skip] வெளிநாட்டுத் தொடர் — தென்னாப்பிரிக்கா உள்ளூர் ODI வசந்த கால 
-[image] களஞ்சியம் (2 சொல்): மேக்கேதாட்டு அணை விவகாரம்: நாடாளும
-[tts-edge] c6a34bd6f6b4: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] மேக்கேதாட்டு அணை விவகாரம்: நாடாளுமன்றத்தில் தமிழக எம்.பி.க்கள் போராட்டம்
-[திருத்தம்] ரஷ்யா உக்ரைன் பாலங்கள் மீதான தாக்குதலை க → ரஷ்யா உக்ரைன் முதல் கிறிஸ்துமஸ் போர்நிறு
-[tts-edge] 80cd6461c4df: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] ரஷ்யா உக்ரைன் முதல் கிறிஸ்துமஸ் போர்நிறுத்தத்திற்கு முன் பாலங்கள் மீதான தாக்குதல்களை அதிகரித்தன
+[run] புதியவை 699 → நிகழ்வுகள் 638
+[triage] 638 → 54 | காலி: india:4, govt:4, crime:4, jobs:3, health:3
+[skip] ராஜஸ்தான் (ஜோத்பூர்) மற்றும் உத்தரப் பிரதேசம் (லக்னோ) பல்கலை
+[skip] உலக சுகாதாரம் பற்றிய பொதுவான தகவல்; தமிழ்நாட்டு வாசகரின் அவச
+[skip] விமர்சனம் மற்றும் கருத்து — செய்திக் கூறுதல் அல்ல। 'CBFC நிர
+[skip] வெளிநாட்டு உள்நாட்டுக் கிரிக்கெட் T20 சিரீஸ் (BBL - Big Bash
+[image] களஞ்சியம் (2 சொல்): பெரு நாட்டில் நிலச்சரிவு, இருபத்து
+[tts-edge] b73f9c10a048: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] பெரு நாட்டில் நிலச்சரிவு, இருபத்து மூன்று பேர் பலி
+[tts-edge] 0eebce158e05: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] கிறிஸ்தவ மதமாற்றியோருக்கான இட ஒதுக்கீட்டை ரத்து செய்த சென்னை உயர்நீதிமன்றம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiHgXhHdiC29LpdY5woh3'}
+[skip] உலக நிகழ்வு என்றாலும் தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: அண்ணன் சீர் திட்டத்தில் எட்டு கிரா
+[publish] அண்ணன் சீர் திட்டத்தில் எட்டு கிராம் தங்க நாணயத்திற்கு பணி ஆணை
+[skip] வெளிநாட்டுத் தயாரிப்பு/ஆயுத விற்பனை அறிவிப்பு — தமிழ்நாட்டு/
+[publish] தமிழகத்தில் 13 இடங்களில் என்ஐஏ சோதனை, தடை செய்யப்பட்ட அமைப்பு தொடர்பு
+[skip] வெளிநாட்டுத் தலைவர்களின் சாதாரণ இருதரப்புச் சந்திப்பு; தமிழ்
+[திருத்தம்] தமிழகத்தில் 5 லட்சம் சிறுமிகளுக்கு கருப் → தமிழகத்தில் 5 லட்சம் சிறுமிகளுக்கு எச்பি
+[தரம்] தமிழ் அல்லாத எழுத்து: ি → ஒரு திருத்தம்
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: தமிழகத்தில் 5 லட்சம் சிறுமிகளுக்கு
+[publish] தமிழகத்தில் 5 லட்சம் சிறுமிகளுக்கு எச்பிவி தடுப்பூசி: அமைச்சர் அருண்ராஜ்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[publish] செர்பியா வெடிவிபத்தில் உயிரிழப்பு எண்ணிக்கை இருபதாக உயர்வு
-[publish] பாசன நீர் கோரி சிதம்பரம், தஞ்சாவூரில் விவசாயிகள் கைது
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] கர்நாடகா மாநிலத்தின் உள்ளூர் நீர்ப் பங்கீடு விவகாரம்; தமிழ்ந
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiHMKXu2yf3LDau5idiJ5'}
-[skip] வெளிநாட்டு அரசியல், சுகாதாரம், நீதிமுறைக் கணக்கு — தமிழ்நாட்
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] வெளிநாட்டுத் தலைமை அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiHMSetRJ31vpFJ8m58PU'}
-[skip] யேமனில் Houthi–அரசு மோதல் — தமிழ்நாட்டுக்கோ இந்திய வாசகருக்க
-[திருத்தம்] சிவகங்கையில் 1,500 ஏக்கர் நெற்பயிர் வாடி → சிவகங்கையில் 1,500 ஏக்கருக்கும் மேற்பட்ட
-[image] களஞ்சியம் (2 சொல்): சிவகங்கையில் 1,500 ஏக்கருக்கும் மே
-[publish] சிவகங்கையில் 1,500 ஏக்கருக்கும் மேற்பட்ட நெற்பயிர் வாடிப்போனது; விவசாயிகள் இழப்பீடு கோரிக்கை
-[skip] வெளிநாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiHMZMfH4skFYhfdqUzK2'}
-[skip] பெய்ரூத் துறைமுகப் வெடிப்பு — 2020ம் ஆண்டு நிகழ்ந்த சம்பவம்.
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான உரை இல்லை - செய்தி
-[skip] வெளிநாட்டுச் சுகாதாரக் நிகழ்வு — தமிழ்நாட்டு/இந்திய வாசகரின்
-[skip] வெளிநாட்டுத் தனிநபர் வழக்கு — தமிழ்நாட்டு/இந்திய வாசகரைப் பா
-[publish] விவசாயிகளைக் கண்டுகொள்ளவில்லை அரசு என அய்யாக்கண்ணு குற்றச்சாட்டு
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[publish] சென்னை தண்ணீர் பற்றி உயர்நீதிமன்றம் முக்கிய கேள்வி எழுப்பியது
-[publish] காவிரி டெல்டா விவசாயிகள் விவகாரத்தில் விஜய் மீது ஸ்டாலின் கடும் விமர்சனம்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiHMvEkdkFLx9ViVtQG8A'}
-[publish] ஸ்பைஸ்ஜெட் தணிக்கையாளர் ராஜினாமா குறித்து செபி விசாரணை
-[comic] கதை: ஓலையின் பின் மௌனம்
-[comic] பலகை 1 தயார்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.97) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-23.png · நாள் 105
-[rasi] ராசிபலன் தயார்
-[market] தங்கம் 22K ₹11063 · சென்செக்ஸ் 82756
+[திருத்தம்] தமிழகத்தில் ஐந்து மருத்துவமனைகளில் காசநோ → தமிழகத்தில் ஐந்து அரசு மருத்துவமனைகளில் 
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: தமிழகத்தில் ஐந்து அரசு மருத்துவமனை
+[publish] தமிழகத்தில் ஐந்து அரசு மருத்துவமனைகளில் காசநோய் உயர் சிகிச்சைப் பிரிவு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiHgw2qmAYmYEyAG1Dh4J'}
+[திருத்தம்] இஸ்ரேல் பிரதமர் கடி ஐசென்கோட், டிரம்பை ம → இஸ்ரேல் பிரதமர் கடி ஐசென்கோட், ட்ரம்பைச்
+[publish] இஸ்ரேல் பிரதமர் கடி ஐசென்கோட், ட்ரம்பைச் சந்திக்க புளோரிடாவுக்கு வந்தார்
+[skip] கர்நாடக மாநிலத்தின் உள்ளூர் அரசியல் — தமிழ்நாட்டுடன் நேரடித்
+[skip] வெளிநாட்டுத் தொழில்நுட்பக் கொள்கைச் சர்ச்சை — தமிழ்நாட்டு/இந
+[skip] வெளிநாட்டுத் தைரியவிவாद — மிஸ்ர் மற்றும் எத்தியோப்பியாவுக்கு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiHh5QEMqhJTBFPfq4Twa'}
+[skip] வெளிநாட்டுப் அரசியல் மற்றும் அன்னிய உதவிக் கொள்கை — தமிழ்நாட
+[image] களஞ்சியம் (2 சொல்): தஞ்சாவூரில் பயிர் நாசத்தால் விவசாய
+[publish] தஞ்சாவூரில் பயிர் நாசத்தால் விவசாயி உயிரிழப்பு, கவலை
+[திருத்தம்] காரைக்கால் விவசாயக் கல்லூரி வங்கிக் கணக் → காரைக்கால் விவசாயக் கல்லூரி வங்கிக் கணக்
+[image] களஞ்சியம் (2 சொல்): காரைக்கால் விவசாயக் கல்லூரி வங்கிக
+[publish] காரைக்கால் விவசாயக் கல்லூரி வங்கிக் கணக்கில் இருந்து ₹2.3 கோடி மோசடி
+[skip] இச்செய்தி பழையது மற்றும் தெளிவற்றது - முகாமைத் தேதி இல்லை, ம
+[publish] சி.எம்.விஜய் வணிக வளாக வழக்கு: தனி நீதிபதி உத்தரவுக்குத் தடை மறுப்பு
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: மதம் மாறியவருக்கு இட ஒதுக்கீடு தொடருமா, நிற்குமா?
+[market] தங்கம் 22K ₹11081 · சென்செக்ஸ் 83278
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] 0 அறிவிப்புகள்
-[done] feed 300 · pending 0 · எழுதியவை 9
+[done] feed 300 · pending 0 · எழுதியவை 10
