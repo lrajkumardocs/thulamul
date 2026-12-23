@@ -333,12 +333,14 @@ def send_push(items, brief_item=None):
         subs = list(db.collection("push").stream())
         if not subs:
             return
-        sent = 0
+        sent = 0; skipped = 0; failed = 0; last_err = ""
+        SITE = "https://thulamul.com/web/"
         for doc in subs:
             d = doc.to_dict() or {}
             topics = set(d.get("topics") or [])
             tok = d.get("token")
             if not tok or not topics:
+                skipped += 1
                 continue
             picks = []
             if brief_item and "front" in topics:
@@ -348,18 +350,34 @@ def send_push(items, brief_item=None):
                 if t in topics or ("front" in topics and it.get("front")):
                     picks.append(it)
             for p in picks[:2]:                      # ஒரு சாதனத்திற்கு ஓட்டத்திற்கு அதிகபட்சம் 2
+                rel = str(p.get("url", "./"))
+                link = SITE + rel[2:] if rel.startswith("./") else (rel if rel.startswith("http") else SITE)
+                title = p["title"][:80]; body = p.get("body", "")[:140]
+                tag = p.get("tag", "thulamul")
                 try:
                     messaging.send(messaging.Message(
-                        data={"title": p["title"][:80], "body": p.get("body", "")[:140],
-                              "url": p.get("url", "./"), "tag": p.get("tag", "thulamul")},
+                        data={"title": title, "body": body, "url": rel, "tag": tag},
                         token=tok,
+                        webpush=messaging.WebpushConfig(
+                            headers={"Urgency": "high", "TTL": "3600"},
+                            notification=messaging.WebpushNotification(
+                                title=title, body=body, tag=tag,
+                                icon=SITE + "icon-192.png", badge=SITE + "icon-192.png",
+                            ),
+                            fcm_options=messaging.WebpushFCMOptions(link=link),
+                        ),
                         android=messaging.AndroidConfig(priority="high"),
                     ))
                     sent += 1
                 except Exception as ex:
-                    if "not-registered" in str(ex) or "invalid" in str(ex).lower():
-                        doc.reference.delete()       # செல்லாத token நீக்கு
-        print(f"[push] {sent} அறிவிப்புகள்")
+                    failed += 1; last_err = str(ex)[:160]
+                    if "not-registered" in str(ex).lower() or "unregistered" in str(ex).lower() or "invalid" in str(ex).lower():
+                        try:
+                            doc.reference.delete()   # செல்லாத token நீக்கு
+                        except Exception:
+                            pass
+        print(f"[push] subs={len(subs)} sent={sent} skipped={skipped} failed={failed}"
+              + (f" err={last_err}" if last_err else ""))
     except Exception as ex:
         print("[push] பிழை", str(ex)[:150])
 
