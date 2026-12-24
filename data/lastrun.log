@@ -1,22 +1,22 @@
-[fetch] RBI: 4 புதியவை
-[fetch] ET Markets: 21 புதியவை
+[fetch] RBI: 2 புதியவை
+[fetch] ET Markets: 22 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 16 புதியவை
-[fetch] Dinamani TN: 29 புதியவை
+[fetch] The Hindu TN: 14 புதியவை
+[fetch] Dinamani TN: 25 புதியவை
 [fetch] BBC Tamil: 9 புதியவை
-[fetch] BBC World: 18 புதியவை
-[fetch] Al Jazeera: 24 புதியவை
-[fetch] ESPNcricinfo: 18 புதியவை
-[fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 0 புதியவை
-[fetch] Cinema Express: 25 புதியவை
-[fetch] The Hindu Tech: 22 புதியவை
+[fetch] BBC World: 22 புதியவை
+[fetch] Al Jazeera: 25 புதியவை
+[fetch] ESPNcricinfo: 16 புதியவை
+[fetch] The Hindu Sport: 29 புதியவை
+[fetch] The Hindu Cinema: 1 புதியவை
+[fetch] Cinema Express: 23 புதியவை
+[fetch] The Hindu Tech: 24 புதியவை
 [fetch] Wired: 30 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 2 புதியவை
-[fetch] The Hindu Health: 7 புதியவை
-[fetch] The Hindu Agriculture: 1 புதியவை
-[fetch] FreeJobAlert: 27 புதியவை
+[fetch] The Hindu Faith: 0 புதியவை
+[fetch] The Hindu Health: 6 புதியவை
+[fetch] The Hindu Agriculture: 3 புதியவை
+[fetch] FreeJobAlert: 21 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -28,15 +28,15 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
-[fetch] The Hindu Legal: 25 புதியவை
+[fetch] Bar and Bench: 3 புதியவை
+[fetch] The Hindu Legal: 27 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
-[fetch] Dinamani Cinema: 27 புதியவை
+[fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 25 புதியவை
+[fetch] The Hindu National: 27 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
@@ -56,65 +56,78 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f51622a92d0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 25 புதியவை
-[fetch] Dinamani Govt: 29 புதியவை
-[fetch] Times Govt Schemes: 18 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f9f23a9ff50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 27 புதியவை
+[fetch] Dinamani Govt: 25 புதியவை
+[fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 23 புதியவை
+[fetch] TN Police News: 24 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 636 → நிகழ்வுகள் 584
-[triage] 584 → 33 | காலி: india:4, crime:4, tn:3, court:3, govt:3
-[skip] IIT புனே மற்றும் IIT காந்திநகர் ஆகியவை தமிழ்நாட்டுக்கு வெளிய
-[skip] மலையாள நடிகைக்குரிய தனிநபர் நேர்காணல். தமிழ்நாட்டு வாசகரைப் 
+[run] புதியவை 634 → நிகழ்வுகள் 587
+[triage] 587 → 82 | காலி: india:4, crime:4, court:3, govt:3, jobs:3
+[திருத்தம்] வெளிநாடு செல்ல விசாரணை நீதிமன்ற அனுமதி வ → வெளிநாடு செல்ல விசாரணை நீதிமன்ற அனுமதி வ
+[தரம்] தமிழ் அல்லாத எழுத்து: द → ஒரு திருத்தம்
+[tts-edge] 0244ed221448: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] வெளிநாடு செல்ல விசாரணை நீதிமன்ற அனுமதி வேண்டாம் என இலாகாபாத் உயர்நீதிமன்றம் உத்தரவு
+[skip] இவை ஹிமாசலப் பிரதேசம் (குல்லு) மற்றும் மகாராஷ்டிரா (தாராஷிவ்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[tts-edge] f011a1c0adcf: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] தனியார் துறை, நீதித்துறையில் இட ஒதுக்கீடு கோரி அன்புமணி தலைமையில் கூட்டம்
-[image] களஞ்சியம் (3 சொல்): அரசு மருத்துவமனைகளை நவீனமயமாக்க 25
-[tts-edge] de66559b9bae: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] அரசு மருத்துவமனைகளை நவீனமயமாக்க 25 ஆண்டு பெருந்திட்டம்
-[image] களஞ்சியம் (2 சொல்): தமிழ்நாட்டில் 31 அரசு மருத்துவமனைக
-[publish] தமிழ்நாட்டில் 31 அரசு மருத்துவமனைகளில் முழு உடல் பரிசோதனை திட்டம்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான உள்ளடக்கம் இல்லை. 
-[skip] தலைப்பு மட்டுமே கொடுக்கப்பட்டுள்ளது; செய்திக்கான விவரங்கள் (
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiKZznqCxMqjxEi4FTRhW'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiKa4DUN9x1u5WM4bC3Su'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiKa7Zvm3LvpzgRmF36fT'}
-[skip] இரண்டு மூலங்களும் தமிழ்நாட்டுடன் தொடர்பில்லாதவை — லோக்பால் ஒ
-[skip] உத்தரப் பிரதேசம் மற்றும் ஹைதராபாத் பகுதிகளின் உள்ளூர் அரசு வ
-[திருத்தம்] இந்திய வீரர் நமன் திர் மீது ஐசிசி அபராதம → இந்திய வீரர் நமன் திர் மீது ஐசிசি அபராதம
-[தரம்] தமிழ் அல்லாத எழுத்து: ি → ஒரு திருத்தம்
-[publish] இந்திய வீரர் நமன் திர் மீது ஐசிசி அபராதம் விதிப்பு
-[skip] சண்டிகர் நகராட்சித் தேர்தல் முடிவு - தமிழ்நாட்டுடன் தொடர்பில
-[skip] இது லடாக்கின் நுப்ரா பள்ளத்தாக்கில் விமான நிலையத்துக்கான நில
-[skip] மத்தியப் பிரதேச மாநிலத்தின் உள்ளூர் நீர்ப்பாசனத் திட்டம் - த
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: ‘Margazhi Matram’ begins in city
-[skip] வெளிநாட்டுப் பத்திரிகை, தமிழ்நாட்டு வாசகர்களுக்கு தேனி அளவில
-[skip] பொதுவான மனோசமூக ஆய்வுக் கட்டுரை — தமிழ்நாட்டு வாசகரைக் குறிப
-[skip] வெளிநாட்டுத் தொலைக்காட்சி ஊடக நிகழ்வு - தமிழ்நாடு அல்லது இந்
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Chennai is no stranger to water scarcity and har
-[skip] வினோதக் கேள்விவிடை — செய்திக் கருத்து அல்ல. தமிழ்நாட்டு வாசக
-[skip] பிற மொழிப் படத்தைப் பற்றிய பழைய நேர்காணல்; தமிழ்நாட்டு வாசகர
-[skip] பொதுவான சுகாதார ஆலோசனை — தமிழ்நாட்டு வாசகரைக் குறிப்பாக பாதி
-[skip] வெளிநாட்டு உள்நாட்டுத் தொடர் — Big Bash League ஆஸ்திரேலிய உள
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Chennai RDCs inspect TNUHDB housing, park, and A
-[skip] வேறு மாநிலச் செய்தி — தெலங்கானா மாநிலத்தின் சித்தூர் மாவட்டம
-[publish] மணிரத்னம் 'இஞ்சி வெள்ளம்' படத்தின் 'கூக்கூ' பாடலில் விஜய் சேதுபதி, சாய் பல்லவி
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Over 65 tonnes of garbage cleared from TNUHDB te
-[skip] இது ரிசர்வ் வங்கியின் அரசுப் பத்திரங்கள் தொடர்பான ப்ரைமரி டீ
-[skip] தமிழ்நாட்டுச் செய்தி — world என்று குறிப்பிடப்பட்டது தவறு. த
-[skip] இது ரிசர்வ் வங்கியின் வழக்கமான கருவூலப் பத்திர ஏல முடிவு தொட
-[editorial] பிழை 'question'
-[market] தங்கம் 22K ₹11130 · சென்செக்ஸ் 82815
+[tts-edge] 8432b03c8189: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] ரியாத் மீது ஹூதி டிரோன் தாக்குதல்; ஹார்முஸ் நீரிணையில் நான்கு கப்பல்கள் தீப்பிடிப்பு
+[திருத்தம்] கிறிஸ்துமஸ் முதல் நிறுத்தத்திற்கு முன் உ → கிறிஸ்துமஸ்休战前 உக்ரைனில் குறைந்தது 20 பே
+[தரம்] தமிழ் அல்லாத எழுத்து: 休前战 → ஒரு திருத்தம்
+[publish] கிறிஸ்துமஸ் போர்நிறுத்தத்திற்கு முன் உக்ரைனில் குறைந்தது 20 பேர் பலி
+[image] களஞ்சியம் (2 சொல்): அமெரிக்கா, சீனா வர்த்தக மோதல் நிறு
+[publish] அமெரிக்கா, சீனா வர்த்தக மோதல் நிறுத்த ஒப்பந்தத்தை ஆறு மாதங்கள் நீட்டிப்பு
+[skip] அமெரிக்க உள்நாட்டு வேளாண் சட்டம் - தமிழ்நாடு/இந்திய வாசகருக்
+[image] களஞ்சியம் (2 சொல்): அமெரிக்கா சீனா வர்த்தகப் போர் நிறு
+[publish] அமெரிக்கா சீனா வர்த்தகப் போர் நிறுத்தத்தை ஆறு மாதம் நீட்டிப்பு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiKwLz3u2ZGuw93eM9yXX'}
+[skip] மூலத்தில் போதிய விவரம் இல்லை; 'முதல்வர் விஜய்' என்ற குறிப்பு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiKwQMyLnfGyL6pVZNMeW'}
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; விவரமான உரை, எண் தரவு, கூற
+[publish] பயிர்க் கடனுக்கு ரூ.17,000 கோடி இலக்கு: கூட்டுறவுத் துறை அரசாணை
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiKwZjDHi7orUsn2LJt9Y'}
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] டாலருக்கு 92.84 ரூபாயாக சரிந்த இந்திய ரூ → டாலருக்கு 92.84 ரூபாயாக சரிந்த இந்திய ரூ
+[தரம்] தமிழ் அல்லாத எழுத்து: ত; மூலத்தில் இல்லாத எண்: 92.84 → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): டாலருக்கு 92.8450 ரூபாயாக சரிந்த இ
+[publish] டாலருக்கு 92.8450 ரூபாயாக சரிந்த இந்திய ரூபாய் மூன்று வாரத் தாழ்வில்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரமான உள்ளடக்கம் இல்லை; 
+[திருத்தம்] எண்ணெய் விலை உயர்வால் இந்திய கடன் பத்திர → எண்ணெய் விலை உயர்வால் இந்திய அரசுக் கடன்
+[image] களஞ்சியம் (3 சொல்): எண்ணெய் விலை உயர்வால் இந்திய அரசுக
+[publish] எண்ணெய் விலை உயர்வால் இந்திய அரசுக் கடன் பத்திர சந்தையில் எச்சரிக்கை
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiKwtNBmr8LDTeFUFqa8h'}
+[skip] இது ஆசியச் சந்தைகள் பற்றிய வழக்கமான சந்தை அறிக்கை; தமிழ்நாடு
+[skip] இது 1992ஆம் ஆண்டு நிகழ்வுகள் பற்றிய பழைய வழக்குகள் தொடர்பான 
+[skip] அமெரிக்கப் பங்குச் சந்தை நிலவரம் பற்றிய செய்தி - தமிழ்நாடு/இ
+[skip] இது புதுச்சேரியின் ஊசுடு மற்றும் பாகூர் ஈரநிலங்கள் பற்றிய மத
+[skip] அமெரிக்க பங்குச் சந்தை நிலவரம் பற்றிய வழக்கமான செய்தி; தமிழ்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; செய்தியின் விவரம், யார் என
+[skip] இது அமெரிக்க பங்குச் சந்தை பற்றிய உள்ளூர் செய்தி; தமிழ்நாடு/
+[திருத்தம்] மருத்துவப் பேராசிரியர் மீதான பாலியல் புக → மருத்துவப் பேராசிரியர் மீதான பாலியல் புக
+[image] களஞ்சியம் (2 சொல்): மருத்துவப் பேராசிரியர் மீதான பாலிய
+[publish] மருத்துவப் பேராசிரியர் மீதான பாலியல் புகார்கள் பொய் என விசாரணை அறிக்கை
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; நிகழ்வு, இடம், தேதி போன்ற 
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiKx4hvCmHdTfgBcMp2DY'}
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்திக்கான விவரங்கள் (எண்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் இல்லை
+[image] களஞ்சியம் (2 சொல்): கிறிஸ்துமஸ், புத்தாண்டு விடுமுறையி
+[publish] கிறிஸ்துமஸ், புத்தாண்டு விடுமுறையில் விமானம், ஆம்னி பேருந்து கட்டணம் கடும் உயர்வு
+[brief] காலை brief தயார்
+[jobs] தொகுப்பு 9
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: பண்டிகை காலத்தில் பயண கட்டணம் ஏன் பன்மடங்கு உயர வேண்டும்?
+[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[market] தங்கம் 22K ₹11202 · சென்செக்ஸ் 82499
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] subs=9 sent=0 skipped=1 failed=0
-[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
-[done] feed 300 · pending 0 · எழுதியவை 5
+[push] subs=10 sent=7 skipped=1 failed=2 err=Device unregistered.
+[done] feed 300 · pending 0 · எழுதியவை 10
