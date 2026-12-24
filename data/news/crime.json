@@ -1,5 +1,453 @@
 [
  {
+  "headline": "கோயம்புத்தூரில் ஐடி பணிப்பெண் கொலை, சந்தேக நபரைத் தேடும் போலீசார்",
+  "lines": [
+   "கோயம்புத்தூரில் ஐடி நிறுவனத்தில் பணிபுரிந்த இளம்பெண் ஒருவர் கொலை செய்யப்பட்டுள்ளார்.",
+   "பாதிக்கப்பட்டவருடன் நட்பு கொண்டிருந்த ஆண் ஒருவர் மீது போலீசாருக்கு சந்தேகம் எழுந்துள்ளது.",
+   "சம்பவத்திற்குப் பிறகு சந்தேக நபர் தப்பி ஓடியுள்ளதாக போலீசார் தெரிவித்துள்ளனர்.",
+   "குற்றம் சாட்டப்பட்டவர் எவ்வாறு தப்பினார் என்பது குறித்து விசாரணை நடைபெற்று வருகிறது.",
+   "சந்தேக நபரைக் கண்டுபிடிக்க போலீசார் பல்வேறு பகுதிகளில் தேடுதல் நடவடிக்கையை தீவிரப்படுத்தியுள்ளனர்."
+  ],
+  "closing": "சம்பவம் தொடர்பான முழு விவரங்கள் இன்னும் அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "கோயம்புத்தூர்",
+   "ஐடி நிறுவனம்",
+   "போலீசார்"
+  ],
+  "confidence": 0.35,
+  "en": {
+   "headline": "Coimbatore IT woman employee murdered, police search for male friend",
+   "lines": [
+    "An IT company employee in Coimbatore has been murdered, police said.",
+    "A male friend of the victim is now a suspect in the case.",
+    "Police said the suspect fled the scene after the incident.",
+    "Investigation is on into how the accused managed to escape.",
+    "Police have intensified search operations across several areas to trace the suspect."
+   ],
+   "closing": "Complete official details of the case are yet to be released."
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "0d40fe545b52",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-24T17:40+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/24/murder-it-woman-kovai-police-searching-friend"
+  ],
+  "image": {
+   "url": "data/bank/crime01.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/0d40fe545b52.mp3",
+  "created_ts": 1798114231.9262106,
+  "status": "published"
+ },
+ {
+  "headline": "தூத்துக்குடியில் 10 கிலோ கொக்கைன் கைப்பற்றம், ஒருவர் கைது",
+  "lines": [
+   "தூத்துக்குடி மாவட்டம் இனிகோ நகரில் சுங்கத்துறை அதிகாரிகள் நடத்திய சோதனையில் 10 கிலோ கொக்கைன் போதைப்பொருள் கைப்பற்றப்பட்டது.",
+   "மீன்பிடி வலைகளுக்கு அடியில் மறைத்து வைக்கப்பட்டிருந்த இந்தப் போதைப்பொருளை அதிகாரிகள் கண்டறிந்தனர்.",
+   "இந்த வழக்கில் ஒருவர் சந்தேக நபராகக் கைது செய்யப்பட்டு, மேலும் விசாரணைக்கு உட்படுத்தப்பட்டுள்ளார்.",
+   "போதைப்பொருள் கடத்தல் தொடர்பாக வேறு யாராவது தொடர்புடையவர்களா என்பதை அதிகாரிகள் ஆராய்ந்து வருகின்றனர்.",
+   "இந்த வழக்கு தொடர்பான கூடுதல் விவரங்களை சுங்கத்துறை அதிகாரிகள் விரைவில் வெளியிடவுள்ளனர்."
+  ],
+  "closing": "கைது செய்யப்பட்டவர் மூலம் விசாரணை தொடர்வதால், இந்தக் கடத்தல் யாருடன் தொடர்புடையது என்பது விரைவில் தெரியவரக்கூடும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": "2026-12-24"
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "தூத்துக்குடி",
+   "இனிகோ நகர்",
+   "சுங்கத்துறை",
+   "கொக்கைன்",
+   "போதைப்பொருள்"
+  ],
+  "confidence": 0.7,
+  "en": {
+   "headline": "Customs seize ten kilograms of cocaine in Thoothukudi, one held",
+   "lines": [
+    "Customs officials conducted a search at Inigo Nagar in Thoothukudi district and seized ten kilograms of cocaine.",
+    "The drugs had been concealed beneath fishing nets before officials discovered them.",
+    "One person has been detained as a suspect in the case and is being questioned further.",
+    "Officials are investigating whether others are linked to the drug trafficking operation.",
+    "Customs officials are expected to release further details of the case soon."
+   ],
+   "closing": "As questioning of the detained person continues, further links in the trafficking network may soon come to light."
+  },
+  "id": "69426623e0c9",
+  "flags": [
+   "single_source"
+  ],
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-24T17:39+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/customs-officials-seize-10-kg-of-cocaine-in-thoothukudi-one-detained/article71851546.ece"
+  ],
+  "image": {
+   "url": "data/bank/crime24.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/69426623e0c9.mp3",
+  "created_ts": 1798114198.5529914,
+  "front_cat": "routine",
+  "image_query": "",
+  "person_en": "",
+  "wiki_subject": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
+  "headline": "முதுமலை புலிகள் காப்பகத்தில் சிறுத்தைகளுக்கு விஷம் வைத்த இருவர் கைது",
+  "lines": [
+   "முதுமலை புலிகள் காப்பகப் பகுதியில் சிறுத்தைகளைக் கொல்வதற்கு விஷம் வைத்ததாகக் கூறி இருவர் கைது செய்யப்பட்டனர்.",
+   "தங்களது நாயைக் கொன்ற சிறுத்தைக்குப் பழிவாங்கும் நோக்கில் நாயின் உடலில் விஷம் கலந்ததாகக் காவல்துறை தெரிவித்தது.",
+   "இந்த விஷம் கலந்த உடலை உண்ட சிறுத்தைகள் உயிரிழந்ததாக வனத்துறை அதிகாரிகள் தெரிவித்தனர்.",
+   "சம்பவம் தொடர்பாக வனத்துறையினர் விசாரணை நடத்தி, குற்றம் சாட்டப்பட்ட இருவரைக் கைது செய்தனர்.",
+   "வழக்கு தொடர்பாக மேலும் விசாரணை நடைபெற்று வருவதாக அதிகாரிகள் தெரிவித்தனர்."
+  ],
+  "closing": "இச்சம்பவம் தொடர்பாக வனவிலங்கு பாதுகாப்புச் சட்டத்தின் கீழ் மேலும் நடவடிக்கை எடுக்கப்படும் என எதிர்பார்க்கப்படுகிறது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "முதுமலை புலிகள் காப்பகம்",
+   "சிறுத்தை",
+   "வனத்துறை",
+   "நீலகிரி மாவட்டம்"
+  ],
+  "confidence": 0.65,
+  "en": {
+   "headline": "Two arrested for poisoning leopards in Mudumalai Tiger Reserve",
+   "lines": [
+    "Two men were arrested for allegedly killing leopards in the Mudumalai Tiger Reserve area.",
+    "Police said the men poisoned the carcass of their dog as revenge against a leopard that had killed it.",
+    "Forest officials said leopards that fed on the poisoned carcass died as a result.",
+    "Forest department officials investigated the incident and arrested the two accused.",
+    "Officials said further investigation into the case is ongoing."
+   ],
+   "closing": "Further action under the Wildlife Protection Act is expected in connection with the case.",
+   "closing_type": "watch"
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "Mudumalai Tiger Reserve",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாவட்டம்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "3d3e38ce9cd6",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-24T17:39+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/two-men-arrested-for-poisoning-killing-leopards-in-mudumalai-tiger-reserve/article71852161.ece"
+  ],
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Tiger_Drinking_Pond_Mudumalai_Mar21_DSC01310.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "credit": "விக்கிமீடியா · Mudumalai National Park",
+   "license": "CC / பொதுச் சொத்து",
+   "page": "https://en.wikipedia.org/wiki/Mudumalai_National_Park",
+   "symbolic": false
+  },
+  "audio": "data/audio/3d3e38ce9cd6.mp3",
+  "created_ts": 1798114150.8290734,
+  "status": "published"
+ },
+ {
+  "headline": "வாழப்பாடி அருகே விபத்தில் இரு பெண்கள் பலி, தாய் மகள் படுகாயம்",
+  "lines": [
+   "சேலம் மாவட்டம் வாழப்பாடி அருகே லாரி மீது வேன் மோதிய விபத்தில் இரண்டு பெண்கள் உயிரிழந்தனர்.",
+   "இதே விபத்தில் தாய் மற்றும் மகள் உள்ளிட்ட மேலும் இருவர் படுகாயமடைந்தனர்.",
+   "காயமடைந்த இருவரும் தற்போது மருத்துவமனையில் சிகிச்சை பெற்று வருகின்றனர்.",
+   "சம்பவம் குறித்து காவல்துறையினர் விபத்து இடத்திற்குச் சென்று விசாரணை நடத்தி வருகின்றனர்.",
+   "விபத்துக்கான முழுமையான காரணம் குறித்து காவல்துறை மேலும் விசாரணை நடத்தி வருகிறது."
+  ],
+  "closing": "விபத்துக்கான சரியான காரணம் மற்றும் காவல்துறையின் விசாரணை முடிவுகள் இன்னும் வெளியாகவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "வாழப்பாடி",
+   "சேலம்",
+   "லாரி",
+   "வேன்",
+   "காவல்துறை"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "Van collides with lorry near Vazhapadi, two women killed",
+   "lines": [
+    "In Salem district near Vazhapadi, a van collided with a lorry killing two women.",
+    "In the same accident, a mother and daughter among two others were critically injured.",
+    "Both injured persons are currently undergoing treatment at a hospital.",
+    "Police rushed to the accident site and are investigating the circumstances of the crash.",
+    "Police are conducting further inquiry to determine the exact cause of the accident."
+   ],
+   "closing": "The exact cause of the accident and the outcome of the police investigation are yet to be made public."
+  },
+  "front_cat": "routine",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "சிலர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "8dd847ddd7d7",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-24T17:36+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/24/horrific-accident-near-vazhapadi-2-women-killed-and-a-mother-daughter-duo-critically-injured-after-a-van-collides-with-a-lorry"
+  ],
+  "image": {
+   "url": "data/bank/crime21.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/8dd847ddd7d7.mp3",
+  "created_ts": 1798114013.0876236,
+  "status": "published"
+ },
+ {
+  "headline": "மாணவிகளுக்குப் பாலியல் தொல்லை, ஆசிரியர் கைது",
+  "lines": [
+   "தூத்துக்குடி மாவட்டம் தாழையூத்து அருகே சத்திரம் பகுதியில் அரசுப் பள்ளி ஆசிரியர் ஒருவர் கைது செய்யப்பட்டார்.",
+   "பதினான்கு மாணவிகளுக்குப் பாலியல் தொல்லை கொடுத்ததாக அவர் மீது புகார் அளிக்கப்பட்டது.",
+   "காவல் துறையினர் புகார் அடிப்படையில் வழக்குப் பதிவு செய்து குற்றம் சாட்டப்பட்ட ஆசிரியரைக் கைது செய்தனர்.",
+   "சிறார் பாதுகாப்புச் சட்டத்தின் கீழ் வழக்குப் பதிவு செய்யப்பட்டதாக காவல் துறை தெரிவித்துள்ளது.",
+   "வழக்கு தொடர்பாக மேலும் விசாரணை நடைபெற்று வருவதாக அதிகாரிகள் தெரிவித்தனர்."
+  ],
+  "closing": "குழந்தைகள் பாதுகாப்புக்கு எதிரான குற்றங்கள் தொடர்பாக உதவிக்குத் தொடர்பு கொள்ள குழந்தைகள் உதவி எண் 1098 பயன்படுத்தலாம்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "தூத்துக்குடி",
+   "தாழையூத்து",
+   "சத்திரம்",
+   "அரசுப் பள்ளி"
+  ],
+  "confidence": 0.6,
+  "en": {
+   "headline": "Government School Teacher Arrested Over Harassment Complaint",
+   "lines": [
+    "A government school teacher was arrested near Sathiram area close to Thalaiyuthu in Thoothukudi district.",
+    "He was accused of sexually harassing fourteen students, according to the complaint filed against him.",
+    "Police registered a case based on the complaint and arrested the accused teacher.",
+    "Police said the case was registered under the child protection law.",
+    "Officials said further investigation into the case is underway."
+   ],
+   "closing": "For help regarding crimes against child safety, the childline number 1098 can be contacted.",
+   "closing_type": "watch"
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "f81f28729a7d",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-24T17:35+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/24/complaint-of-sexual-harassment-against-14-female-students-government-school-teacher-arrested"
+  ],
+  "image": {
+   "url": "data/bank/crime14.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/f81f28729a7d.mp3",
+  "created_ts": 1798113950.6467888,
+  "status": "published"
+ },
+ {
+  "headline": "கோவை சிங்காநல்லூர் சுடுகாட்டில் ஐடி பணியாளர் இளம்பெண் சடலமாக மீட்பு",
+  "lines": [
+   "கோவை சிங்காநல்லூர் பகுதியில் உள்ள சுடுகாட்டில் ஐடி நிறுவனப் பணியாளரான இளம்பெண் ஒருவர் சடலமாக மீட்கப்பட்டார்.",
+   "பிறந்தநாளைக் கொண்டாட அந்த இடத்திற்குச் சென்றதாகத் தகவல்கள் தெரிவிக்கின்றன.",
+   "சம்பவம் குறித்து கோவை காவல்துறை வழக்குப் பதிவு செய்து விசாரணை நடத்தி வருகிறது.",
+   "இந்தச் சம்பவம் தொடர்பாக இதுவரை எவரும் கைது செய்யப்படவில்லை என அதிகாரிகள் தெரிவித்தனர்.",
+   "மேலும் தடய ஆதாரங்களைச் சேகரித்து காவல்துறை விசாரணையைத் தொடர்ந்து நடத்தி வருகிறது."
+  ],
+  "closing": "இச்சம்பவம் தொடர்பான முழு விவரங்கள் காவல்துறை விசாரணைக்குப் பின்னரே தெளிவாக வெளிவரும் என எதிர்பார்க்கப்படுகிறது.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "கோவை",
+   "சிங்காநல்லூர்",
+   "காவல்துறை",
+   "ஐடி பணியாளர்"
+  ],
+  "confidence": 0.45,
+  "en": {
+   "headline": "Young IT employee found dead at Singanallur cremation ground in Coimbatore",
+   "lines": [
+    "A young woman working in an IT company was found dead at a cremation ground in Singanallur, Coimbatore.",
+    "Reports indicate she had gone there to celebrate her birthday.",
+    "Coimbatore police have registered a case and launched an investigation into the incident.",
+    "Officials stated that no arrests have been made so far in connection with the case.",
+    "Police continue to collect forensic evidence as the investigation proceeds."
+   ],
+   "closing": "Full details of the incident are expected to emerge only after the police complete their investigation."
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "10be7c4f4c0a",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-24T17:34+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/24/young-it-woman-who-celebrated-her-birthday-at-the-singanallur-cremation-ground-found-dead"
+  ],
+  "image": {
+   "url": "data/bank/crime03.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/10be7c4f4c0a.mp3",
+  "created_ts": 1798113895.2700233,
+  "status": "published"
+ },
+ {
+  "headline": "கோயம்புத்தூரில் பெண் உடல் மீட்பு, முன்னாள் காதலர் மீது சந்தேகம்",
+  "lines": [
+   "கோயம்புத்தூரில் இளம்பெண் ஒருவரின் உடல் மீட்கப்பட்டதாக காவல்துறை தெரிவித்துள்ளது.",
+   "பாதிக்கப்பட்டவரின் தலைப் பகுதி இதுவரை கண்டுபிடிக்கப்படவில்லை என அதிகாரிகள் தெரிவித்தனர்.",
+   "இறந்தவரின் முன்னாள் காதலர் மீது கொலைச் சந்தேகம் எழுந்துள்ளதாக காவல்துறை கூறியது.",
+   "சம்பவம் தொடர்பாக காவல்துறையினர் விரிவான விசாரணையில் ஈடுபட்டுள்ளனர்.",
+   "சந்தேகத்திற்குரிய நபரைக் கண்டறிந்து கைது செய்ய நடவடிக்கை தொடர்கிறது."
+  ],
+  "closing": "காணாமல் போன தலைப் பகுதியைக் கண்டறியும் முயற்சியிலும், சந்தேகத்திற்குரிய முன்னாள் காதலரைக் கைது செய்யும் முயற்சியிலும் காவல்துறை ஈடுபட்டுள்ளது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": "2026-12-24"
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "கோயம்புத்தூர்",
+   "காவல்துறை",
+   "முன்னாள் காதலர்",
+   "கொலை வழக்கு"
+  ],
+  "confidence": 0.6,
+  "en": {
+   "headline": "Coimbatore woman's body found, ex-boyfriend suspected of murder",
+   "lines": [
+    "Police recovered the body of a young woman in Coimbatore, officials said.",
+    "The victim's head has not yet been found, authorities confirmed.",
+    "Police suspect the victim's former boyfriend in connection with the murder.",
+    "Investigators are conducting a detailed inquiry into the incident.",
+    "Efforts continue to locate the suspect and arrest him."
+   ],
+   "closing": "Police are continuing efforts to find the missing part of the victim's body and to arrest the suspected former boyfriend."
+  },
+  "front_cat": "crime_major",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாவட்டம்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "b439008998f3",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-24T17:34+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece"
+  ],
+  "image": {
+   "url": "data/bank/crime01.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/b439008998f3.mp3",
+  "created_ts": 1798113845.9972281,
+  "status": "published"
+ },
+ {
   "headline": "மருத்துவப் பேராசிரியர் மீதான பாலியல் புகார்கள் பொய் என விசாரணை அறிக்கை",
   "lines": [
    "தமிழ்நாட்டில் உள்ள ஒரு மருத்துவக் கல்லூரியின் இணைப் பேராசிரியர் மீது பாலியல் தொந்தரவு புகார்கள் எழுந்திருந்தன.",
