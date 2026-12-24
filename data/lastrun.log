@@ -1,22 +1,22 @@
 [fetch] RBI: 9 புதியவை
 [fetch] ET Markets: 26 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 21 புதியவை
+[fetch] The Hindu TN: 15 புதியவை
 [fetch] Dinamani TN: 24 புதியவை
-[fetch] BBC Tamil: 12 புதியவை
-[fetch] BBC World: 23 புதியவை
-[fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 18 புதியவை
+[fetch] BBC Tamil: 10 புதியவை
+[fetch] BBC World: 17 புதியவை
+[fetch] Al Jazeera: 23 புதியவை
+[fetch] ESPNcricinfo: 17 புதியவை
 [fetch] The Hindu Sport: 29 புதியவை
-[fetch] The Hindu Cinema: 12 புதியவை
+[fetch] The Hindu Cinema: 11 புதியவை
 [fetch] Cinema Express: 24 புதியவை
 [fetch] The Hindu Tech: 26 புதியவை
-[fetch] Wired: 30 புதியவை
+[fetch] Wired: 28 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 0 புதியவை
 [fetch] The Hindu Health: 9 புதியவை
 [fetch] The Hindu Agriculture: 3 புதியவை
-[fetch] FreeJobAlert: 30 புதியவை
+[fetch] FreeJobAlert: 26 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -28,15 +28,15 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 2 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
@@ -56,8 +56,8 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f67dfa19510>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 30 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f8a15816990>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
 [fetch] Dinamani Govt: 24 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
@@ -65,70 +65,59 @@
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 25 புதியவை
+[fetch] TN Police News: 24 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 691 → நிகழ்வுகள் 639
-[triage] 639 → 65 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiM3hnm2iCuYK6TtmZs8c'}
-[skip] ஆந்திரப் பிரதேசம் (விசாகப்பட்டினம்) மற்றும் அஸ்ஸாம் (காம்ரூப
-[skip] வெளிநாட்டுச் மருத்துவ ஆய்வு — தமிழ்நாட்டு வாசகரின் அவசர நிகழ
-[skip] ஹிந்தி திரைப்படம் — தமிழ்நாட்டு வாசகரின் முதல் முன்னுரிமை அல
-[skip] வெளிநாட்டு உள்নாட்டுத் தொடர் (PSL) மற்றும் வெளிநாட்டுக் கிரி
-[image] களஞ்சியம் (3 சொல்): கோயம்புத்தூரில் இளம் பெண் கொலை; மு
-[tts-edge] 39cc5738b87a: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] கோயம்புத்தூரில் இளம் பெண் கொலை; முன்னாள் காதலனைத் தேடும் காவல்துறை
-[திருத்தம்] கோவை சுடுகாட்டில் தலை இல்லா பெண் சடலம்,  → கோவை சுடுகாட்டில் தலை இல்லாத பெண் சடலம்,
-[image] களஞ்சியம் (3 சொல்): கோவை சுடுகாட்டில் தலை இல்லாத பெண் 
-[tts-edge] 6eb2b2494ac9: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] கோவை சுடுகாட்டில் தலை இல்லாத பெண் சடலம், சந்தேக நபரைத் தேடும் காவல்துறை
-[skip] மூலத்தில் ஒரு பரபரப்பூட்டும் தலைப்பும் ஒரு படக்குறிப்பும் மட
-[திருத்தம்] பாகிஸ்தானில் இறுதிச் சடங்கில் குண்டுவெடி → பாகிஸ்தானில் இறுதிச் சடங்கில் தற்கொலைக் 
-[publish] பாகிஸ்தானில் இறுதிச் சடங்கில் தற்கொலைக் குண்டுவெடிப்பு, 19 பேர் பலி
-[திருத்தம்] கோவை ஐடி பெண் கொலை வழக்கில் முக்கியத் தட → கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கில் முக
-[image] களஞ்சியம் (2 சொல்): கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கி
-[publish] கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கில் முக்கியத் தடயம், டிஜிபி தகவல்
-[skip] உலக அளவிலான போர்/மோதல் செய்திகளில் தமிழ்நாட்டு/இந்திய வாசகரி
-[publish] ஏழு கோயில்களுக்கு நிதி தணிக்கை உத்தரவிட்ட சென்னை உயர்நீதிமன்றம்
-[skip] தென்னாப்பிரிக்காவில் ஜிம்பாப்வே சம்பந்தமான நபர் கொலை — தமிழ்
+[run] புதியவை 661 → நிகழ்வுகள் 609
+[triage] 609 → 44 | காலி: tn:4, india:4, economy:3, govt:3, jobs:3
+[skip] மத்தியப் பிரதேச அரசு வேலைவாய்ப்பு அறிவிப்பு - தமிழ்நாட்டுடன்
+[skip] ஒடிசா மாநிலத்தின் உள்ளூர் சுகாதார விஷயம்; தமிழ்நாட்டுக்கு நே
+[skip] திரை விமர்சனம் — தமிழ்நாட்டு செய்திச் சாளரத்தில் வேண்டாம். வ
+[skip] வெளிநாட்டு உள்நாட்டுத் தொடர் — ஆஸ்திரேலிய உள்நாட்டு ক্রিকெட்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, இடமாற்றம் பெற்ற அதிகாரிகள்
+[திருத்தம்] குட்கா முறைகேடு வழக்கில் விடுதலை மனு: சி → குட்கா முறைகேடு வழக்கில் விடுதலை மனு: சி
+[தரம்] தமிழ் அல்லாத எழுத்து: ি → ஒரு திருத்தம்
+[image] களஞ்சியம் (3 சொல்): குட்கா முறைகேடு வழக்கில் விடுதலை ம
+[tts-edge] ac0d1179597e: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] குட்கா முறைகேடு வழக்கில் விடுதலை மனு: சிபிஐக்கு சிறப்பு நீதிமன்றம் கெடு
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான உள்ளடக்கம் இல்லை -
+[தரம்] தமிழ் அல்லாத எழுத்து: ि → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): எல்என்எஸ் நிறுவன ரூ.5,900 கோடி மோச
+[tts-edge] ce1070d3ed5a: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] எல்என்எஸ் நிறுவன ரூ.5,900 கோடி மோசடி வழக்கில் இருவர் கைது
+[திருத்தம்] மேக்கேதாட்டு அணை ஆய்வு அனுமதியை ரத்து செ → மேக்கேதாட்டு அணை ஆய்வுப் பணி அனுமதியை ரத
+[publish] மேக்கேதாட்டு அணை ஆய்வுப் பணி அனுமதியை ரத்து செய்ய வேண்டும்: மத்திய அமைச்சரிடம் திமுக எம்பிக்கள் வலியுறுத்தல்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMR2zuzeFahFEEd2MbMF'}
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: ரூ.97,060 கோடி மதிப்பீட்டில் புதிய
+[publish] ரூ.97,060 கோடி மதிப்பீட்டில் புதிய முதலீட்டுத் திட்டங்களுக்கு தமிழக அமைச்சரவை ஒப்புதல்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] சிங்கப்பூரின் உள்ளூர் சட்ட ஒழுங்குச் செய்தி. தமிழ்நாடு அல்லத
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiM49JDXWHs4yubx7Gspu'}
-[skip] பெருவின் உள்ளூர் விபத்து — தமிழ்நாடு/இந்தியாவுடன் நேரடித் தொ
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; வழக்கின் விவரங்கள், யார் த
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiM4CUoqwEQxNfpZ5A3og'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiM4FVqvyr8XPczfqyRUR'}
-[skip] மூலத்தில் வழக்கு விவரங்கள், நீதிமன்றப் பெயர், முன்னாள் அமைச்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiM4LUQkQzsan2vVPBaKx'}
-[skip] மூலத்தில் முதல்வரின் பெயர் தவறாகக் (விஜய்) குறிப்பிடப்பட்டுள
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiM4QUZYHQnkMvo8ou8z1'}
-[திருத்தம்] மேக்கேதாட்டு திட்டம் தொடர்பாக மத்திய அமை → மேக்கேதாட்டு அணைத் திட்டம் தொடர்பாக மத்த
-[image] களஞ்சியம் (2 சொல்): மேக்கேதாட்டு அணைத் திட்டம் தொடர்பா
-[publish] மேக்கேதாட்டு அணைத் திட்டம் தொடர்பாக மத்திய அமைச்சரிடம் திமுக எம்.பி.க்கள் மனு
-[skip] தமிழ்நாட்டுச் செய்தி ஆனாலும், தேசிய முக்கியத்துவம் (மத்திய அ
-[skip] வெளிநாட்டுத் தொழில்நுட்ப நிறுவனத்தின் உள்நாட்டு சர்ச்சை — தம
-[skip] வெளிநாட்டுத் தரப்பிலான உள்நாட்டு பாதுகாப்பு நிகழ்வு. ஃபின்லா
-[skip] வெளிநாட்டுத் தரப்பிற்கிற்குப் பொருத்தமான செய்திக்கூட, தமிழ்ந
-[skip] லெபனான் உள் அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவில
-[skip] உலக நிகழ்வு — ஆர்ப் பிளாசீயிஸ் மற்றும் சூடான் மோதல் — தமிழ்ந
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[தரம்] தமிழ் அல்லாத எழுத்து: থশ → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): தமிழ்நாட்டின் நான்கு ஆழ் தொழில்நுட
-[publish] தமிழ்நாட்டின் நான்கு ஆழ் தொழில்நுட்ப நிறுவனங்களுக்கு மத்திய அரசு நிதி உதவி
-[திருத்தம்] 1996 தொகுதி ஐஏஎஸ் அதிகாரிகள் இருவருக்கு  → 1996 தொகுதி ஐஏஎஸ் அதிகாரிகள் இருவருக்குத
-[image] களஞ்சியம் (2 சொல்): 1996 தொகுதி ஐஏஎஸ் அதிகாரிகள் இருவர
-[publish] 1996 தொகுதி ஐஏஎஸ் அதிகாரிகள் இருவருக்குத் தலைமைச் செயலர் தரம்
-[image] களஞ்சியம் (3 சொல்): கோயம்புத்தூர் பெண் கொலை: அன்புமணி 
-[publish] கோயம்புத்தூர் பெண் கொலை: அன்புமணி கண்டனம், அண்ணாமலை கேள்வி
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiM4pvvUgCQx32ke9H95A'}
-[comic] கதை: அரசரின் ஆறுதல் தேடல்
-[comic] பலகை 1 தயார்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.94) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.93) — மீண்டும் வரைகிறேன்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-25.png · நாள் 107
-[rasi] ராசிபலன் தயார்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[publish] கரிவேட்டியில் சிஐஎஸ்எஃப் தாக்குதல்: வேல்முருகன் கண்டனம்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] இலங்கையில் தமிழக மீனவர்கள் கைது தொடர்பாக → இலங்கையில் தமிழக மீனவர்கள் கைது தொடர்பாக
+[publish] இலங்கையில் தமிழக மீனவர்கள் கைது தொடர்பாக ஜெய்சங்கருக்கு தொல்.திருமாவளவன் கடிதம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRRQxDzk6jj7adkorbQ'}
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[publish] மேகதாது அணை தமிழ்நாட்டைப் பாலைவனமாக்கும் என பிரேமலதா எச்சரிக்கை
+[publish] உயர் கல்வியில் மாநில உரிமை பாதுகாக்க வேண்டும்: வீரபாண்டியன் கோரிக்கை
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRePEQKbdEShCDGt6Zk'}
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் இல்லை - ஐந்து வர
+[publish] காவிரி நீர் மேலாண்மை ஆணையக் கூட்டம் டிசம்பர் 30-இல்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRktQW7V6M8oDguo9e9'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRoqdu6fuW4EsUEPzw8'}
+[skip] IIT ஜம்மு மற்றும் NLSIU பெங்களூரு ஆகியவை தமிழ்நாட்டுடன் நேரட
+[skip] ஹரியானா காங்கிரஸ் எம்.பி.க்கள் அறிமுகப்படுத்திய மசோதா தொடர்ப
+[skip] இது மகாராஷ்டிரா மாநிலத்தின் மராத்தா இட ஒதுக்கீடு போராட்டம் த
+[skip] பீகார் மாநிலத்தின் உள்ளூர்ச் சம்பவம் - ஒரு இராணுவ வீரர் சாலை
+[skip] சத்தீஸ்கர் மற்றும் குஜராத் மாநிலங்களின் உள்ளூர் கல்வி நிறுவன
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRtKBTk1Uio6ZioVp1z'}
+[skip] வெளிநாட்டுத் திட்டம் — கல்கத்தா, இந்தியாவின் অন்য மாநிலம். த
+[skip] உலக நிகழ்வு — உக்ரேன்-ரஷ்யாப் போர். தமிழ்நாட்டு/இந்திய வாசகர
+[skip] வேறு மாநிலத்தின் உள்ளூர் விவசாய நীติதம் — தமிழ்நாட்டுக்கு நே
+[skip] பொதுவான கருத்து/தலைப்பரிசயம் — செய்தி அல்ல। குறிப்பிட்ட அரசு
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: மேகதாது அணை: காவிரி நீரும், இரு மாநிலப் போராட்டமும்
 [market] தங்கம் 22K ₹11173 · சென்செக்ஸ் 82141
 [weather] புதுப்பிக்கப்பட்டது
+[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
 [done] feed 300 · pending 0 · எழுதியவை 9
