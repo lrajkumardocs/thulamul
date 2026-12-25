@@ -1,22 +1,22 @@
 [fetch] RBI: 9 புதியவை
-[fetch] ET Markets: 26 புதியவை
+[fetch] ET Markets: 25 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 15 புதியவை
-[fetch] Dinamani TN: 24 புதியவை
+[fetch] The Hindu TN: 9 புதியவை
+[fetch] Dinamani TN: 20 புதியவை
 [fetch] BBC Tamil: 10 புதியவை
-[fetch] BBC World: 17 புதியவை
+[fetch] BBC World: 15 புதியவை
 [fetch] Al Jazeera: 23 புதியவை
-[fetch] ESPNcricinfo: 17 புதியவை
+[fetch] ESPNcricinfo: 16 புதியவை
 [fetch] The Hindu Sport: 29 புதியவை
-[fetch] The Hindu Cinema: 11 புதியவை
+[fetch] The Hindu Cinema: 13 புதியவை
 [fetch] Cinema Express: 24 புதியவை
 [fetch] The Hindu Tech: 26 புதியவை
 [fetch] Wired: 28 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 9 புதியவை
-[fetch] The Hindu Agriculture: 3 புதியவை
-[fetch] FreeJobAlert: 26 புதியவை
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 8 புதியவை
+[fetch] The Hindu Agriculture: 2 புதியவை
+[fetch] FreeJobAlert: 17 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -28,20 +28,20 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
-[fetch] The Hindu Legal: 29 புதியவை
+[fetch] Bar and Bench: 1 புதியவை
+[fetch] The Hindu Legal: 27 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 29 புதியவை
+[fetch] The Hindu National: 27 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 30 புதியவை
+[fetch] Dinamani India: 29 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
@@ -56,68 +56,64 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f8a15816990>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 24 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f6ba3b06750>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 27 புதியவை
+[fetch] Dinamani Govt: 20 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 24 புதியவை
+[fetch] TN Police News: 22 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 661 → நிகழ்வுகள் 609
-[triage] 609 → 44 | காலி: tn:4, india:4, economy:3, govt:3, jobs:3
-[skip] மத்தியப் பிரதேச அரசு வேலைவாய்ப்பு அறிவிப்பு - தமிழ்நாட்டுடன்
-[skip] ஒடிசா மாநிலத்தின் உள்ளூர் சுகாதார விஷயம்; தமிழ்நாட்டுக்கு நே
-[skip] திரை விமர்சனம் — தமிழ்நாட்டு செய்திச் சாளரத்தில் வேண்டாம். வ
-[skip] வெளிநாட்டு உள்நாட்டுத் தொடர் — ஆஸ்திரேலிய உள்நாட்டு ক্রিকெட்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, இடமாற்றம் பெற்ற அதிகாரிகள்
-[திருத்தம்] குட்கா முறைகேடு வழக்கில் விடுதலை மனு: சி → குட்கா முறைகேடு வழக்கில் விடுதலை மனு: சி
-[தரம்] தமிழ் அல்லாத எழுத்து: ি → ஒரு திருத்தம்
-[image] களஞ்சியம் (3 சொல்): குட்கா முறைகேடு வழக்கில் விடுதலை ம
-[tts-edge] ac0d1179597e: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] குட்கா முறைகேடு வழக்கில் விடுதலை மனு: சிபிஐக்கு சிறப்பு நீதிமன்றம் கெடு
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான உள்ளடக்கம் இல்லை -
-[தரம்] தமிழ் அல்லாத எழுத்து: ि → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): எல்என்எஸ் நிறுவன ரூ.5,900 கோடி மோச
-[tts-edge] ce1070d3ed5a: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] எல்என்எஸ் நிறுவன ரூ.5,900 கோடி மோசடி வழக்கில் இருவர் கைது
-[திருத்தம்] மேக்கேதாட்டு அணை ஆய்வு அனுமதியை ரத்து செ → மேக்கேதாட்டு அணை ஆய்வுப் பணி அனுமதியை ரத
-[publish] மேக்கேதாட்டு அணை ஆய்வுப் பணி அனுமதியை ரத்து செய்ய வேண்டும்: மத்திய அமைச்சரிடம் திமுக எம்பிக்கள் வலியுறுத்தல்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMR2zuzeFahFEEd2MbMF'}
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: ரூ.97,060 கோடி மதிப்பீட்டில் புதிய
-[publish] ரூ.97,060 கோடி மதிப்பீட்டில் புதிய முதலீட்டுத் திட்டங்களுக்கு தமிழக அமைச்சரவை ஒப்புதல்
+[run] புதியவை 627 → நிகழ்வுகள் 584
+[triage] 584 → 32 | காலி: india:4, economy:3, jobs:3, health:3, cinema:3
+[skip] நாக்பூர் (IIITN) மற்றும் கோவா (Mormugao Port Authority) ஆகிய
+[skip] பொதுவான சுகாதார ஆய்வுக் கட்டுரை — தமிழ்நாட்டு வாசகரின் அவசர 
+[skip] வெளிநாட்டுத் திரையுலக விமர்சனம். தமிழ்நாட்டு வாசகரைப் பாதிக்
+[skip] வெளிநாட்டுக் கிரிக்கெட் — ஆஸ்திரேலியா vs நিউசிலாந்து சோதனைத்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, நிகழ்வின் சூழல், இடம், தேத
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, போதிய விவரங்கள் இல்லை - மு
+[tts-edge] 6d84d612782a: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] கொளத்தூர் ஆக்கிரமிப்பு வீடுகள் இடிப்பு வழக்கு: உச்ச நீதிமன்றம் இடைக்கால உத்தரவு
+[தரம்] தமிழ் அல்லாத எழுத்து: शस्বযથ → ஒரு திருத்தம்
+[tts-edge] bad9e24ea7ff: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] வங்கதேசின் முன்னாள் பிரதமர் ஷேக் ஹசீனா நாடு திரும்பவுள்ளார்
+[image] களஞ்சியம் (2 சொல்): சட்டம் ஒழுங்கு மோசமடைவதாக உதயநிதி 
+[publish] சட்டம் ஒழுங்கு மோசமடைவதாக உதயநிதி ஸ்டாலின் விமர்சனம்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியின் விவரங்கள் (என்ன
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMkdzuBzeTezSwe89P1w'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMkhEx7pj4BaXjEbFCMf'}
+[skip] AIIMS தியோகர் (ஜார்கண்ட்) மற்றும் கேரள பல்கலைக்கழக வேலைவாய்ப
+[skip] இது மகாராஷ்டிரா தானேயில் நடந்த உள்ளூர் குற்றச் சம்பவம்; தமிழ
+[skip] சத்தீஸ்கர் மாநில உள்ளூர் அரசியல் நிகழ்வு - தமிழ்நாட்டுடன் நே
+[skip] ஆந்திரப் பிரதேசத்தின் நந்தியால் மாவட்டத்தில் நடக்கும் உள்ளூர
+[image] களஞ்சியம் (2 சொல்): பேங்க் ஆஃப் பரோடாவில் ஐந்து உயர்பத
+[publish] பேங்க் ஆஃப் பரோடாவில் ஐந்து உயர்பதவி காலியிடங்களுக்கு விண்ணப்பம்
+[skip] ஒடிசா மாநிலத்துக்கான உள்ளூர் ரயில்வே/தொழில்துறைத் திட்ட அறிவ
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; GQG நிறுவனத்தின் முதலீடு ம
+[skip] மூல உரை தமிழ்நாட்டு அரசு அறிவிப்பு அல்ல; ஆங்கிலப் பத்திரிகைய
+[skip] டெல்லி உயர்நீதிமன்ற முன்னாள் நீதிபதி மத்தியஸ்தக் கவுன்சில் த
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[publish] கரிவேட்டியில் சிஐஎஸ்எஃப் தாக்குதல்: வேல்முருகன் கண்டனம்
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[திருத்தம்] இலங்கையில் தமிழக மீனவர்கள் கைது தொடர்பாக → இலங்கையில் தமிழக மீனவர்கள் கைது தொடர்பாக
-[publish] இலங்கையில் தமிழக மீனவர்கள் கைது தொடர்பாக ஜெய்சங்கருக்கு தொல்.திருமாவளவன் கடிதம்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRRQxDzk6jj7adkorbQ'}
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[publish] மேகதாது அணை தமிழ்நாட்டைப் பாலைவனமாக்கும் என பிரேமலதா எச்சரிக்கை
-[publish] உயர் கல்வியில் மாநில உரிமை பாதுகாக்க வேண்டும்: வீரபாண்டியன் கோரிக்கை
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRePEQKbdEShCDGt6Zk'}
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் இல்லை - ஐந்து வர
-[publish] காவிரி நீர் மேலாண்மை ஆணையக் கூட்டம் டிசம்பர் 30-இல்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRktQW7V6M8oDguo9e9'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRoqdu6fuW4EsUEPzw8'}
-[skip] IIT ஜம்மு மற்றும் NLSIU பெங்களூரு ஆகியவை தமிழ்நாட்டுடன் நேரட
-[skip] ஹரியானா காங்கிரஸ் எம்.பி.க்கள் அறிமுகப்படுத்திய மசோதா தொடர்ப
-[skip] இது மகாராஷ்டிரா மாநிலத்தின் மராத்தா இட ஒதுக்கீடு போராட்டம் த
-[skip] பீகார் மாநிலத்தின் உள்ளூர்ச் சம்பவம் - ஒரு இராணுவ வீரர் சாலை
-[skip] சத்தீஸ்கர் மற்றும் குஜராத் மாநிலங்களின் உள்ளூர் கல்வி நிறுவன
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiMRtKBTk1Uio6ZioVp1z'}
-[skip] வெளிநாட்டுத் திட்டம் — கல்கத்தா, இந்தியாவின் অন்য மாநிலம். த
-[skip] உலக நிகழ்வு — உக்ரேன்-ரஷ்யாப் போர். தமிழ்நாட்டு/இந்திய வாசகர
-[skip] வேறு மாநிலத்தின் உள்ளூர் விவசாய நীติதம் — தமிழ்நாட்டுக்கு நே
-[skip] பொதுவான கருத்து/தலைப்பரிசயம் — செய்தி அல்ல। குறிப்பிட்ட அரசு
-[cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: மேகதாது அணை: காவிரி நீரும், இரு மாநிலப் போராட்டமும்
-[market] தங்கம் 22K ₹11173 · சென்செக்ஸ் 82141
+[skip] வெளிநாட்டுத் தொகுப்பறிக்கை மற்றும் சர்வதேச மாநாட்டு — தமிழ்ந
+[skip] வாரணாசியில் நடக்கும் கலை நிகழ்வு. சினிமாச் செய்திக் குறிப்பு
+[skip] கிரிக்கெட் T20 தொடர் — இந்தியா vs இலங்கை. விளையாட்டுக் குறிப
+[skip] world செய்திக் கோட்டை தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
+[skip] வேறு மாநிலத்தின் உள்ளூர் விவசாய உபद்రவம். தமிழ்நாட்டு வாசகரை
+[publish] ஈரான் மீது நடவடிக்கை இல்லை என டிரம்ப் அறிவிப்பு, எண்ணெய் விலை சரிவு
+[skip] வெளிநாட்டுச் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவில
+[skip] வெளிநாட்டுத் திரையுலகம் — மലയாளப் படம். தமிழ்நாட்டு வாசகரின்
+[skip] வெளிநாட்டுத் தொடர் — தென்னாப்பிரிக்கா vs இங்கிலாந்து கிரிக்க
+[brief] காலை brief தயார்
+[jobs] தொகுப்பு 2
+[தரம்] பழையவை: 0 திருத்தம், 1 நீக்கம்
+[market] தங்கம் 22K ₹11186 · சென்செக்ஸ் 82141
 [weather] புதுப்பிக்கப்பட்டது
-[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
-[done] feed 300 · pending 0 · எழுதியவை 9
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
+  warnings.warn(message, FutureWarning)
+[push] subs=8 sent=6 skipped=1 failed=1 err=Device unregistered.
+[done] feed 300 · pending 0 · எழுதியவை 5
