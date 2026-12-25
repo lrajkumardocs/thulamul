@@ -1,50 +1,50 @@
-[fetch] RBI: 9 புதியவை
-[fetch] ET Markets: 25 புதியவை
+[fetch] RBI: 10 புதியவை
+[fetch] ET Markets: 14 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 14 புதியவை
-[fetch] Dinamani TN: 28 புதியவை
+[fetch] The Hindu TN: 22 புதியவை
+[fetch] Dinamani TN: 27 புதியவை
 [fetch] BBC Tamil: 10 புதியவை
-[fetch] BBC World: 14 புதியவை
-[fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 15 புதியவை
-[fetch] The Hindu Sport: 29 புதியவை
-[fetch] The Hindu Cinema: 13 புதியவை
+[fetch] BBC World: 18 புதியவை
+[fetch] Al Jazeera: 22 புதியவை
+[fetch] ESPNcricinfo: 14 புதியவை
+[fetch] The Hindu Sport: 30 புதியவை
+[fetch] The Hindu Cinema: 14 புதியவை
 [fetch] Cinema Express: 26 புதியவை
 [fetch] The Hindu Tech: 22 புதியவை
-[fetch] Wired: 26 புதியவை
+[fetch] Wired: 23 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 14 புதியவை
-[fetch] The Hindu Agriculture: 1 புதியவை
-[fetch] FreeJobAlert: 11 புதியவை
-[fetch] Sarkari Result: 10 புதியவை
+[fetch] The Hindu Health: 11 புதியவை
+[fetch] The Hindu Agriculture: 0 புதியவை
+[fetch] FreeJobAlert: 7 புதியவை
+[fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
-[fetch] Dinamani Health: 1 புதியவை
+[fetch] Dinamani Health: 0 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
 [fetch] ICAR: 0 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
 [fetch] Bar and Bench: 2 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
-[fetch] TechCrunch: 20 புதியவை
+[fetch] TechCrunch: 15 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
-[fetch] Indian Express India: 30 புதியவை
+[fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
 [fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
-[fetch] Indian Express Cinema: 2 புதியவை
+[fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
 [fetch] Sportstar: 30 புதியவை
@@ -56,56 +56,54 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f99f263c350>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 30 புதியவை
-[fetch] Dinamani Govt: 28 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f077cd56f50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
+[fetch] Dinamani Govt: 27 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 21 புதியவை
+[fetch] TN Police News: 23 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 694 → நிகழ்வுகள் 634
-[triage] 634 → 69 | காலி: india:4, health:3, cinema:3, sports:3, economy:2
-[skip] பொதுவான சுகாதார அறிவுரைச் செய்தி — தமிழ்நாட்டுக்கு நேரடித் த
-[skip] திரை விமர்சனம் — தமிழ்நாட்டு வாசகரின் அன்றாட செய்திக்கு பொரு
-[skip] வெளிநாட்டுத் தொடர் (ইংল্যান্ড vs தென்னாফ্রிக்கா)—தமிழ்நாடு/இ
-[image] களஞ்சியம் (2 சொல்): கோவையில் தலை இல்லாத பெண் சடலம், வி
-[tts-edge] 0fc40581d56f: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] கோவையில் தலை இல்லாத பெண் சடலம், விசாரணை தீவிரம்
-[image] களஞ்சியம் (2 சொல்): கன்னியாகுமரி தேரூர் அருகே நபர் அரி
-[tts-edge] 65e39453cc85: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] கன்னியாகுமரி தேரூர் அருகே நபர் அரிவாளால் வெட்டிக் கொலை
-[publish] எத்தியோப்பியா எல்லையில் சூடான் ராணுவம் RSF படைகளுடன் மோதல்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, முழு உரை இல்லை என்பதால் து
-[திருத்தம்] காசாவில் சிறைபிடிக்கப்பட்ட இஸ்ரேலிய வீரர → காசாவில் சிறைபிடிக்கப்பட்ட இஸ்ரேலிய வீரர
-[publish] காசாவில் சிறைபிடிக்கப்பட்ட இஸ்ரேலிய வீரரை இஸ்ரேலிய படையே கொன்றிருக்கலாம் என விசாரணை முடிவு
-[image] களஞ்சியம் (3 சொல்): ஏற்காடு மலைப்பாதையில் சிறுமி கொலை,
-[publish] ஏற்காடு மலைப்பாதையில் சிறுமி கொலை, தாய் உள்ளிட்டு இருவர் கைது
-[திருத்தம்] சீனாவுக்கு ஏஐ சிப் ஏற்றுமதிக் கட்டுப்பாட → சீனாவுக்கு ஏআई சிப் ஏற்றுமதிக் கட்டுப்பா
-[தரம்] தமிழ் அல்லாத எழுத்து: ईআ → ஒரு திருத்தம்
-[publish] சீனாவுக்கு செயற்கை நுண்ணறிவு சிப் ஏற்றுமதிக் கட்டுப்பாடு மசோதாவில் டிரம்ப் கையெழுத்து
-[image] களஞ்சியம் (3 சொல்): உளுந்தூர்பேட்டை அருகே கார் லாரி மீ
-[publish] உளுந்தூர்பேட்டை அருகே கார் லாரி மீது மோதல், ஒருவர் பலி, மூவர் காயம்
-[publish] அமெரிக்க துருப்புகளுக்கான செலவை ஜப்பான் பதிவு அளவில் உயர்த்தியது
-[publish] இலங்கைத் தமிழ் அகதிகளுக்கு குடியுரிமை வழி இல்லை என வெளியுறவுச் செயலாளர் தெரிவிப்பு
-[skip] சத்தீஸ்கர் மாநில பல்கலைக்கழகத்தின் உள்ளூர் வேலைவாய்ப்பு அறிவ
-[skip] AIIMS பில்காஸ்பூர் (இமாச்சலப் பிரதேசம்) மற்றும் CSIR-IIIM (ஜ
-[skip] கர்நாடகாவின் உள்ளூர் பண்பாட்டு விருது அறிவிப்பு, தமிழ்நாட்டு
-[skip] உத்தரப் பிரதேச மாநிலத்தின் உள்ளூர் அரசியல் குற்றச்சாட்டு செய
-[skip] கர்நாடகத்தின் உள்ளூர் விவசாயிகள் கடன் தொல்லை சம்பவம் - தமிழ்
-[skip] இது உத்தரப் பிரதேச மாநிலத்தின் உள்ளூர் அரசியல் மற்றும் கோயில
-[skip] இது வரவிருக்கும் பட்ஜெட் குறித்த கருத்துக் கட்டுரை; உண்மையான
-[skip] ஹரியாணாவின் உள்ளூர் விவசாய நடைமுறை. தமிழ்நாட்டுக்கு நேரடித் 
-[skip] வெளிநாட்டுச் சுகாதாரக் குறிப்பு — தமிழ்நாட்டு/இந்திய வாசகரின
-[skip] வெளிநாட்டுப் படம் பற்றிய விமர்சனம். தமிழ்நாட்டு வாசகரின் அன்
-[skip] ஆங்கிலேய உள்நாட்டு கிரிக்கெட் — தமிழ்நாட்டு/இந்திய வாசகர்களு
-[திருத்தம்] அடுத்த மாதம் ரூபாய் மதிப்பு 92 முதல் 94  → அடுத்த மாதம் ரூபாய் 92-94 வரை இருக்கும் 
-[publish] அடுத்த மாதம் ரூபாய் 92-94 வரை இருக்கும் என யூனியன் வங்கி கணிப்பு
-[filler] health கட்டுரை
+[run] புதியவை 632 → நிகழ்வுகள் 581
+[triage] 581 → 64 | காலி: india:4, cinema:3, sports:3, govt:2, jobs:2
+[skip] வெளிநாட்டுத் தொடர் — தென்னாபிரிக்கா vs இந்தியா T20I போட்டி. 
+[skip] திரை விமர்சனம் — தமிழ் செய்திக்கான விதிப்படி, திரைப்படத்தின்
+[skip] ஜெய்ப்பூர் மற்றும் ஜபல்பூர் பல்கலைக்கழகங்களின் உள்ளூர் வேலைவ
+[திருத்தம்] வெற்றி தமிழ்நாடு திருவிழாவிற்கு தென் மாந → வெற்றி தமிழ்நாடு திருவிழாவிற்குத் தென் ம
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: வெற்றி தமிழ்நாடு திருவிழாவிற்குத் 
+[tts-edge] e0c649c8e980: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] வெற்றி தமிழ்நாடு திருவிழாவிற்குத் தென் மாநில முதல்வர்களை அழைத்த விஜய்; சிவகுமார் பங்கேற்பை உறுதிசெய்தார்
+[திருத்தம்] ஒரே நேரத் தேர்தல் மசோதா குழு காலஅவகாசம்  → ஒரே நேரத் தேர்தல், உயர்கல்வி மசோதாக்கள்:
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: ஒரே நேரத் தேர்தல், உயர்கல்வி மசோதா
+[tts-edge] cb2824b5f46e: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] ஒரே நேரத் தேர்தல், உயர்கல்வி மசோதாக்கள்: ஜேபிசி காலஅவகாசம் நீட்டிப்பு மக்களவையில் டிசம்பர் 28-ல்
+[skip] புதுதில்லி மற்றும் மகாராஷ்டிரா மாநிலங்களின் உள்ளூர் அரசு வேல
+[image] களஞ்சியம் (2 சொல்): வடகிழக்கு மாநில இரயில்களில் போதைப்
+[publish] வடகிழக்கு மாநில இரயில்களில் போதைப்பொருள் தடுப்புப் படை பரிசோதனை
+[skip] பஞ்சாப் மாநில சட்டமன்றத் தேர்தலுக்கான காங்கிரஸ் வேட்பாளர் பட
+[திருத்தம்] தமிழ்நாட்டுக்கு நன்மை செய்யும் நடவடிக்கை → வெற்றி தமிழ்நாடு திருவிழாவுக்கு விஜய் தெ
+[தரம்] தமிழ் அல்லாத எழுத்து: ि় → ஒரு திருத்தம்
+[நகல்] ஏற்கனவே வெளியானது: வெற்றி தமிழ்நாடு திருவிழாவிற்குத் தென் மாநில முதல்வர்களை அழை
+[skip] உகாண்டா/காங்கோ সীমைப் பகுதியின் உள்ளூர் ஆरோग्य நிலை. தமிழ்நா
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiNtXqH2DFzwiBPgXJUoK'}
+[திருத்தம்] ஸ்ரேயங்கா பாட்டீல் பெண்கள் லிஸ்ட்-ஏ ஒரு  → ஸ்ரேயங்கா பாட்டீல் பெண்கள் லிஸ்ட்-ஏ கிரி
+[publish] ஸ்ரேயங்கா பாட்டீல் பெண்கள் லிஸ்ட்-ஏ கிரிக்கெட்டில் ஓவரில் அதிக ரன்கள் அடித்தார்
+[skip] திரைவிமர்சனம் — தமிழ்நாட்டு வாசகரின் அன்றாட தகவலுக்குப் பொரு
+[skip] பிற மாநில/தேசிய நாடாளுமன்ற நடைமுறைக்குரிய செய்தி. தமிழ்நாட்ட
+[skip] கர்நாடக மாநிலத்தின் உள்ளூர் நிறைவேற்றுத் தகவல்; தமிழ்நாட்டுக
+[skip] வெளிநாட்டுக் கிரிக்கெட் — ஆங்கிலேய அணির உள்ளூர் நடவடிக்கை. த
+[skip] திரை விமர்சனம் — தமிழ்நாட்டு வாசகரின் அன்றாட நடவடிக்கைக்குப்
+[filler] tech கட்டுரை
 [image] 1 பொருந்தாத படம் மாற்றப்பட்டது
 [market] தங்கம் 22K ₹11186 · சென்செக்ஸ் 82141
 [weather] புதுப்பிக்கப்பட்டது
-[done] feed 300 · pending 0 · எழுதியவை 10
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
+  warnings.warn(message, FutureWarning)
+[push] subs=7 sent=0 skipped=1 failed=0
+[image] 2 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
+[done] feed 300 · pending 0 · எழுதியவை 4
