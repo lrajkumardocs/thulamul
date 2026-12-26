@@ -1,20 +1,20 @@
 [fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 12 புதியவை
+[fetch] ET Markets: 16 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 13 புதியவை
-[fetch] Dinamani TN: 27 புதியவை
-[fetch] BBC Tamil: 9 புதியவை
-[fetch] BBC World: 12 புதியவை
-[fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 12 புதியவை
-[fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 13 புதியவை
-[fetch] Cinema Express: 27 புதியவை
-[fetch] The Hindu Tech: 16 புதியவை
+[fetch] The Hindu TN: 22 புதியவை
+[fetch] Dinamani TN: 23 புதியவை
+[fetch] BBC Tamil: 11 புதியவை
+[fetch] BBC World: 10 புதியவை
+[fetch] Al Jazeera: 24 புதியவை
+[fetch] ESPNcricinfo: 14 புதியவை
+[fetch] The Hindu Sport: 29 புதியவை
+[fetch] The Hindu Cinema: 11 புதியவை
+[fetch] Cinema Express: 26 புதியவை
+[fetch] The Hindu Tech: 15 புதியவை
 [fetch] Wired: 22 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 8 புதியவை
+[fetch] The Hindu Health: 11 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
@@ -28,16 +28,16 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 6 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
 [fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
-[fetch] TechCrunch: 14 புதியவை
+[fetch] TechCrunch: 15 புதியவை
 [fetch] The Verge: 10 புதியவை
 [fetch] The Hindu National: 29 புதியவை
-[fetch] NDTV India: 19 புதியவை
+[fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
@@ -47,7 +47,7 @@
 [fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
-[fetch] Sportstar: 29 புதியவை
+[fetch] Sportstar: 30 புதியவை
 [fetch] Olympics India: பிழை HTTPSConnectionPool(host='olympics.com', port=443): Read timed out. (read timeout=20)
 [fetch] Hindu Tamil TN: 0 புதியவை
 [fetch] PIB Releases: 0 புதியவை
@@ -56,61 +56,63 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fba92e46b10>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7ff74b44ac50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 27 புதியவை
+[fetch] Dinamani Govt: 23 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 10 புதியவை
-[fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 617 → நிகழ்வுகள் 564
-[triage] 564 → 73 | காலி: india:3, economy:3, jobs:3, cinema:3, sports:3
-[skip] வெளிநாட்டுத் தொடர் — Vijay Hazare Trophy என்பது இந்திய உள்நா
-[skip] AIIMS ரிஷிகேஷ் மற்றும் IIT கரக்பூர் ஆகியவை தமிழ்நாட்டுடன் தொ
-[skip] வெளிநாட்டுப் படம் (ஆங்கிலப் படம்), தமிழ்நாட்டு வாசகரின் அறிய
-[திருத்தம்] பிரேசிலில் முதியோர் இல்லத்தில் தீ விபத்த → பிரேசிலில் முதியோர் இல்லத்தில் தீ விபத்த
-[tts-edge] f8ff97e1807b: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] பிரேசிலில் முதியோர் இல்லத்தில் தீ விபத்து — பதினான்கு பேர் பலி
+[fetch] TN Police News: 24 புதியவை
+[fetch] Times Chennai Crime: 18 புதியவை
+[run] புதியவை 630 → நிகழ்வுகள் 572
+[triage] 572 → 31 | காலி: india:3, jobs:3, cinema:3, economy:2, health:2
+[skip] இது மகாராஷ்டிரா மாநிலத்தில் உள்ள பல்கலைக்கழகத்தின் உள்ளூர் வ
+[skip] வித்தியாசமான பார்வை, நடிகரின் அரசியல் நிலைப்பாடு, திரைக்கதைச
+[திருத்தம்] கோயம்புத்தூர் தகவல் தொழில்நுட்ப ஊழியர் க → கோயம்புத்தூர் தகவல் தொழில்நுட்ப ஊழியர் க
+[image] களஞ்சியம் (3 சொல்): கோயம்புத்தூர் தகவல் தொழில்நுட்ப ஊழ
+[tts-edge] 4471958a5287: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] கோயம்புத்தூர் தகவல் தொழில்நுட்ப ஊழியர் கொலை வழக்கு: வளங்குளம் ஏரியில் வெட்டப்பட்ட தலை மீட்கப்பட்டது
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiQd2VZJx6S9LFzs13dCd'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiQd5VPUaMeqTSva36HcZ'}
+[image] களஞ்சியம் (2 சொல்): அண்ணன் சீர் திட்டம்: சேலை கொள்முதல
+[tts-edge] cd02e7fc0804: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] அண்ணன் சீர் திட்டம்: சேலை கொள்முதலில் டெண்டர் முறை குறித்து நெசவாளர்கள் கேள்வி
+[திருத்தம்] ஏன்னூர் முதல் புதுச்சேரி கடல் இணைப்புத்  → ஏன்னூர்–புதுச்சேரி கடல் இணைப்புத் திட்டத
+[publish] ஏன்னூர்–புதுச்சேரி கடல் இணைப்புத் திட்டத்தைக் கைவிட அன்புமணி ராமதாஸ் கோரிக்கை
+[திருத்தம்] மதுரையில் வெற்றி தமிழ்நாடு திருவிழா, தென → மதுரையில் வெற்றி தமிழ்நாடு திருவிழா; தென
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: மதுரையில் வெற்றி தமிழ்நாடு திருவிழ
+[publish] மதுரையில் வெற்றி தமிழ்நாடு திருவிழா; தென் மாநில முதல்வர்களுக்கு விஜய் அழைப்பு
+[திருத்தம்] பொங்கல் விழாவுக்கு முப்பத்தேழு கோடி செலவ → பொங்கல் விழாவுக்கு முப்பத்தேழு கோடி செலவ
+[publish] பொங்கல் விழாவுக்கு முப்பத்தேழு கோடி செலவு: விஜய் (தவெக) சார்லஸ் மார்ட்டின் குற்றச்சாட்டு
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[tts-edge] 4d4bb7c82c98: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] போக்கோ ஹராம் தாக்குதலில் 56 சாட் வீரர்கள் பலி
-[தரம்] தமிழ் அல்லாத எழுத்து: র → ஒரு திருத்தம்
-[publish] கோயம்புத்தூர் இளைஞர்கள் நால்வர் பவானி ஆற்றில் மூழ்கி உயிரிழப்பு
-[திருத்தம்] சீர்காழி அருகே வேன் வாய்க்காலில் கவிழ்ந் → சிர்காழி அருகே வேன் வாய்க்காலில் கவிழ்ந்
-[publish] சிர்காழி அருகே வேன் வாய்க்காலில் கவிழ்ந்து ஐந்து பேர் காயம்
-[image] களஞ்சியம் (2 சொல்): கன்னியாகுமரியில் தொழிலாளி கொலை, ஐந
-[publish] கன்னியாகுமரியில் தொழிலாளி கொலை, ஐந்து பேர் கைது
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; விரிவான செய்தி உரை இல்லை. 
-[skip] மூலத்தில் ஒரே வரித் தலைப்பு மட்டுமே உள்ளது; இடம், நபர் விவரம
-[image] களஞ்சியம் (3 சொல்): போலி பாஸ்போர்ட் வழக்கில் கைதான அமெ
-[publish] போலி பாஸ்போர்ட் வழக்கில் கைதான அமெரிக்கர் காவலில் இருந்து தப்பி கடலூரில் பிடிபட்டார்
-[திருத்தம்] இடஒதுக்கீடு அரசாணைகள் மீறினால் நீதிமன்றம → இடஒதுக்கீடு அரசாணைகளில் அரசியலமைப்புக்கு
-[image] களஞ்சியம் (2 சொல்): இடஒதுக்கீடு அரசாணைகளில் அரசியலமைப்
-[publish] இடஒதுக்கீடு அரசாணைகளில் அரசியலமைப்புக்கு முரணாக இருந்தால் நீதிமன்றம் மௌனமாக இருக்காது - நீதிபதி சுவாமிநாதன்
-[திருத்தம்] கோயம்புத்தூர் தொழில்நுட்பப் பணியாளர் கொல → கோயம்புத்தூர் தொழில்நுட்பப் பணியாளர் கொல
-[நகல்] ஏற்கனவே வெளியானது: கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கு: சஞ்சய் கைது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiQ6WDiEodAq8rvLeZ3WK'}
-[திருத்தம்] உளுந்தூர்பேட்டையில் தப்பியோடிய அமெரிக்க  → உளுந்தூர்பேட்டையில் தப்பியோடிய அமெரிக்கக
-[image] களஞ்சியம் (3 சொல்): உளுந்தூர்பேட்டையில் தப்பியோடிய அமெ
-[publish] உளுந்தூர்பேட்டையில் தப்பியோடிய அமெரிக்கக் கைதி காவல்துறையினரிடம் பிடிபட்டார்
-[skip] மூலத்தில் ஒரே தலைப்பு வரி மற்றும் அதிகாரி பெயர் மட்டுமே உள்ள
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, சம்பவம் குறித்த விவரமான உண
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, சம்பவம் தொடர்பான விவரங்கள்
-[publish] திருப்பதியில் கூட்டம் அதிகரிப்பு, விஐபி தரிசனம் மூன்று நாள் ரத்து
-[தரம்] தமிழ் அல்லாத எழுத்து: ন → ஒரு திருத்தம்
-[publish] பெண்கள் லிஸ்ட் ஏ கிரிக்கெட்டில் உலக சாதனை
-[filler] economy கட்டுரை
+[skip] மூலத்தில் ஒரு வரி மட்டுமே உள்ளது — சுவாதி யார், என்ன சம்பவம்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; சம்பவத்தின் விவரங்கள் (எப்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiQdS1gvxhQHG8g75GxiR'}
+[skip] மூலத்தில் ஒரு வரி தலைப்பு மற்றும் ஒரு பெயர் மட்டுமே உள்ளது; 
+[திருத்தம்] மதுரையில் வெற்றி பொங்கல் விழா விஜய்யுடன் → மதுரையில் 'வெற்றி பொங்கல்' விழா: விஜய்யு
+[publish] மதுரையில் 'வெற்றி பொங்கல்' விழா: விஜய்யுடன் இணையும் கர்நாடக, கேரள முதல்வர்கள்
+[skip] கேரளாவின் கோழிக்கோடு நகரில் நடக்கும் உள்ளூர் அலங்கார நிகழ்வு
+[skip] இது ஒரு பொதுவான உடல்நலக் குறிப்பு கட்டுரை - குறிப்பிட்ட நிகழ
+[skip] இது கேரள மாநிலத்தின் உள்ளூர் நதி சுத்தம் செய்யும் திட்டம் - 
+[திருத்தம்] 2027ல் இந்திய சில்லறை வர்த்தகத் துறை பத் → 2027ல் இந்திய சில்லறை வர்த்தகத் துறை பத்
+[தரம்] தமிழ் அல்லாத எழுத்து: त → ஒரு திருத்தம்
+[publish] 2027ல் இந்திய சில்லறை வர்த்தகத் துறை பத்துச் சதவீத வளர்ச்சி எதிர்பார்ப்பு.
+[skip] வெளிநாட்டுச் சுகாதாரக் குறிப்பு — தமிழ்நாட்டு வாசகரைப் பற்றி
+[skip] நিউசிலாந்து வீரரின் ব্যক்তিগত மைலஃபலक் பற்றிய செய்தி. தமிழ்ந
+[skip] மூல உரை தமிழ்நாட்டுக்கு பொருத்தமான செய்திக்கூறும் உண்மைத் தக
+[skip] झारखंड राज्य (Latehar जिला) में वन विभाग की स्थानीय भर्ती है
+[skip] வெளிநாட்டுத் திரையுலக செய்தி — ஹாலிவுட் / பলிவுட் பட அறிவிப்
+[skip] வெளிநாட்டுப் பார்வை — இந்திய மருந்து தயாரிப்பு நிறுவனங்களின்
+[skip] வெளிநாட்டு உள்நாட்டுத் தொடர் — ஆஸ்திரேலிய உள்நாட்டு சோதனை நே
+[skip] வெஸ்ட் பெங்களிலோட மாநில அரசுத் துறையின் உள்ளூர் வேலை அறிவிப்
+[skip] தெலுங்குத் திரையுலகம் — தமிழ்நாட்டு வாசகரின் முன்னுரிமை அல்ல
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; உண்மையான தகவல்கள், எண்கள்,
+[filler] tech கட்டுரை
 [image] 1 பொருந்தாத படம் மாற்றப்பட்டது
 [market] தங்கம் 22K ₹11186 · சென்செக்ஸ் 82141
 [weather] புதுப்பிக்கப்பட்டது
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
-  warnings.warn(message, FutureWarning)
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
-  warnings.warn(message, FutureWarning)
-[push] subs=7 sent=0 skipped=1 failed=0
 [image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
-[done] feed 300 · pending 0 · எழுதியவை 10
+[done] feed 300 · pending 0 · எழுதியவை 7
