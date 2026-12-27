@@ -1,5 +1,366 @@
 [
  {
+  "id": "art_health_20261227",
+  "headline": "குளிர்காலத்தில் உடல்நலம் பேண எளிய வழிமுறைகள்",
+  "lines": [
+   "டிசம்பர் மாத குளிர் காலநிலையில் சளி, இருமல், காய்ச்சல் போன்ற பருவகால நோய்கள் அதிகரிக்கும் வாய்ப்புள்ளது.",
+   "வெதுவெதுப்பான நீர் அருந்துதல், இஞ்சி-மிளகு கஷாயம் சாப்பிடுதல் ஆகியவை சித்த மருத்துவத்தில் பரிந்துரைக்கப்படும் பாரம்பரிய பழக்கங்கள்.",
+   "பூண்டு, மஞ்சள், துளசி இலை ஆகியவை நோய் எதிர்ப்பு சக்தியை மேம்படுத்த உதவும் என ஆயுர்வேதம் கூறுகிறது.",
+   "குளிர் காலத்தில் தோல் வறட்சி ஏற்படாமல் இருக்க எண்ணெய் தேய்த்து குளிப்பதும், அதிக நீர் அருந்துவதும் நல்லது.",
+   "மத்திய, மாநில அரசுகளின் பொது சுகாதார நிலையங்களில் இலவச காய்ச்சல் தடுப்பு ஆலோசனை மற்றும் பரிசோதனை சேவைகள் கிடைக்கின்றன."
+  ],
+  "closing": "",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "துலாமுள் தொகுப்பு",
+    "doc": null,
+    "date": "2026-12-27"
+   }
+  ],
+  "topic": "health",
+  "topic_ta": "சுகாதாரம்",
+  "entities": [],
+  "confidence": 0.9,
+  "flags": [],
+  "front_cat": "routine",
+  "urgent": false,
+  "affected": "",
+  "kind": "article",
+  "image": null,
+  "status": "published",
+  "published_at": "2026-12-27T15:50+05:30",
+  "created_ts": 1798366849.6642542,
+  "audio": "data/audio/art_health_20261227.mp3"
+ },
+ {
+  "headline": "தமிழ்நாட்டில் வறட்சி அறிவித்த அரசு, மழைப் பற்றாக்குறையே காரணம்",
+  "lines": [
+   "தமிழ்நாடு அரசு மாநிலத்தில் பல பகுதிகளில் வறட்சி நிலவுவதாக அறிவித்துள்ளது.",
+   "வடகிழக்குப் பருவமழையின் போது பெரிய அளவில் மழைப் பற்றாக்குறை ஏற்பட்டதே இதற்கு முக்கியக் காரணம்.",
+   "இந்தப் பருவமழை வழக்கமாக மாநிலத்தின் ஆண்டு மழையில் கிட்டத்தட்ட 50 சதவீதம் பெய்வது குறிப்பிடத்தக்கது.",
+   "இந்த வறட்சி அறிவிப்பு விவசாயிகள் உள்ளிட்ட பல்வேறு பிரிவினரைப் பாதிக்கும் என எதிர்பார்க்கப்படுகிறது.",
+   "வறட்சி அறிவிப்புக்குப் பின் என்னென்ன நிவாரண நடவடிக்கைகள் அரசு எடுக்கும் என்பது இன்னும் தெளிவுபடுத்தப்படவில்லை."
+  ],
+  "closing": "வறட்சி அறிவிப்புக்குப் பின் விவசாயிகளுக்கும் பிற பாதிக்கப்பட்ட பிரிவினருக்கும் என்னென்ன நிவாரண நடவடிக்கைகள் கிடைக்கும் என்பதைக் கவனிக்க வேண்டும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "govt",
+  "entities": [
+   "தமிழ்நாடு அரசு",
+   "வறட்சி",
+   "வடகிழக்கு பருவமழை",
+   "விவசாயிகள்"
+  ],
+  "confidence": 0.45,
+  "en": {
+   "headline": "Tamil Nadu govt declares drought citing rainfall deficit",
+   "lines": [
+    "The Tamil Nadu government has declared drought in several parts of the State.",
+    "A huge deficit in rainfall during the Northeast monsoon is the main reason for this.",
+    "This monsoon ordinarily yields nearly half of the State's annual rainfall, which makes the shortfall significant.",
+    "The drought declaration is expected to affect farmers and several other sections of society.",
+    "It is not yet clear what relief measures the government will roll out following the declaration."
+   ],
+   "closing": "What relief measures the government will provide to farmers and other affected groups following the drought declaration remains to be seen."
+  },
+  "front_cat": "farmer_water",
+  "image_query": "drought dry farmland india",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாநிலம்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "b0ce3dc4e913",
+  "topic_ta": "அரசு அறிவிப்புகள்",
+  "published_at": "2026-12-27T15:49+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
+   "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece"
+  ],
+  "image": {
+   "url": "data/bank/govt01.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/b0ce3dc4e913.mp3",
+  "created_ts": 1798366786.1448703,
+  "status": "published"
+ },
+ {
+  "headline": "வங்கதேச முன்னாள் பிரதமர் ஷேக் ஹசீனா கொல்கத்தா வருகை டிசம்பர் 27",
+  "lines": [
+   "வங்கதேசத்தின் முன்னாள் பிரதமர் ஷேக் ஹசீனா வரும் டிசம்பர் 27-ஆம் தேதி கொல்கத்தா வந்தடைவார் என்று தெரிவிக்கப்பட்டுள்ளது.",
+   "அதற்கு அடுத்த நாள், அவர் வங்கதேசத்திற்குத் திரும்ப திட்டமிட்டுள்ளார்.",
+   "இந்திய-வங்கதேச எல்லையில் உள்ள பெட்ராபோலில், ஒரு பண்பாட்டு அமைப்பு அவரது உரைக்காக மேடை அமைத்துள்ளது.",
+   "ஆனால் அவர் சேர்ந்த அவாமி லீக் கட்சி, இந்த உரை நடைபெறுமா என்பதை இதுவரை உறுதிப்படுத்தவில்லை.",
+   "ஷேக் ஹசீனாவின் திட்டமிட்ட திரும்புதல் மற்றும் உரை தொடர்பான இறுதி நிலை வரும் நாட்களில் தெரியவரும் என எதிர்பார்க்கப்படுகிறது."
+  ],
+  "closing": "அவாமி லீக் கட்சியிடமிருந்து உறுதியான அறிவிப்பு வெளியாகும் வரை இந்த உரை நடைபெறுமா என்பது தெளிவாகவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu Legal",
+    "doc": null,
+    "date": null
+   },
+   {
+    "name": "The Hindu National",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "india",
+  "entities": [
+   "ஷேக் ஹசீனா",
+   "கொல்கத்தா",
+   "பெட்ராபோல்",
+   "வங்கதேசம்",
+   "அவாமி லீக்"
+  ],
+  "confidence": 0.6,
+  "en": {
+   "headline": "Bangladesh's ex-PM Sheikh Hasina to arrive in Kolkata on December 27",
+   "lines": [
+    "Bangladesh's former Prime Minister Sheikh Hasina is reported to arrive in Kolkata on December 27.",
+    "She is planning to return to Bangladesh the following day, December 28, according to reports.",
+    "A cultural organisation has erected a stage in Petrapole, on the India-Bangladesh border, for her address.",
+    "However, the Awami League party, to which she belongs, has not yet confirmed whether this address will take place.",
+    "The final status regarding Sheikh Hasina's planned return and address is expected to become clear in the coming days."
+   ],
+   "closing": "It remains unclear whether the address will take place until a confirmed announcement is issued by the Awami League party.",
+   "sources": [
+    {
+     "name": "The Hindu Legal",
+     "doc": null,
+     "date": null
+    },
+    {
+     "name": "The Hindu National",
+     "doc": null,
+     "date": null
+    }
+   ]
+  },
+  "id": "9a1c8b523342",
+  "flags": [],
+  "topic_ta": "இந்தியா",
+  "published_at": "2026-12-27T15:48+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+   "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece"
+  ],
+  "image": {
+   "url": "data/bank/india09.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/9a1c8b523342.mp3",
+  "created_ts": 1798366734.4956493,
+  "front_cat": "routine",
+  "image_query": "",
+  "person_en": "",
+  "wiki_subject": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
+  "headline": "விஜய் ஹசாரே கோப்பையில் காயத்தால் சாய் சுதர்சன் கடைசி இரண்டு லீக் ஆட்டங்களை தவிர்ப்பார்",
+  "lines": [
+   "விஜய் ஹசாரே கோப்பையில் தமிழ்நாடு அணியின் கேப்டன் பி.சாய் சுதர்சனுக்கு முதுகுவலி ஏற்பட்டுள்ளது.",
+   "கடந்த சுற்று போட்டிகளின் போது ஏற்பட்ட இந்த காயம் காரணமாக, அவர் கடைசி இரண்டு லீக் ஆட்டங்களில் விளையாட முடியாது.",
+   "அவருக்குப் பதிலாக ஆண்ட்ரே சித்தார்த் தமிழ்நாடு அணியை வழிநடத்தவுள்ளார்.",
+   "சிகிச்சைக்காக சாய் சுதர்சன் பெங்களூரில் உள்ள இந்திய கிரிக்கெட் கட்டுப்பாட்டு வாரியத்தின் சிறப்பு மையத்துக்குச் செல்லவுள்ளார்.",
+   "மீதமுள்ள லீக் போட்டிகளில் தமிழ்நாடு அணி எவ்வாறு செயல்படும் என்பது கவனிக்கப்பட வேண்டும்."
+  ],
+  "closing": "காயத்திலிருந்து சாய் சுதர்சன் மீள்கிற வேகத்தைப் பொறுத்தே அவரது அடுத்த போட்டிகளில் இடம்பிடிக்கும் வாய்ப்பு அமையும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "ESPNcricinfo",
+    "doc": null,
+    "date": null
+   },
+   {
+    "name": "The Hindu Sport",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "sports",
+  "entities": [
+   "தமிழ்நாடு அணி",
+   "சாய் சுதர்சன்",
+   "ஆண்ட்ரே சித்தார்த்",
+   "விஜய் ஹசாரே கோப்பை",
+   "பிசிசிஐ"
+  ],
+  "confidence": 0.78,
+  "en": {
+   "headline": "Injured Sai Sudharsan to miss Vijay Hazare Trophy games",
+   "lines": [
+    "Tamil Nadu captain Sai Sudharsan has suffered a back injury during the Vijay Hazare Trophy.",
+    "Due to the injury sustained in the last round of matches, he will miss the final two league games.",
+    "It is learnt that Andre Siddarth will lead Tamil Nadu in his absence.",
+    "Sai Sudharsan is reported to be heading to the BCCI's Centre of Excellence in Bengaluru for rehabilitation.",
+    "It remains to be seen how Tamil Nadu perform in the remaining league matches."
+   ],
+   "closing": "His return to the squad will depend on how quickly he recovers from the injury."
+  },
+  "front_cat": "routine",
+  "image_query": "Sai Sudharsan cricketer",
+  "wiki_subject": "Sai Sudharsan",
+  "person_en": "Sai Sudharsan",
+  "urgent": false,
+  "affected": "மாநிலம்",
+  "flags": [],
+  "id": "f239b46b916a",
+  "topic_ta": "விளையாட்டு",
+  "published_at": "2026-12-27T15:47+05:30",
+  "links": [
+   "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
+   "https://www.thehindu.com/sport/cricket/hazare-trophy-sai-sudharsan-ruled-out-of-last-two-league-games/article71859829.ece"
+  ],
+  "image": null,
+  "audio": "data/audio/f239b46b916a.mp3",
+  "created_ts": 1798366658.833431,
+  "status": "published"
+ },
+ {
+  "headline": "ஏமனில் மரண தண்டனை பெற்ற கேரள செவிலியருக்கு மன்னிப்பு வழங்கக் கூடுமா?",
+  "lines": [
+   "ஏமனில் கொலை வழக்கில் மரண தண்டனை விதிக்கப்பட்ட கேரள செவிலியர் நிமிஷா பிரியா விவகாரம் மீண்டும் பொதுமக்கள் கவனத்தைப் பெற்றுள்ளது.",
+   "பாதிக்கப்பட்டவரின் குடும்பத்தினர் குருதிப்பணம் (இசுலாமிய சட்டப்படி ஈட்டம்) பெற்றுக் கொண்டு மன்னிப்பு வழங்க சம்மதித்துவிட்டதாக புதிய செய்தி வெளியாகியுள்ளது.",
+   "ஏமனில் இசுலாமிய சட்டத்தின் கீழ் பாதிக்கப்பட்டவரின் குடும்பம் மன்னிப்பு அளிக்க முடியும்; அதுவே சட்ட வல்லுநர்கள் சுட்டிக்காட்டும் ஒரே வழி.",
+   "ஏமன் நிகழ்வில் நிமிஷா பிரியா ஒரு உள்ளூர் நபரைக் கொலை செய்ததாக குற்றம் சாட்டப்பட்டார்; அவர் தற்காலிகக் கோபத்தில் அந்த சம்பவம் நடந்தது என்று கூறினார்.",
+   "இந்திய அரசு மற்றும் கேரள அரசு நிமிஷா பிரியா மீது சட்ட நடவடிக்கைகளையும் பன்னாட்டு தூதரக நடவடிக்கைகளையும் மேற்கொண்டு வருகின்றன."
+  ],
+  "closing": "ஏமனின் சட்ட முறைமையில் குருதிப்பணம் ஏற்கப்பட்டால் மன்னிப்பு அளிக்கப்படக் கூடும் என்கிறார் சட்ட நிபுணர்கள்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "BBC Tamil",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "world",
+  "entities": [
+   "நிமிஷா பிரியா",
+   "ஏமன்",
+   "கேரளம்",
+   "கொலை வழக்கு"
+  ],
+  "confidence": 0.75,
+  "en": {
+   "headline": "Could death row nurse from Kerala get pardon in Yemen?",
+   "lines": [
+    "The case of Nimisha Priya, a nurse from Kerala sentenced to death for murder in Yemen, has drawn public attention again.",
+    "New reports suggest the victim's family has accepted blood money (Diyah under Islamic law) and agreed to grant pardon.",
+    "Under Yemen's Islamic legal system, the victim's family can grant pardon; legal experts note this is the only viable option.",
+    "Nimisha Priya is accused of killing a man in a hostel room in 2017 Yemen; she claimed the incident occurred in a moment of rage.",
+    "Indian and Kerala governments continue legal proceedings and diplomatic efforts on behalf of Nimisha Priya."
+   ],
+   "closing": "Legal experts say if blood money is accepted under Yemen's law, pardon could be granted."
+  },
+  "front_cat": "routine",
+  "image_query": "Nimisha Priya",
+  "wiki_subject": "Nimisha Priya",
+  "person_en": "Nimisha Priya",
+  "urgent": false,
+  "affected": "சிலர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "c0b78feb5166",
+  "topic_ta": "உலகம்",
+  "published_at": "2026-12-27T15:46+05:30",
+  "links": [
+   "https://www.bbc.com/tamil/articles/cqvggx0zldzxo?at_medium=RSS&at_campaign=rss"
+  ],
+  "image": null,
+  "audio": "data/audio/c0b78feb5166.mp3",
+  "created_ts": 1798366576.6903486,
+  "status": "published"
+ },
+ {
+  "headline": "நைஜீரியாவில் கிறிஸ்துமஸ் நிதியுதவி நிகழ்வுகளில் நெரிசல், 39 பேர் பலி",
+  "lines": [
+   "நைஜீரியா நாட்டில் கிறிஸ்துமஸ் பண்டிகையை முன்னிட்டு நடத்தப்பட்ட நிதியுதவி நிகழ்வுகளில் கூட்ட நெரிசல் ஏற்பட்டு பலர் உயிரிழந்துள்ளனர்.",
+   "கடந்த இரண்டு நாட்களில் நடந்த இந்த நெரிசல் சம்பவங்களில் குறைந்தது 39 பேர் உயிரிழந்துள்ளனர் என தகவல் வெளியாகியுள்ளது.",
+   "நிதியுதவிப் பொருட்களைப் பெறுவதற்காகக் கூடிய மக்கள் கூட்டத்தில் இந்த நெரிசல் ஏற்பட்டதாகத் தெரிகிறது.",
+   "இந்தச் சம்பவம் தொடர்பான முழுமையான அதிகாரப்பூர்வ விளக்கம் நைஜீரிய அதிகாரிகளிடமிருந்து இதுவரை வெளியாகவில்லை.",
+   "பலியானோர் எண்ணிக்கை இன்னும் அதிகரிக்கக்கூடும் என அஞ்சப்படுகிறது."
+  ],
+  "closing": "பலியானோர் எண்ணிக்கை தொடர்பான இறுதி அதிகாரப்பூர்வ அறிக்கையை நைஜீரிய அரசு வெளியிடக் காத்திருக்கப்படுகிறது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "world",
+  "entities": [
+   "நைஜீரியா",
+   "கிறிஸ்துமஸ்",
+   "நிதியுதவி நிகழ்வு",
+   "கூட்ட நெரிசல்"
+  ],
+  "confidence": 0.45,
+  "en": {
+   "headline": "Crowd crush at Christmas charity events in Nigeria kills 39",
+   "lines": [
+    "Crowd crushes at Christmas charity events in Nigeria have left many people dead.",
+    "At least 39 people have died in these crush incidents over the past two days, reports say.",
+    "The crush is reported to have occurred among crowds gathering to receive charity items.",
+    "A full official explanation from Nigerian authorities has not yet been released.",
+    "The death toll is feared to rise further."
+   ],
+   "closing": "Authorities in Nigeria are yet to issue a final official statement on the death toll."
+  },
+  "front_cat": "mass_casualty",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "நாடு",
+  "flags": [
+   "single_source"
+  ],
+  "id": "373d5f6dcaa4",
+  "topic_ta": "உலகம்",
+  "published_at": "2026-12-27T15:44+05:30",
+  "links": [
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
+  ],
+  "image": {
+   "url": "data/bank/world10.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/373d5f6dcaa4.mp3",
+  "created_ts": 1798366463.5739977,
+  "status": "published"
+ },
+ {
   "id": "jobs_20261227",
   "headline": "இன்றைய வேலை அறிவிப்புகள் — 10 · அரசு & தனியார்",
   "lines": [
@@ -18678,391 +19039,6 @@
   "image": null,
   "audio": "data/audio/c9d82c174921.mp3",
   "created_ts": 1797679349.0582724,
-  "status": "published"
- },
- {
-  "headline": "தஞ்சாவூர் டெல்டாவில் வறட்சி ஆய்வு செய்த அமைச்சர்கள்; விவசாயிகள் அதிருப்தி",
-  "lines": [
-   "தஞ்சாவூர் மாவட்டத்தில் உள்ள காவேரி டெல்டா பகுதியில் ஏற்பட்டுள்ள வறட்சி நிலையை மாநில அமைச்சர்கள் நேரில் சென்று ஆய்வு செய்தனர்.",
-   "வறட்சியால் பாதிக்கப்பட்ட பல கிராமங்களுக்கு அமைச்சர்கள் குழு சென்று பயிர் நிலத்தைப் பரிசோதனை செய்தது.",
-   "அரசின் நடவடிக்கைகள் போதுமானதாக இல்லை என்று பல விவசாயிகள் குற்றம் சாட்டி அதிருப்தி தெரிவித்தனர்.",
-   "தமிழ்நாட்டின் நெல் உற்பத்திக்கு முக்கியமான காவேரி டெல்டா பகுதி, தொடர் மழை பற்றாக்குறையால் பாதிக்கப்பட்டு வருகிறது.",
-   "விவசாயிகளின் குறைகளை ஆய்வு செய்த பின், அரசு விரைவில் நிவாரண நடவடிக்கைகள் குறித்து அறிவிப்பு வெளியிடும் என எதிர்பார்க்கப்படுகிறது."
-  ],
-  "closing": "காவேரி டெல்டா பகுதி பாரம்பரியமாக தமிழ்நாட்டின் நெல் விளைச்சலுக்கு முக்கியமான பகுதியாக அறியப்படுகிறது.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "Dinamani TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "tn",
-  "entities": [
-   "தஞ்சாவூர்",
-   "காவிரி டெல்டா",
-   "அமைச்சர்கள்",
-   "விவசாயிகள்"
-  ],
-  "confidence": 0.4,
-  "en": {
-   "headline": "Ministers Inspect Drought in Cauvery Delta; Farmers Express Dissatisfaction",
-   "lines": [
-    "Ministers personally visited the Cauvery Delta region in Thanjavur district to inspect the drought situation.",
-    "A team of ministers visited several drought-affected villages to examine the condition of crop lands.",
-    "Many farmers expressed dissatisfaction, alleging that the government's measures were insufficient.",
-    "The Cauvery Delta region, crucial for Tamil Nadu's rice production, has been affected by continued rainfall shortage.",
-    "After reviewing farmers' grievances, the government is expected to announce relief measures soon."
-   ],
-   "closing": "The Cauvery Delta region is traditionally known as a key rice-producing area of Tamil Nadu."
-  },
-  "front_cat": "farmer_water",
-  "image_query": "",
-  "wiki_subject": "Cauvery Delta",
-  "person_en": "",
-  "urgent": false,
-  "affected": "மாவட்டம்",
-  "flags": [
-   "single_source"
-  ],
-  "id": "c3517366d023",
-  "topic_ta": "தமிழ்நாடு",
-  "published_at": "2026-12-19T16:49+05:30",
-  "links": [
-   "https://www.dinamani.com/tamilnadu/2026/Dec/19/drought-in-the-cauvery-delta-ministers-conduct-inspection-farmers-dissatisfaction"
-  ],
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Cholanadu.gif?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-   "credit": "விக்கிமீடியா · Chola Nadu",
-   "license": "CC / பொதுச் சொத்து",
-   "page": "https://en.wikipedia.org/wiki/Chola_Nadu",
-   "symbolic": false
-  },
-  "audio": "data/audio/c3517366d023.mp3",
-  "created_ts": 1797679188.3341763,
-  "status": "published"
- },
- {
-  "headline": "மேற்குக் கரையில் ஐம்பது சோதனைச் சாவடிகளை இஸ்ரேல் மூடியது",
-  "lines": [
-   "ஆக்கிரமிக்கப்பட்ட மேற்குக் கரைப் பகுதியில் இஸ்ரேலிய ராணுவம் ஐம்பது சோதனைச் சாவடிகளை மூடியுள்ளது.",
-   "பகுதி முழுவதும் பொதுமக்கள் நடமாட்டத்திற்குக் கடுமையான கட்டுப்பாடுகள் விதிக்கப்பட்டுள்ளன.",
-   "பாதுகாப்பு அச்சுறுத்தல்கள் காரணமாகவே இந்த நடவடிக்கை எடுக்கப்பட்டதாக இஸ்ரேலிய ராணுவம் தெரிவித்துள்ளது.",
-   "அச்சுறுத்தல் தொடர்பான துல்லியமான விவரங்கள் இதுவரை அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை.",
-   "சாவடிகள் எப்போது மீண்டும் திறக்கப்படும் என்பது குறித்து இன்னும் தெளிவு இல்லை."
-  ],
-  "closing": "மேற்குக் கரைப் பகுதி நீண்ட காலமாக இஸ்ரேலிய ராணுவ ஆக்கிரமிப்பின் கீழ் உள்ளது.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "Al Jazeera",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "மேற்குக் கரை",
-   "இஸ்ரேலிய ராணுவம்",
-   "பாலஸ்தீனம்"
-  ],
-  "confidence": 0.5,
-  "en": {
-   "headline": "Israeli army shuts fifty checkpoints across occupied West Bank",
-   "lines": [
-    "The Israeli army has closed fifty checkpoints across the occupied West Bank.",
-    "Severe restrictions on public movement have been imposed throughout the territory.",
-    "The Israeli military says the move was taken due to security threats.",
-    "Precise details about the alleged threats have not been officially released.",
-    "It remains unclear when the checkpoints will be reopened."
-   ],
-   "closing": "The West Bank has long remained under Israeli military occupation."
-  },
-  "front_cat": "war_conflict",
-  "image_query": "",
-  "wiki_subject": "West Bank",
-  "person_en": "",
-  "urgent": false,
-  "affected": "நாடு",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "daec24ee5a6a",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-12-19T16:48+05:30",
-  "links": [
-   "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss"
-  ],
-  "image": {
-   "url": "data/bank/world02.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/daec24ee5a6a.mp3",
-  "created_ts": 1797679092.4237065,
-  "status": "published"
- },
- {
-  "headline": "ஈக்வடாரில் வெள்ளப்பெருக்கு: பதினொரு பேர் பலி, பலர் காணாமல்",
-  "lines": [
-   "ஈக்வடார் நாட்டின் மேற்குப் பகுதியிலுள்ள சான் விசென்தே மற்றும் மான்டா நகரங்களில் கடுமையான வெள்ளப்பெருக்கு ஏற்பட்டுள்ளது.",
-   "இந்த வெள்ளத்தில் பதினொரு பேர் உயிரிழந்துள்ளனர், இன்னும் பலர் காணாமல் போயுள்ளனர்.",
-   "எல் நினோ புயல்களால் ஏற்பட்ட கடும் மழையே இந்த வெள்ளப்பெருக்குக்குக் காரணம்.",
-   "பாதிக்கப்பட்ட பகுதிகளில் மீட்புப் பணிகள் தொடர்கிறது.",
-   "காணாமல் போனவர்களைத் தேடும் பணி தீவிரமாக நடைபெற்று வருகிறது."
-  ],
-  "closing": "எல் நினோ புயல்கள் தென் அமெரிக்காவின் பல பகுதிகளில் கடும் மழையையும் வெள்ளப்பெருக்கையும் ஏற்படுத்தி வருகிறது.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "Al Jazeera",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "ஈக்வடார்",
-   "சான் விசென்தே",
-   "மான்டா",
-   "எல் நினோ"
-  ],
-  "confidence": 0.5,
-  "en": {
-   "headline": "Ecuador floods leave eleven dead, several still missing",
-   "lines": [
-    "Intense flooding has struck the western Ecuadoran towns of San Vicente and Manta.",
-    "Eleven people have died in the flooding and several more remain missing.",
-    "Authorities say the flooding is linked to heavy rains caused by El Nino weather patterns.",
-    "Further details on rescue operations in the affected areas have not yet been released.",
-    "Officials say the search for missing persons is continuing."
-   ],
-   "closing": "El Nino weather patterns have been causing heavy rains and flooding across parts of South America."
-  },
-  "front_cat": "disaster_major",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": true,
-  "affected": "நாடு",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "5de8ed1904c6",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-12-19T16:47+05:30",
-  "links": [
-   "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
-  ],
-  "image": {
-   "url": "data/bank/weather01.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/5de8ed1904c6.mp3",
-  "created_ts": 1797679048.2856607,
-  "status": "published"
- },
- {
-  "headline": "திருநெல்வேலியில் இளம்பெண் கூட்டு பாலியல் வன்கொடுமை: நான்கு பேர் கைது",
-  "lines": [
-   "திருநெல்வேலியில் வீட்டுக்குள் புகுந்த நபர்கள் திருமணமான இளம்பெண் ஒருவருக்கு கூட்டு பாலியல் வன்கொடுமை செய்த சம்பவம் நடந்துள்ளது.",
-   "இந்த வழக்கில் காவல்துறையினர் நான்கு பேரைக் கைது செய்துள்ளனர்.",
-   "பாதிக்கப்பட்டவரின் புகாரின் பேரில் உடனடியாக வழக்குப் பதிவு செய்யப்பட்டு விசாரணை தொடங்கப்பட்டது.",
-   "கைது செய்யப்பட்டவர்கள் மீது கடுமையான சட்டப் பிரிவுகளின் கீழ் வழக்குப் பதிவு செய்யப்பட்டுள்ளது.",
-   "மேலும் விரிவான விசாரணையை காவல்துறையினர் நடத்தி வருகின்றனர்."
-  ],
-  "closing": "இதுபோன்ற வழக்குகளில் பாதிக்கப்பட்டோரின் அடையாளத்தை வெளியிடக் கூடாது என சட்டம் வலியுறுத்துகிறது.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "Dinamani TN",
-    "doc": null,
-    "date": null
-   },
-   {
-    "name": "Dinamani TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "crime",
-  "entities": [
-   "திருநெல்வேலி",
-   "காவல்துறை",
-   "பாலியல் வன்கொடுமை வழக்கு"
-  ],
-  "confidence": 0.6,
-  "en": {
-   "headline": "Gang-rape of young woman in Nellai district: four arrested",
-   "lines": [
-    "Men who entered a house in Nellai district allegedly gang-raped a young married woman.",
-    "Police have arrested four persons in connection with the case.",
-    "A case was registered immediately based on the victim's complaint and investigation has begun.",
-    "The arrested persons have been booked under stringent legal provisions.",
-    "Police are continuing further detailed investigation into the matter."
-   ],
-   "closing": "Law mandates that the identity of victims in such cases must not be disclosed."
-  },
-  "front_cat": "crime_major",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": false,
-  "affected": "ஊர்",
-  "flags": [
-   "single_source"
-  ],
-  "id": "693b63a6e83e",
-  "topic_ta": "சட்டம் ஒழுங்கு",
-  "published_at": "2026-12-19T16:44+05:30",
-  "links": [
-   "https://www.dinamani.com/tamilnadu/2026/Dec/19/gang-rape-of-a-young-woman-in-nellai-4-arrested",
-   "https://www.dinamani.com/tamilnadu/2026/Dec/19/gang-rape-of-a-young-married-woman-a-horrific-incident-in-nellai"
-  ],
-  "image": {
-   "url": "data/bank/crime06.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/693b63a6e83e.mp3",
-  "created_ts": 1797678862.20308,
-  "status": "published"
- },
- {
-  "headline": "ஆக்கிரமிக்கப்பட்ட மேற்குக் கரையில் பெரிய அளவிலான ராணுவ நடவடிக்கையைத் தொடங்கிய இஸ்ரேல்",
-  "lines": [
-   "இஸ்ரேலிய ராணுவம் ஆக்கிரமிக்கப்பட்ட மேற்குக் கரை பகுதி முழுவதும் பெரிய அளவிலான தாக்குதல் நடவடிக்கையைத் தொடங்கியுள்ளது.",
-   "இந்த நடவடிக்கையால் இரண்டு மில்லியனுக்கும் அதிகமான மக்களின் அன்றாட வாழ்க்கை பாதிக்கப்பட்டுள்ளது.",
-   "இஸ்ரேலிய ராணுவம் இந்த நடவடிக்கையை பெரிய அளவிலான ராணுவ நடவடிக்கை என்று அறிவித்துள்ளது.",
-   "மேற்குக் கரை பகுதி பல ஆண்டுகளாக இஸ்ரேல் மற்றும் பாலஸ்தீனத்திற்கு இடையேயான மோதலுக்கு மையமாக உள்ளது.",
-   "இந்த நடவடிக்கை தொடர்பான கூடுதல் தகவல்கள் எதிர்வரும் நாட்களில் வெளிவரும் என எதிர்பார்க்கப்படுகிறது."
-  ],
-  "closing": "ஆக்கிரமிக்கப்பட்ட மேற்குக் கரையில் இஸ்ரேலிய ராணுவ நடவடிக்கைகள் தொடர்ந்து சர்ச்சையை ஏற்படுத்தி வருகின்றன.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "Al Jazeera",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "இஸ்ரேல்",
-   "மேற்குக் கரை",
-   "பாலஸ்தீனம்",
-   "இஸ்ரேலிய ராணுவம்"
-  ],
-  "confidence": 0.55,
-  "en": {
-   "headline": "Israel launches large-scale military operation in occupied West Bank",
-   "lines": [
-    "Israeli forces have launched a large-scale raid operation across the occupied West Bank.",
-    "The operation has disrupted daily life for more than two million Palestinian residents, reports say.",
-    "The Israeli military has officially described this as a large-scale military operation.",
-    "The West Bank has long been a flashpoint in the Israeli-Palestinian conflict for decades.",
-    "Further details about the operation are expected to emerge in the coming days."
-   ],
-   "closing": "Israeli military operations in the occupied West Bank continue to draw international attention."
-  },
-  "front_cat": "war_conflict",
-  "image_query": "",
-  "wiki_subject": "West Bank",
-  "person_en": "",
-  "urgent": true,
-  "affected": "நாடு",
-  "flags": [
-   "single_source"
-  ],
-  "id": "38cd991c4d5a",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-12-19T16:43+05:30",
-  "links": [
-   "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
-  ],
-  "image": {
-   "url": "data/bank/world04.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/38cd991c4d5a.mp3",
-  "created_ts": 1797678824.1711798,
-  "status": "published"
- },
- {
-  "headline": "சிரியாவில் ஐநா காவல் பணியில் நேபாள வீரர்கள் நால்வர் பலி",
-  "lines": [
-   "தென் சிரியாவில் உள்ள ஐக்கிய நாடுகள் சபையின் காவல் நிலையத்தின் மீது இஸ்ரேல் நடத்திய தாக்குதலில் நேபாளத்தைச் சேர்ந்த நான்கு அமைதி காக்கும் படைவீரர்கள் உயிரிழந்தனர்.",
-   "உயிரிழந்த நான்கு வீரர்களும் ஐக்கிய நாடுகள் சபையின் அமைதி காக்கும் படையில் பணியாற்றி வந்த நேபாள வீரர்கள் ஆவர்.",
-   "உயிரிழந்த வீரர்களின் குடும்பத்தினர் நீதி வேண்டி குரல் எழுப்பியுள்ளனர்.",
-   "இந்தத் தாக்குதலுக்குப் பொறுப்பேற்க வேண்டும் என குடும்பத்தினர் வலியுறுத்தியுள்ளனர்.",
-   "இந்தச் சம்பவம் தொடர்பாக மேலும் விவரங்கள் வெளியாக வேண்டியுள்ளன."
-  ],
-  "closing": "இஸ்ரேலிய தாக்குதலுக்குப் பொறுப்பேற்பு யாரால் எடுக்கப்படும் என்பது இன்னும் தெளிவாகவில்லை.",
-  "closing_type": "question",
-  "sources": [
-   {
-    "name": "Al Jazeera",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "world",
-  "entities": [
-   "நேபாளம்",
-   "இஸ்ரேல்",
-   "சிரியா",
-   "ஐக்கிய நாடுகள் சபை"
-  ],
-  "confidence": 0.5,
-  "en": {
-   "headline": "Four Nepali UN peacekeepers killed in Israeli attack in Syria",
-   "lines": [
-    "Four Nepali peacekeepers were killed when Israel struck a United Nations post in southern Syria.",
-    "The four who died were serving as part of the UN peacekeeping force in the region.",
-    "Families of the slain soldiers have demanded justice for their deaths.",
-    "They have called for accountability over the attack that killed the peacekeepers.",
-    "Further details about the incident are awaited."
-   ],
-   "closing": "It remains unclear who will be held accountable for the Israeli attack."
-  },
-  "front_cat": "war_conflict",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": false,
-  "affected": "world",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "eba9c2f45636",
-  "topic_ta": "உலகம்",
-  "published_at": "2026-12-19T16:42+05:30",
-  "links": [
-   "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
-  ],
-  "image": {
-   "url": "data/bank/world07.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/eba9c2f45636.mp3",
-  "created_ts": 1797678774.409613,
   "status": "published"
  }
 ]

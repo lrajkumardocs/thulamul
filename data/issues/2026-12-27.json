@@ -1,5 +1,366 @@
 [
  {
+  "id": "art_health_20261227",
+  "headline": "குளிர்காலத்தில் உடல்நலம் பேண எளிய வழிமுறைகள்",
+  "lines": [
+   "டிசம்பர் மாத குளிர் காலநிலையில் சளி, இருமல், காய்ச்சல் போன்ற பருவகால நோய்கள் அதிகரிக்கும் வாய்ப்புள்ளது.",
+   "வெதுவெதுப்பான நீர் அருந்துதல், இஞ்சி-மிளகு கஷாயம் சாப்பிடுதல் ஆகியவை சித்த மருத்துவத்தில் பரிந்துரைக்கப்படும் பாரம்பரிய பழக்கங்கள்.",
+   "பூண்டு, மஞ்சள், துளசி இலை ஆகியவை நோய் எதிர்ப்பு சக்தியை மேம்படுத்த உதவும் என ஆயுர்வேதம் கூறுகிறது.",
+   "குளிர் காலத்தில் தோல் வறட்சி ஏற்படாமல் இருக்க எண்ணெய் தேய்த்து குளிப்பதும், அதிக நீர் அருந்துவதும் நல்லது.",
+   "மத்திய, மாநில அரசுகளின் பொது சுகாதார நிலையங்களில் இலவச காய்ச்சல் தடுப்பு ஆலோசனை மற்றும் பரிசோதனை சேவைகள் கிடைக்கின்றன."
+  ],
+  "closing": "",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "துலாமுள் தொகுப்பு",
+    "doc": null,
+    "date": "2026-12-27"
+   }
+  ],
+  "topic": "health",
+  "topic_ta": "சுகாதாரம்",
+  "entities": [],
+  "confidence": 0.9,
+  "flags": [],
+  "front_cat": "routine",
+  "urgent": false,
+  "affected": "",
+  "kind": "article",
+  "image": null,
+  "status": "published",
+  "published_at": "2026-12-27T15:50+05:30",
+  "created_ts": 1798366849.6642542,
+  "audio": "data/audio/art_health_20261227.mp3"
+ },
+ {
+  "headline": "தமிழ்நாட்டில் வறட்சி அறிவித்த அரசு, மழைப் பற்றாக்குறையே காரணம்",
+  "lines": [
+   "தமிழ்நாடு அரசு மாநிலத்தில் பல பகுதிகளில் வறட்சி நிலவுவதாக அறிவித்துள்ளது.",
+   "வடகிழக்குப் பருவமழையின் போது பெரிய அளவில் மழைப் பற்றாக்குறை ஏற்பட்டதே இதற்கு முக்கியக் காரணம்.",
+   "இந்தப் பருவமழை வழக்கமாக மாநிலத்தின் ஆண்டு மழையில் கிட்டத்தட்ட 50 சதவீதம் பெய்வது குறிப்பிடத்தக்கது.",
+   "இந்த வறட்சி அறிவிப்பு விவசாயிகள் உள்ளிட்ட பல்வேறு பிரிவினரைப் பாதிக்கும் என எதிர்பார்க்கப்படுகிறது.",
+   "வறட்சி அறிவிப்புக்குப் பின் என்னென்ன நிவாரண நடவடிக்கைகள் அரசு எடுக்கும் என்பது இன்னும் தெளிவுபடுத்தப்படவில்லை."
+  ],
+  "closing": "வறட்சி அறிவிப்புக்குப் பின் விவசாயிகளுக்கும் பிற பாதிக்கப்பட்ட பிரிவினருக்கும் என்னென்ன நிவாரண நடவடிக்கைகள் கிடைக்கும் என்பதைக் கவனிக்க வேண்டும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "govt",
+  "entities": [
+   "தமிழ்நாடு அரசு",
+   "வறட்சி",
+   "வடகிழக்கு பருவமழை",
+   "விவசாயிகள்"
+  ],
+  "confidence": 0.45,
+  "en": {
+   "headline": "Tamil Nadu govt declares drought citing rainfall deficit",
+   "lines": [
+    "The Tamil Nadu government has declared drought in several parts of the State.",
+    "A huge deficit in rainfall during the Northeast monsoon is the main reason for this.",
+    "This monsoon ordinarily yields nearly half of the State's annual rainfall, which makes the shortfall significant.",
+    "The drought declaration is expected to affect farmers and several other sections of society.",
+    "It is not yet clear what relief measures the government will roll out following the declaration."
+   ],
+   "closing": "What relief measures the government will provide to farmers and other affected groups following the drought declaration remains to be seen."
+  },
+  "front_cat": "farmer_water",
+  "image_query": "drought dry farmland india",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாநிலம்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "b0ce3dc4e913",
+  "topic_ta": "அரசு அறிவிப்புகள்",
+  "published_at": "2026-12-27T15:49+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece",
+   "https://www.thehindu.com/news/national/tamil-nadu/what-does-tamil-nadu-governments-declaration-of-drought-mean-to-farmers-and-other-sections-of-society-explained/article71861665.ece"
+  ],
+  "image": {
+   "url": "data/bank/govt01.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/b0ce3dc4e913.mp3",
+  "created_ts": 1798366786.1448703,
+  "status": "published"
+ },
+ {
+  "headline": "வங்கதேச முன்னாள் பிரதமர் ஷேக் ஹசீனா கொல்கத்தா வருகை டிசம்பர் 27",
+  "lines": [
+   "வங்கதேசத்தின் முன்னாள் பிரதமர் ஷேக் ஹசீனா வரும் டிசம்பர் 27-ஆம் தேதி கொல்கத்தா வந்தடைவார் என்று தெரிவிக்கப்பட்டுள்ளது.",
+   "அதற்கு அடுத்த நாள், அவர் வங்கதேசத்திற்குத் திரும்ப திட்டமிட்டுள்ளார்.",
+   "இந்திய-வங்கதேச எல்லையில் உள்ள பெட்ராபோலில், ஒரு பண்பாட்டு அமைப்பு அவரது உரைக்காக மேடை அமைத்துள்ளது.",
+   "ஆனால் அவர் சேர்ந்த அவாமி லீக் கட்சி, இந்த உரை நடைபெறுமா என்பதை இதுவரை உறுதிப்படுத்தவில்லை.",
+   "ஷேக் ஹசீனாவின் திட்டமிட்ட திரும்புதல் மற்றும் உரை தொடர்பான இறுதி நிலை வரும் நாட்களில் தெரியவரும் என எதிர்பார்க்கப்படுகிறது."
+  ],
+  "closing": "அவாமி லீக் கட்சியிடமிருந்து உறுதியான அறிவிப்பு வெளியாகும் வரை இந்த உரை நடைபெறுமா என்பது தெளிவாகவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu Legal",
+    "doc": null,
+    "date": null
+   },
+   {
+    "name": "The Hindu National",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "india",
+  "entities": [
+   "ஷேக் ஹசீனா",
+   "கொல்கத்தா",
+   "பெட்ராபோல்",
+   "வங்கதேசம்",
+   "அவாமி லீக்"
+  ],
+  "confidence": 0.6,
+  "en": {
+   "headline": "Bangladesh's ex-PM Sheikh Hasina to arrive in Kolkata on December 27",
+   "lines": [
+    "Bangladesh's former Prime Minister Sheikh Hasina is reported to arrive in Kolkata on December 27.",
+    "She is planning to return to Bangladesh the following day, December 28, according to reports.",
+    "A cultural organisation has erected a stage in Petrapole, on the India-Bangladesh border, for her address.",
+    "However, the Awami League party, to which she belongs, has not yet confirmed whether this address will take place.",
+    "The final status regarding Sheikh Hasina's planned return and address is expected to become clear in the coming days."
+   ],
+   "closing": "It remains unclear whether the address will take place until a confirmed announcement is issued by the Awami League party.",
+   "sources": [
+    {
+     "name": "The Hindu Legal",
+     "doc": null,
+     "date": null
+    },
+    {
+     "name": "The Hindu National",
+     "doc": null,
+     "date": null
+    }
+   ]
+  },
+  "id": "9a1c8b523342",
+  "flags": [],
+  "topic_ta": "இந்தியா",
+  "published_at": "2026-12-27T15:48+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece",
+   "https://www.thehindu.com/news/national/sheikh-hasina-to-arrive-in-kolkata-bangladesh-return-security-updates/article71861428.ece"
+  ],
+  "image": {
+   "url": "data/bank/india09.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/9a1c8b523342.mp3",
+  "created_ts": 1798366734.4956493,
+  "front_cat": "routine",
+  "image_query": "",
+  "person_en": "",
+  "wiki_subject": "",
+  "urgent": false,
+  "affected": "",
+  "status": "published"
+ },
+ {
+  "headline": "விஜய் ஹசாரே கோப்பையில் காயத்தால் சாய் சுதர்சன் கடைசி இரண்டு லீக் ஆட்டங்களை தவிர்ப்பார்",
+  "lines": [
+   "விஜய் ஹசாரே கோப்பையில் தமிழ்நாடு அணியின் கேப்டன் பி.சாய் சுதர்சனுக்கு முதுகுவலி ஏற்பட்டுள்ளது.",
+   "கடந்த சுற்று போட்டிகளின் போது ஏற்பட்ட இந்த காயம் காரணமாக, அவர் கடைசி இரண்டு லீக் ஆட்டங்களில் விளையாட முடியாது.",
+   "அவருக்குப் பதிலாக ஆண்ட்ரே சித்தார்த் தமிழ்நாடு அணியை வழிநடத்தவுள்ளார்.",
+   "சிகிச்சைக்காக சாய் சுதர்சன் பெங்களூரில் உள்ள இந்திய கிரிக்கெட் கட்டுப்பாட்டு வாரியத்தின் சிறப்பு மையத்துக்குச் செல்லவுள்ளார்.",
+   "மீதமுள்ள லீக் போட்டிகளில் தமிழ்நாடு அணி எவ்வாறு செயல்படும் என்பது கவனிக்கப்பட வேண்டும்."
+  ],
+  "closing": "காயத்திலிருந்து சாய் சுதர்சன் மீள்கிற வேகத்தைப் பொறுத்தே அவரது அடுத்த போட்டிகளில் இடம்பிடிக்கும் வாய்ப்பு அமையும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "ESPNcricinfo",
+    "doc": null,
+    "date": null
+   },
+   {
+    "name": "The Hindu Sport",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "sports",
+  "entities": [
+   "தமிழ்நாடு அணி",
+   "சாய் சுதர்சன்",
+   "ஆண்ட்ரே சித்தார்த்",
+   "விஜய் ஹசாரே கோப்பை",
+   "பிசிசிஐ"
+  ],
+  "confidence": 0.78,
+  "en": {
+   "headline": "Injured Sai Sudharsan to miss Vijay Hazare Trophy games",
+   "lines": [
+    "Tamil Nadu captain Sai Sudharsan has suffered a back injury during the Vijay Hazare Trophy.",
+    "Due to the injury sustained in the last round of matches, he will miss the final two league games.",
+    "It is learnt that Andre Siddarth will lead Tamil Nadu in his absence.",
+    "Sai Sudharsan is reported to be heading to the BCCI's Centre of Excellence in Bengaluru for rehabilitation.",
+    "It remains to be seen how Tamil Nadu perform in the remaining league matches."
+   ],
+   "closing": "His return to the squad will depend on how quickly he recovers from the injury."
+  },
+  "front_cat": "routine",
+  "image_query": "Sai Sudharsan cricketer",
+  "wiki_subject": "Sai Sudharsan",
+  "person_en": "Sai Sudharsan",
+  "urgent": false,
+  "affected": "மாநிலம்",
+  "flags": [],
+  "id": "f239b46b916a",
+  "topic_ta": "விளையாட்டு",
+  "published_at": "2026-12-27T15:47+05:30",
+  "links": [
+   "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
+   "https://www.thehindu.com/sport/cricket/hazare-trophy-sai-sudharsan-ruled-out-of-last-two-league-games/article71859829.ece"
+  ],
+  "image": null,
+  "audio": "data/audio/f239b46b916a.mp3",
+  "created_ts": 1798366658.833431,
+  "status": "published"
+ },
+ {
+  "headline": "ஏமனில் மரண தண்டனை பெற்ற கேரள செவிலியருக்கு மன்னிப்பு வழங்கக் கூடுமா?",
+  "lines": [
+   "ஏமனில் கொலை வழக்கில் மரண தண்டனை விதிக்கப்பட்ட கேரள செவிலியர் நிமிஷா பிரியா விவகாரம் மீண்டும் பொதுமக்கள் கவனத்தைப் பெற்றுள்ளது.",
+   "பாதிக்கப்பட்டவரின் குடும்பத்தினர் குருதிப்பணம் (இசுலாமிய சட்டப்படி ஈட்டம்) பெற்றுக் கொண்டு மன்னிப்பு வழங்க சம்மதித்துவிட்டதாக புதிய செய்தி வெளியாகியுள்ளது.",
+   "ஏமனில் இசுலாமிய சட்டத்தின் கீழ் பாதிக்கப்பட்டவரின் குடும்பம் மன்னிப்பு அளிக்க முடியும்; அதுவே சட்ட வல்லுநர்கள் சுட்டிக்காட்டும் ஒரே வழி.",
+   "ஏமன் நிகழ்வில் நிமிஷா பிரியா ஒரு உள்ளூர் நபரைக் கொலை செய்ததாக குற்றம் சாட்டப்பட்டார்; அவர் தற்காலிகக் கோபத்தில் அந்த சம்பவம் நடந்தது என்று கூறினார்.",
+   "இந்திய அரசு மற்றும் கேரள அரசு நிமிஷா பிரியா மீது சட்ட நடவடிக்கைகளையும் பன்னாட்டு தூதரக நடவடிக்கைகளையும் மேற்கொண்டு வருகின்றன."
+  ],
+  "closing": "ஏமனின் சட்ட முறைமையில் குருதிப்பணம் ஏற்கப்பட்டால் மன்னிப்பு அளிக்கப்படக் கூடும் என்கிறார் சட்ட நிபுணர்கள்.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "BBC Tamil",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "world",
+  "entities": [
+   "நிமிஷா பிரியா",
+   "ஏமன்",
+   "கேரளம்",
+   "கொலை வழக்கு"
+  ],
+  "confidence": 0.75,
+  "en": {
+   "headline": "Could death row nurse from Kerala get pardon in Yemen?",
+   "lines": [
+    "The case of Nimisha Priya, a nurse from Kerala sentenced to death for murder in Yemen, has drawn public attention again.",
+    "New reports suggest the victim's family has accepted blood money (Diyah under Islamic law) and agreed to grant pardon.",
+    "Under Yemen's Islamic legal system, the victim's family can grant pardon; legal experts note this is the only viable option.",
+    "Nimisha Priya is accused of killing a man in a hostel room in 2017 Yemen; she claimed the incident occurred in a moment of rage.",
+    "Indian and Kerala governments continue legal proceedings and diplomatic efforts on behalf of Nimisha Priya."
+   ],
+   "closing": "Legal experts say if blood money is accepted under Yemen's law, pardon could be granted."
+  },
+  "front_cat": "routine",
+  "image_query": "Nimisha Priya",
+  "wiki_subject": "Nimisha Priya",
+  "person_en": "Nimisha Priya",
+  "urgent": false,
+  "affected": "சிலர்",
+  "flags": [
+   "single_source"
+  ],
+  "id": "c0b78feb5166",
+  "topic_ta": "உலகம்",
+  "published_at": "2026-12-27T15:46+05:30",
+  "links": [
+   "https://www.bbc.com/tamil/articles/cqvggx0zldzxo?at_medium=RSS&at_campaign=rss"
+  ],
+  "image": null,
+  "audio": "data/audio/c0b78feb5166.mp3",
+  "created_ts": 1798366576.6903486,
+  "status": "published"
+ },
+ {
+  "headline": "நைஜீரியாவில் கிறிஸ்துமஸ் நிதியுதவி நிகழ்வுகளில் நெரிசல், 39 பேர் பலி",
+  "lines": [
+   "நைஜீரியா நாட்டில் கிறிஸ்துமஸ் பண்டிகையை முன்னிட்டு நடத்தப்பட்ட நிதியுதவி நிகழ்வுகளில் கூட்ட நெரிசல் ஏற்பட்டு பலர் உயிரிழந்துள்ளனர்.",
+   "கடந்த இரண்டு நாட்களில் நடந்த இந்த நெரிசல் சம்பவங்களில் குறைந்தது 39 பேர் உயிரிழந்துள்ளனர் என தகவல் வெளியாகியுள்ளது.",
+   "நிதியுதவிப் பொருட்களைப் பெறுவதற்காகக் கூடிய மக்கள் கூட்டத்தில் இந்த நெரிசல் ஏற்பட்டதாகத் தெரிகிறது.",
+   "இந்தச் சம்பவம் தொடர்பான முழுமையான அதிகாரப்பூர்வ விளக்கம் நைஜீரிய அதிகாரிகளிடமிருந்து இதுவரை வெளியாகவில்லை.",
+   "பலியானோர் எண்ணிக்கை இன்னும் அதிகரிக்கக்கூடும் என அஞ்சப்படுகிறது."
+  ],
+  "closing": "பலியானோர் எண்ணிக்கை தொடர்பான இறுதி அதிகாரப்பூர்வ அறிக்கையை நைஜீரிய அரசு வெளியிடக் காத்திருக்கப்படுகிறது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "world",
+  "entities": [
+   "நைஜீரியா",
+   "கிறிஸ்துமஸ்",
+   "நிதியுதவி நிகழ்வு",
+   "கூட்ட நெரிசல்"
+  ],
+  "confidence": 0.45,
+  "en": {
+   "headline": "Crowd crush at Christmas charity events in Nigeria kills 39",
+   "lines": [
+    "Crowd crushes at Christmas charity events in Nigeria have left many people dead.",
+    "At least 39 people have died in these crush incidents over the past two days, reports say.",
+    "The crush is reported to have occurred among crowds gathering to receive charity items.",
+    "A full official explanation from Nigerian authorities has not yet been released.",
+    "The death toll is feared to rise further."
+   ],
+   "closing": "Authorities in Nigeria are yet to issue a final official statement on the death toll."
+  },
+  "front_cat": "mass_casualty",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "நாடு",
+  "flags": [
+   "single_source"
+  ],
+  "id": "373d5f6dcaa4",
+  "topic_ta": "உலகம்",
+  "published_at": "2026-12-27T15:44+05:30",
+  "links": [
+   "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
+  ],
+  "image": {
+   "url": "data/bank/world10.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/373d5f6dcaa4.mp3",
+  "created_ts": 1798366463.5739977,
+  "status": "published"
+ },
+ {
   "id": "jobs_20261227",
   "headline": "இன்றைய வேலை அறிவிப்புகள் — 10 · அரசு & தனியார்",
   "lines": [
