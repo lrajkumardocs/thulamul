@@ -1,22 +1,22 @@
-[fetch] RBI: 10 புதியவை
+[fetch] RBI: 8 புதியவை
 [fetch] ET Markets: 9 புதியவை
 [fetch] MoneyControl: 0 புதியவை
 [fetch] The Hindu TN: 15 புதியவை
-[fetch] Dinamani TN: 22 புதியவை
+[fetch] Dinamani TN: 25 புதியவை
 [fetch] BBC Tamil: 10 புதியவை
-[fetch] BBC World: 16 புதியவை
-[fetch] Al Jazeera: 20 புதியவை
+[fetch] BBC World: 15 புதியவை
+[fetch] Al Jazeera: 22 புதியவை
 [fetch] ESPNcricinfo: 14 புதியவை
 [fetch] The Hindu Sport: 29 புதியவை
 [fetch] The Hindu Cinema: 7 புதியவை
-[fetch] Cinema Express: 26 புதியவை
-[fetch] The Hindu Tech: 15 புதியவை
+[fetch] Cinema Express: 22 புதியவை
+[fetch] The Hindu Tech: 10 புதியவை
 [fetch] Wired: 22 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 7 புதியவை
+[fetch] The Hindu Health: 6 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 21 புதியவை
+[fetch] FreeJobAlert: 10 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -29,25 +29,25 @@
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
 [fetch] Bar and Bench: 0 புதியவை
-[fetch] The Hindu Legal: 29 புதியவை
+[fetch] The Hindu Legal: 18 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
-[fetch] Dinamani Cinema: 28 புதியவை
-[fetch] Dinamani Sports: 26 புதியவை
+[fetch] Dinamani Cinema: 26 புதியவை
+[fetch] Dinamani Sports: 25 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
-[fetch] TechCrunch: 13 புதியவை
+[fetch] TechCrunch: 11 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 29 புதியவை
+[fetch] The Hindu National: 18 புதியவை
 [fetch] NDTV India: 20 புதியவை
-[fetch] India Today: 20 புதியவை
+[fetch] India Today: 19 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 30 புதியவை
+[fetch] Dinamani India: 28 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
-[fetch] Sportstar: 30 புதியவை
+[fetch] Sportstar: 28 புதியவை
 [fetch] Olympics India: பிழை HTTPSConnectionPool(host='olympics.com', port=443): Read timed out. (read timeout=20)
 [fetch] Hindu Tamil TN: 0 புதியவை
 [fetch] PIB Releases: 0 புதியவை
@@ -56,84 +56,75 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f9fe3f16b50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 29 புதியவை
-[fetch] Dinamani Govt: 22 புதியவை
-[fetch] Times Govt Schemes: 19 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fefc5711010>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 18 புதியவை
+[fetch] Dinamani Govt: 25 புதியவை
+[fetch] Times Govt Schemes: 18 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 22 புதியவை
+[fetch] TN Police News: 20 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 590 → நிகழ்வுகள் 540
-[skip] வெளிநாட்டு அணிகளுக்கு இடையே நடைபெறும் பிபিএல் (ஆஸ்திரேலிய உள
-[skip] தமிழ்நாட்டுக்கு நேரடித் தொடர்பு இல்லை — தெலுங்குப் படம், தெல
-[skip] வெளிநாட்டு நிறுவனங்கள் அல்லது பொதுவான தொழில்நுட்ப அறிவிப்பு 
-[skip] இந்தியாவின் பொதுவான ஆய்வு — மக்கள் தொகை கணக்கெடுப்பு முறைமை 
-[skip] இவை டெல்லி பல்கலைக்கழகம் மற்றும் டெல்லி ஆதாரமான நிறுவனத்தின்
-[skip] ஜம்மு காஷ்மீர் மற்றும் கேரளா மாநிலங்களின் உள்ளூர் அரசு வேலைவ
-[skip] இது ரிசர்வ் வங்கியின் வழக்கமான அரசுப் பத்திர ஏலத் தொழில்நுட்
+[run] புதியவை 528 → நிகழ்வுகள் 505
+[triage] 505 → 47 | காலி: govt:4, india:3, economy:3, court:3, health:3
+[skip] வெளிநாட்டுத் தீர்ப்பு — தமிழ்நாட்டுக்கான தனிப்பட்ட மாற்றம் அ
+[skip] மூலத்தில் 'முதல்வர் விஜய்' என்று குறிப்பிடப்பட்டுள்ளது, ஆனால
+[skip] வெளிநாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiRVNUTTq9kRM7Q7xDkVL'}
+[திருத்தம்] வழக்கறிஞர்கள் வட்டிக்கடன் தொழில் செய்வது → வழக்குரைஞர்கள் வட்டித் தொழில் செய்வது தொ
+[tts-edge] 169f98df263f: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] வழக்குரைஞர்கள் வட்டித் தொழில் செய்வது தொழில்முறை ஒழுக்கக்கேடு: உயர்நீதிமன்றம்
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiRVUfqjqDpEhYx2B1V2r'}
+[skip] வெளிநாட்டு ராணுவ மோதல் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட 
+[skip] உலக நிகழ்வு — இஸ்ரேல் உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய 
+[skip] வெளிநாட்டுத் தரப்பிடைய இராணுவ மோதல் — தமிழ்நாட்டு/இந்திய வாச
+[image] களஞ்சியம் (2 சொல்): தமிழ்நாடு கல்லூரிகளில் வளாகப் பணிய
+[tts-edge] bcd2312a3d87: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] தமிழ்நாடு கல்லூரிகளில் வளாகப் பணியமர்த்தல் வேகம் குறைவு
+[skip] வெளிநாட்டுத் தரப்பிடைச் சிக்கல் — தமிழ்நாட்டு/இந்திய வாசகரின
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; முழு செய்தி விவரம், சூழல்,
+[skip] வெளிநாட்டுத் உள்நாட்டு갈등 — தமிழ்நாடு/இந்தியப் வாசகரைப் பாதிக
+[திருத்தம்] மேகதாது திட்டத்துக்கு எதிராக தஞ்சாவூரில் → மேகதாது திட்டத்துக்கு எதிராக தஞ்சாவூரில்
+[image] களஞ்சியம் (2 சொல்): மேகதாது திட்டத்துக்கு எதிராக தஞ்சா
+[publish] மேகதாது திட்டத்துக்கு எதிராக தஞ்சாவூரில் மானிக்கம் தாகூர் போராட்டம்
+[skip] வெளிநாட்டுத் உள்நாட்டு அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரைப்
+[திருத்தம்] தமிழக உணவகத் தொடர் ஜூனியர் குப்பண்ணாவுக் → தமிழக உணவகத் தொடர் ஜூனியர் குப்பண்ணாவுக்
+[image] களஞ்சியம் (2 சொல்): தமிழக உணவகத் தொடர் ஜூனியர் குப்பண்
+[publish] தமிழக உணவகத் தொடர் ஜூனியர் குப்பண்ணாவுக்கு ₹50 கோடி முதலீடு
+[skip] இஸ்ரேலின் உள்நாட்டு அரசியல் மோதல் — தமிழ்நாட்டு/இந்திய வாசகர
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] தென்னாப்பிரிக்காவின் உள்ளூர்க் குற்றச் சம்பவம் - உலக அளவில் 
-[tts-edge] 9c147326126a: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] இரண்டு வானம் படம் முதல் நாள் வசூலில் நல்ல தொடக்கம்
-[tts-edge] 7c00f9c0d6fe: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] சிம்ரன் நடிக்கும் மேரி அண்ட் சன்ஸ் முதல் பார்வை வெளியீடு
-[image] களஞ்சியம் (3 சொல்): 'இரண்டு வானம்' படத்தின் பாடல் தொகு
-[publish] 'இரண்டு வானம்' படத்தின் பாடல் தொகுப்பு வெளியீடு
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: சென்னை உயர்நீதிமன்றத்தில் 143 பணிய
-[publish] சென்னை உயர்நீதிமன்றத்தில் 143 பணியிடங்களுக்கு விண்ணப்பம் வரவேற்பு
-[skip] இவை தமிழ்நாட்டுடன் தொடர்பில்லாத வேலைவாய்ப்பு அறிவிப்புகள் - 
-[image] களஞ்சியம் (2 சொல்): வேலூர் சுகாதாரத் துறையில் 24 பணியி
-[publish] வேலூர் சுகாதாரத் துறையில் 24 பணியிடங்கள்; விண்ணப்பிக்க ஜனவரி 7 கடைசி நாள்
-[skip] இது ஆந்திரப் பிரதேச மாநில அரசின் உள்ளூர் சுகாதாரத் திட்ட அறி
-[skip] கேரளாவின் வயநாட்டில் நடந்த உள்ளூர் நீரில் மூழ்கி இறந்த விபத்
-[skip] ஆந்திரா/தெலங்கானா பகுதியின் உள்ளூர் பத்திரிகை ஆவணக் காப்பக த
-[skip] கேரளாவின் உள்ளூர் கலைஞர் பிறந்தநாள் கொண்டாட்டம் - தமிழ்நாடு/
-[skip] ராஜஸ்தான் மாநில அரசின் உள்ளூர் இணையதளப் பிரச்சினை; தமிழ்நாட்
-[publish] தவெக பொறுப்பாளர் பட்டியலில் தவறு, திருத்திய பட்டியல் வெளியீடு
-[skip] இது ஜார்க்கண்ட் மாநிலத்தில் நடந்த 2021 குண்டுவெடிப்பு வழக்கி
-[skip] இது லடாக்/காஷ்மீர் பகுதியின் உள்ளூர் போக்குவரத்துப் பிரச்சின
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiREUS5WjUCtFwiA2ommC'}
-[publish] மேகேதாது உள்ளிட்ட நீர்ப்பாசனத் திட்டங்களில் கர்நாடகா ஒற்றுமை என பொம்மை கூற்று
-[skip] ஜம்மு காஷ்மீர் உத்தம்பூரில் நடந்த உள்ளூர் மீட்புச் சம்பவம் -
-[skip] கேரள மாநில காங்கிரஸ் தலைவரின் மறைவு - தமிழ்நாடு/தேசிய முக்கி
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் (எந்த நிகழ்வு, எ
-[skip] இது கேரளா திருவனந்தபுரம் விமான நிலையத்தில் நடந்த உள்ளூர் சுங
-[skip] தெலங்கானா மாநிலத்தின் உள்ளூர் தேசிய அளவில் முக்கியமில்லாத வி
-[skip] ஆந்திரப் பிரதேச முதல்வரின் உள்ளூர் அரசு அறிவிப்பு - தமிழ்நாட
-[skip] ஆந்திரப் பிரதேசத்தின் உள்ளூர் போதைப்பொருள் கைது சம்பவம் - தம
-[skip] தெலங்கானா மாநில அரசின் MeeSeva சேவை பற்றிய உள்ளூர் அறிவிப்பு
-[skip] ஒடிசா மாநிலத்தின் உள்ளூர் நிதிக் கடன் பிரச்சினை பற்றிய ஆய்வு
-[skip] இது மகாராஷ்டிரா மாநிலத்தின் மராத்தா இட ஒதுக்கீடு போராட்டம் த
-[skip] இது பிகார் மாநில அரசியல் கட்சிகளுக்கிடையேயான உள்ளூர் கூட்டணி
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiREh2jRzQKAUHMbS68Bk'}
-[skip] கோவா மாநில சட்டமன்றத் தேர்தலுக்கான காங்கிரஸ் கட்சியின் உள்ளூ
-[skip] இது கர்நாடக மாநிலத்தின் உள்ளூர் தொழிற்சங்கப் போராட்டம் தொடர்
-[skip] சத்தீஸ்கரின் உள்ளூர் அரசு நிர்வாகத் தொடர்பான செய்தி; தமிழ்நா
-[திருத்தம்] அதிவேக ரயில் திட்டங்களுக்கு தனி ஒழுங்கும → அதிவேக ரயில் திட்டங்களுக்குத் தனி ஒழுங்க
-[image] களஞ்சியம் (4 சொல்): அதிவேக ரயில் திட்டங்களுக்குத் தனி 
-[publish] அதிவேக ரயில் திட்டங்களுக்குத் தனி ஒழுங்குமுறை சட்டம் முன்மொழிவு
-[skip] உத்தரப் பிரதேசத்தின் உள்ளூர் கட்சி அரசியல் கூற்று — தமிழ்நாட
-[publish] மெல்பர்ன் டெஸ்ட்டில் ஜேமிசன் சாதனை, மழையால் தப்பிய ஆஸ்திரேலியா
-[skip] அமெரிக்காவின் TechCrunch Startup Battlefield நிகழ்வில் தேர்வ
-[skip] இது டெல்லியின் உள்ளூர் சட்டம் ஒழுங்கு சம்பவம், தமிழ்நாட்டுடன
-[skip] மேற்கு வங்க மாநில அரசின் உள்ளூர் நிர்வாக முடிவு - தமிழ்நாட்ட
-[திருத்தம்] பிபிள்யுஎஃப் தரவரிசையில் இந்திய பேட்மிண் → பிডப்ளூஎஃப் தரவரிசையில் சாத்விக்-சிராக்,
-[தரம்] தமிழ் அல்லாத எழுத்து: ডয০৫৭; மூலத்தில் இல்லாத எண்: ৭৫০ → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): பிடபிள்யூஎஃப் தரவரிசையில் சாத்விக்
-[publish] பிடபிள்யூஎஃப் தரவரிசையில் சாத்விக்-சிராக், திரீஷா-காயத்ரி ஆளும் இந்திய பேட்மிண்டன்
-[cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: அதிவேக ரயில் பாதைகளுக்குத் தனிச் சட்டம் ஏன் தேவை?
+[skip] வெளிநாட்டுத் தகவல் — ইराق்கின் உள்நாட்டு নিরাপত்தைச் சம்பவம்
+[publish] பெருநிறுவனங்களுக்கு ஆதரவாக மோடி ஆட்சி என டி.ராஜா குற்றச்சாட்டு
+[skip] இஸ்ரேல் உள் அரசியல் — தமிழ்நாட்டு / இந்திய வாசகரின் அன்றாட வ
+[publish] சென்னை புறநகர் பகுதிகளில் 6 மின்சார ரயில்கள் முழுமையாக ரத்து
+[skip] வெளிநாட்டுப் போர்/மோதல் நிகழ்வு — தமிழ்நாட்டு வாசகரின் அன்றா
+[skip] வெளிநாட்டுத் தரப்பிற்கிற்குச் சம்பந்தமான ஐரோப்பிய உள்நாட்டு 
+[skip] வெளிநாட்டுத் தகவல் — ஈராக்-அமெரிக்கச் சூழ்நிலை தமிழ்நாட்டு/இ
+[skip] வெளிநாட்டு வணிக/தொழில்நுட்பக் கொள்கைச் செய்தி — தமிழ்நாட்டு/
+[skip] சவூதி அரேபியா உள்நாட்டு ராணுவ நிகழ்வு. தமிழ்நாடு/இந்தியப் வா
+[திருத்தம்] ரயில்வே என்டிபிசி பட்டதாரி தேர்வுக்கு 3, → ரயில்வே என்டிபிসி பட்டதாரி தேர்வுக்கு 3,
+[தரம்] தமிழ் அல்லாத எழுத்து: স → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): ரயில்வே என்டிபிசி பட்டதாரி தேர்வுக
+[publish] ரயில்வே என்டிபிசி பட்டதாரி தேர்வுக்கு 3,548 பணியிடங்களுக்கான அனுமதி அட்டை வெளியீடு
+[திருத்தம்] பதவி நிலைப் பட்டியலில் பிழை, பெயரை நீக்க → பதவிநிலைப் பட்டியலில் பிழை, பெயரை நீக்கி
+[publish] பதவிநிலைப் பட்டியலில் பிழை, பெயரை நீக்கிய தமிழக வெற்றிக் கழகம்
+[image] களஞ்சியம் (2 சொல்): தமிழ்நாடு கல்லூரி வேலைவாய்ப்பு நிய
+[publish] தமிழ்நாடு கல்லூரி வேலைவாய்ப்பு நியமனம் கணிசமாகக் குறைவு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiRW3nvJT316krS4WKKNv'}
+[skip] கட்சிக் கூட்டு அல்லது உள் நடவடிக்கை — அரசு அறிவிப்பு அல்ல. g
+[திருத்தம்] அமெரிக்கா-சீனா வர்த்தக உடன்படிக்கை நீட்ட → அமெரிக்கா-சீனா வர்த்தக休止 நீட்டிப்பு, வளர
+[தரம்] தமிழ் அல்லாத எழுத்து: আইরা休止 → ஒரு திருத்தம்
+[publish] அமெரிக்கா-சீனா வர்த்தக போர் நிறுத்த நீட்டிப்பு, வளர்முக சந்தைகளில் உயர்வு
+[brief] காலை brief தயார்
+[jobs] தொகுப்பு 10
+[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
 [market] தங்கம் 22K ₹11186 · சென்செக்ஸ் 82179
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] subs=7 sent=0 skipped=1 failed=0
+[push] subs=7 sent=6 skipped=1 failed=0
 [done] feed 300 · pending 0 · எழுதியவை 10
