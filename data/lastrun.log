@@ -1,22 +1,22 @@
 [fetch] RBI: 8 புதியவை
-[fetch] ET Markets: 8 புதியவை
+[fetch] ET Markets: 5 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 19 புதியவை
+[fetch] The Hindu TN: 21 புதியவை
 [fetch] Dinamani TN: 30 புதியவை
-[fetch] BBC Tamil: 10 புதியவை
-[fetch] BBC World: 12 புதியவை
-[fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 18 புதியவை
-[fetch] The Hindu Sport: 29 புதியவை
+[fetch] BBC Tamil: 7 புதியவை
+[fetch] BBC World: 6 புதியவை
+[fetch] Al Jazeera: 13 புதியவை
+[fetch] ESPNcricinfo: 16 புதியவை
+[fetch] The Hindu Sport: 30 புதியவை
 [fetch] The Hindu Cinema: 3 புதியவை
 [fetch] Cinema Express: 18 புதியவை
 [fetch] The Hindu Tech: 1 புதியவை
 [fetch] Wired: 23 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 3 புதியவை
+[fetch] The Hindu Health: 4 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 11 புதியவை
+[fetch] FreeJobAlert: 12 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -29,19 +29,19 @@
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
 [fetch] Bar and Bench: 1 புதியவை
-[fetch] The Hindu Legal: 29 புதியவை
+[fetch] The Hindu Legal: 26 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 27 புதியவை
-[fetch] Dinamani Sports: 23 புதியவை
+[fetch] Dinamani Sports: 26 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
-[fetch] TechCrunch: 10 புதியவை
-[fetch] The Verge: 8 புதியவை
-[fetch] The Hindu National: 29 புதியவை
+[fetch] TechCrunch: 13 புதியவை
+[fetch] The Verge: 7 புதியவை
+[fetch] The Hindu National: 26 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 29 புதியவை
+[fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
@@ -56,8 +56,8 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f53ccb27c50>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 29 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f2151a59690>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 26 புதியவை
 [fetch] Dinamani Govt: 30 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
@@ -65,64 +65,52 @@
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 19 புதியவை
+[fetch] TN Police News: 23 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 562 → நிகழ்வுகள் 520
-[triage] 520 → 85 | காலி: govt:3, india:2, court:2, crime:2, health:2
-[திருத்தம்] கேமரூனில் ராப் பாடகர் நிகழ்ச்சிக்கு முன் → கேமரூனில் ராப் பாடகர் நிகழ்ச்சிக்கு முன்
-[tts-edge] 63b46aa47831: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[hold] கேமரூனில் ராப் பாடகர் நிகழ்ச்சிக்கு முன் கூட்ட நெரிசலில் குறைந்தது 21 பேர் பலி
-[skip] வங்கதேசத்தின் உள் அரசியல் நிகழ்வு. தமிழ்நாட்டு/இந்திய வாசகரி
-[skip] உலக செய்தி அல்ல — தமிழ்நாட்டுப் பிராந்திய சுகாதாரத் திட்ட அல
-[skip] வெளிநாட்டுப் போர்/ராணுவ நடவடிக்கை — தமிழ்நாட்டு/இந்திய வாசகர
-[skip] அமெரிக்கா-கியூபா உறவு பற்றிய அரசியல் கருத்து. தமிழ்நாட்டு/இந
-[skip] உலக நிகழ்வு — தமிழ்நாட்டு வாசகரைப் பாதிக்கவில்லை. பொலிவியாவி
-[skip] வெளிநாட்டுப் பேரிடர் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரைக் கொ
-[skip] சவூதி அரேபியாவின் உள்நாட்டு ராணுவ நிகழ்வு. தமிழ்நாட்டு/இந்தி
-[skip] இஸ்ரேலின் உள்நாட்டு அரசியல் மற்றும் ஆர்ப்பாட்டம். தமிழ்நாட்ட
-[skip] உலக நிகழ்வு — தமிழ்நாடு/இந்தியாவுடன் நேரடித் தொடர்பு இல்லை, 
-[skip] உலக நிகழ்வு — தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் பாதிக்கவி
-[skip] வெளிநாட்டுக் குறிப்பிட்ட அரசியல் மோதல் — தமிழ்நாட்டு/இந்திய 
-[skip] வெளிநாட்டுப் உள்ளூர் விபத்து — தமிழ்நாட்டு/இந்திய வாசகரைப் ப
-[skip] வெளிநாட்டுப் போர் / நடுதரைக் கடலோரக் கொள்வளவு சம்பவம் — தமிழ
-[skip] வெளிநாட்டுக் குறிப்பாக மற்றும் தமிழ்நாட்டு/இந்திய வாசகரின் அ
-[skip] வெளிநாட்டுத் தகவல் — சிரியா-இஸ்ரேல் மோதல். தமிழ்நாட்டு/இந்தி
-[skip] ইরাকের অভ্যন্তরীণ রাজনৈতিক সংকট — তমিழ்நாড்/ভারতের পাঠকদের জ
-[skip] வெளிநாட்டுத் தகவல் — லெபனான் உள்நாட்டு அரசியல் மற்றும் ஈரான்
-[skip] Afghanistan-Pakistan எல்லைப் பிரச்சினை தமிழ்நாட்டு/இந்திய வா
-[skip] அமெரிக்க உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வாசகரைக் கணிச
-[skip] உலக செய்திகளில் தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ்வைப் 
-[skip] வெளிநாட்டு மத்திய-கிழக்கு இராணுவ மோதல். தமிழ்நாட்டு/இந்திய வ
-[skip] வெளிநாட்டுப் போர்/மோதல் செய்தி — தமிழ்நாட்டு வாசகரின் அன்றாட
-[skip] வெளிநாட்டு உள்நாட்டு அரசியல். ईरान்ன் உள்ளூர் நிலை தமிழ்நாட்
-[திருத்தம்] உதய் சஹாரன் விஜய் ஹசாரே கோப்பையில் சாதனை → உதய் சஹாரன் விஜய் ஹசாரே கோப்பையில் ஒரு இ
-[தரம்] தமிழ் அல்லாத எழுத்து: কভরা → ஒரு திருத்தம்
-[tts-edge] f95ce4be08dc: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] உதய் சஹாரன் விஜய் ஹசாரே கோப்பையில் ஒரு இனிங்ஸில் அதிகபட்ச சிக்ஸ் சாதனை
-[skip] இந்தியா-இலங்கை நடுவ நடக்கும் ক্রিকெட் போட்டியின் அணி மாற்றம்
-[skip] வெளிநாட்டுத் தொடர்ச்சி — நியூசிலாந்து-ஆஸ்திரேலியா சோதனைப் போ
-[skip] வெளிநாட்டுப் பெண்கள் கிரிக்கெட் T20 தொடர்; தமிழ்நாட்டு வாசகர
-[skip] வெளிநாட்டு உள்நாட்டு ராணுவ விவகாரம் — தமிழ்நாட்டு/இந்திய வாச
-[skip] வெளிநாட்டுப் போர்/மோதல் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரின்
-[skip] உலக நிகழ்வு என்றாலும் தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
-[skip] உலக நிகழ்வு என்றாலும் தமிழ்நாட்டு வாசகரின் அன்றாட வாழ்வைப் ப
-[skip] வெளிநாட்டுப் பொருளாயிற்று — அமெரிக்கா-கியூபா அரசியல் மோதல், 
-[skip] வெளிநாட்டுச் செய்திகளில் வெளிநாட்டுத் தரப்பின் நபரின் ব්බ་ශ්
-[skip] வெளிநாட்டு ராணுவ নৌசেனை நடவடிக்கை — தமிழ்நாடு அல்லது இந்திய 
-[skip] வெளிநாட்டுச் சம்பவம் — இஸ்ரேல்-பாலஸ்தீன மோதல் தொடர்பான ஒரு ம
-[publish] நிக்கோபார், சத்தீஸ்கர் திட்டங்களில் பழங்குடியினர் உரிமை பறிப்பு குற்றச்சாட்டு
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் இல்லை - எந்த மாந
-[skip] பிற மாநில உள்ளூர் அரசியல் — நிக்கோபார் (அந்தமான்) மற்றும் ছत
-[skip] மேற்கு வங்க மாநிலத்தின் உள்ளூர் நீதிமன்ற வழக்கு, தமிழ்நாட்டு
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Traffic to be diverted for Metro Rail constructi
-[skip] உலக சுகாதாரக் குறிப்பு — தமிழ்நாட்டு வாசகரின் உடனடி பாதிப்பு
-[skip] வெளிநாட்டுச் செய்திச் மூலம் (The Hindu Govt Policy என்று குற
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Governor launches four diabetes drugs, nationwid
-[skip] ஆந்திர பிரதேசம் உள்ளூர் சுகாதார விஷயம் — தமிழ்நாட்டுக்கு நேர
-[skip] மத்திய பிரதேச மாநில பொலிஸ் நடவடிக்கை; தமிழ்நாட்டுக்கு நேரடித
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiSbgJoVXBcsXsdbd6ZMQ'}
-[filler] tech கட்டுரை
-[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
+[run] புதியவை 542 → நிகழ்வுகள் 502
+[triage] 502 → 51 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[skip] வெளிநாட்டுத் தொடர் (ஐபিএல் அல்லாத). தமிழ்நாட்டு/இந்திய அணிக்
+[skip] இது மேற்கு வங்க மாநிலத்தின் உள்ளூர் வழக்கு - கல்கத்தா உயர்நீ
+[skip] பஞ்சாப் மற்றும் ஹரியானா உயர்நீதிமன்றம், லூதியானா மாவட்ட நீதி
+[skip] உत்தரப் பிரதேশத்தின் உள்நாட்டு மருந்து ஒழுங்குமுறைத் திட்டம்
+[skip] தமிழ்நாட்டுக்கு நேரடிச் சம்பந்தம் இல்லை — வெளிநாட்டு ஜப்பানி
+[image] களஞ்சியம் (2 சொல்): தமிழக வாக்காளர் பட்டியல் திருத்தம்
+[tts-edge] 8be731c9cdbf: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] தமிழக வாக்காளர் பட்டியல் திருத்தம்: ஜனவரி 4-இல் இறுதிப் பட்டியல்
+[skip] மூலத்தில் ஒரே தலைப்பு வரி மட்டுமே உள்ளது, விரிவான தகவல் இல்ல
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் (யார் ஆளுநர், எங
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiSww44ikNmWRkyD9pM7A'}
+[திருத்தம்] சென்னை விமான நிலையத்தில் ரூ.480 கோடியில் → சென்னை விமான நிலையத்தில் ரூ.480 கோடியில்
+[tts-edge] a0cd63dafdce: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] சென்னை விமான நிலையத்தில் ரூ.480 கோடியில் 11 புதிய இணைப்பு ஓடுபாதைகள்
+[திருத்தம்] விவசாயிகளுக்கு நம்பிக்கை ஏற்படுத்த வேண்ட → விவசாயிகளுக்கு நம்பிக்கை ஏற்படுத்த வேண்ட
+[publish] விவசாயிகளுக்கு நம்பிக்கை ஏற்படுத்த வேண்டும்: முதலமைச்சர் மு.க.ஸ்டாலின் வலியுறுத்தல்
+[திருத்தம்] கோவை ஐடி பெண் கொலை வழக்கு, குற்றம் சாட்ட → கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கு, குற்
+[image] களஞ்சியம் (3 சொல்): கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கு
+[publish] கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கு, குற்றம் சாட்டப்பட்டவர் ஜன. 7 வரை காவலில்
+[skip] உலக சுகாதாரக் கருவியாக இருந்தாலும், டিআர் காங்கோவின் உள்ளூர்
+[skip] நேपালத்து உள்நாட்டு விபத்து — தமிழ்நாட்டு/இந்திய வாசகரைப் பா
+[தரம்] தமிழ் அல்லாத எழுத்து: ര → ஒரு திருத்தம்
+[publish] இந்தியா இலங்கை மூன்றாம் டி20: சுத்த ஸ்வீப்
+[திருத்தம்] டிவிகே நிற விவகாரம்; முதல்வர் படைப்பாகம் → தவெக நிற விவகாரம்; முதல்வர் அலுவலகக் கட்
+[image] களஞ்சியம் (3 சொல்): தவெக நிற விவகாரம்; முதல்வர் அலுவலக
+[publish] தவெக நிற விவகாரம்; முதல்வர் அலுவலகக் கட்டிடத்தின் வண்ணம் மாற்ற அரசு உத்தரவு
+[image] களஞ்சியம் (2 சொல்): கோயம்புத்தூர் தொழில்நுட்பக் கலைஞர்
+[publish] கோயம்புத்தூர் தொழில்நுட்பக் கலைஞர் கொலை வழக்கு - கோவாவில் சந்தேக நபர் கைது
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiSxJzme7ksfrUE4rhBpH'}
+[publish] வெற்றித் தமிழ்நாடு திருவிழாவுக்கு 38 கோடி செலவு தேவையற்றது: பெ.சண்முகம்
+[திருத்தம்] வீட்டு மின் மீட்டர் அளவீடு தானியங்கி முற → வீடுகளில் மின் மீட்டர் அளவீடு தானியங்கி 
+[தரம்] தமிழ் அல்லாத எழுத்து: ര → ஒரு திருத்தம்
+[publish] வீடுகளில் மின் மீட்டர் அளவீடு தானியங்கி முறைக்கு மாற்றம்
+[publish] வறட்சி இழப்பீடு அனைத்து விவசாயிகளுக்கும் வழங்க வைகோ வலியுறுத்தல்
+[comic] கதை: சக்கரவர்த்தியிடம் விடை பெறுதல்
+[comic] பலகை 1 தயார்
+[comic] பலகை 2 தயார்
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2026-12-28.png · நாள் 110
+[rasi] ராசிபலன் தயார்
 [market] தங்கம் 22K ₹11201 · சென்செக்ஸ் 82179
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
@@ -130,5 +118,4 @@
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] subs=7 sent=0 skipped=1 failed=0
-[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
-[done] feed 300 · pending 1 · எழுதியவை 3
+[done] feed 300 · pending 1 · எழுதியவை 10
