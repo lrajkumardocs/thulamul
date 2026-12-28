@@ -1,22 +1,23 @@
+[expire] 63b46aa47831
 [fetch] RBI: 8 புதியவை
-[fetch] ET Markets: 5 புதியவை
+[fetch] ET Markets: 8 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 21 புதியவை
-[fetch] Dinamani TN: 30 புதியவை
+[fetch] The Hindu TN: 17 புதியவை
+[fetch] Dinamani TN: 22 புதியவை
 [fetch] BBC Tamil: 7 புதியவை
 [fetch] BBC World: 6 புதியவை
-[fetch] Al Jazeera: 13 புதியவை
+[fetch] Al Jazeera: 22 புதியவை
 [fetch] ESPNcricinfo: 16 புதியவை
-[fetch] The Hindu Sport: 30 புதியவை
+[fetch] The Hindu Sport: 29 புதியவை
 [fetch] The Hindu Cinema: 3 புதியவை
 [fetch] Cinema Express: 18 புதியவை
 [fetch] The Hindu Tech: 1 புதியவை
 [fetch] Wired: 23 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 4 புதியவை
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 3 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 12 புதியவை
+[fetch] FreeJobAlert: 10 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -28,13 +29,13 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 1 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
 [fetch] The Hindu Legal: 26 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 27 புதியவை
 [fetch] Dinamani Sports: 26 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
-[fetch] TechCrunch: 13 புதியவை
+[fetch] TechCrunch: 14 புதியவை
 [fetch] The Verge: 7 புதியவை
 [fetch] The Hindu National: 26 புதியவை
 [fetch] NDTV India: 20 புதியவை
@@ -56,66 +57,75 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f2151a59690>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f78f9972f10>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 26 புதியவை
-[fetch] Dinamani Govt: 30 புதியவை
+[fetch] Dinamani Govt: 22 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 23 புதியவை
+[fetch] TN Police News: 13 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 542 → நிகழ்வுகள் 502
-[triage] 502 → 51 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[skip] வெளிநாட்டுத் தொடர் (ஐபিএல் அல்லாத). தமிழ்நாட்டு/இந்திய அணிக்
-[skip] இது மேற்கு வங்க மாநிலத்தின் உள்ளூர் வழக்கு - கல்கத்தா உயர்நீ
-[skip] பஞ்சாப் மற்றும் ஹரியானா உயர்நீதிமன்றம், லூதியானா மாவட்ட நீதி
-[skip] உत்தரப் பிரதேশத்தின் உள்நாட்டு மருந்து ஒழுங்குமுறைத் திட்டம்
-[skip] தமிழ்நாட்டுக்கு நேரடிச் சம்பந்தம் இல்லை — வெளிநாட்டு ஜப்பানி
-[image] களஞ்சியம் (2 சொல்): தமிழக வாக்காளர் பட்டியல் திருத்தம்
-[tts-edge] 8be731c9cdbf: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] தமிழக வாக்காளர் பட்டியல் திருத்தம்: ஜனவரி 4-இல் இறுதிப் பட்டியல்
-[skip] மூலத்தில் ஒரே தலைப்பு வரி மட்டுமே உள்ளது, விரிவான தகவல் இல்ல
+[run] புதியவை 521 → நிகழ்வுகள் 484
+[triage] 484 → 46 | காலி: india:4, world:3, economy:3, court:3, jobs:3
+[skip] இரண்டு மூலங்களும் தமிழ்நாட்டுக்கு வெளியே உள்ள நிறுவனங்களின் 
+[skip] கொங்கோ-ருவாண்டா சீমை மோதல் பகுதியின் உள்ளூர் சுகாதார விவரம்.
+[skip] கன್னட திரையுலகம் பற்றிய பொதுப் பகுப்பாய்வு — தமிழ்நாட்டு வாச
+[திருத்தம்] கோவை ஐ.டி. பெண் ஊழியர் கொலை வழக்கு, நண்ப → கோயம்புத்தூரில் ஐ.டி. பெண் ஊழியர் கொலை வ
+[தரம்] தமிழ் அல்லாத எழுத்து: र → ஒரு திருத்தம்
+[image] களஞ்சியம் (3 சொல்): கோயம்புத்தூரில் ஐ.டி. பெண் ஊழியர் 
+[tts-edge] 51e194f1b3ab: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] கோயம்புத்தூரில் ஐ.டி. பெண் ஊழியர் கொலை வழக்கு, நண்பருக்கு நீதிமன்றக் காவல்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் (யார் ஆளுநர், எங
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiSww44ikNmWRkyD9pM7A'}
-[திருத்தம்] சென்னை விமான நிலையத்தில் ரூ.480 கோடியில் → சென்னை விமான நிலையத்தில் ரூ.480 கோடியில்
-[tts-edge] a0cd63dafdce: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] சென்னை விமான நிலையத்தில் ரூ.480 கோடியில் 11 புதிய இணைப்பு ஓடுபாதைகள்
-[திருத்தம்] விவசாயிகளுக்கு நம்பிக்கை ஏற்படுத்த வேண்ட → விவசாயிகளுக்கு நம்பிக்கை ஏற்படுத்த வேண்ட
-[publish] விவசாயிகளுக்கு நம்பிக்கை ஏற்படுத்த வேண்டும்: முதலமைச்சர் மு.க.ஸ்டாலின் வலியுறுத்தல்
-[திருத்தம்] கோவை ஐடி பெண் கொலை வழக்கு, குற்றம் சாட்ட → கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கு, குற்
-[image] களஞ்சியம் (3 சொல்): கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கு
-[publish] கோயம்புத்தூர் ஐடி பெண் கொலை வழக்கு, குற்றம் சாட்டப்பட்டவர் ஜன. 7 வரை காவலில்
-[skip] உலக சுகாதாரக் கருவியாக இருந்தாலும், டিআர் காங்கோவின் உள்ளூர்
-[skip] நேपালத்து உள்நாட்டு விபத்து — தமிழ்நாட்டு/இந்திய வாசகரைப் பா
-[தரம்] தமிழ் அல்லாத எழுத்து: ര → ஒரு திருத்தம்
-[publish] இந்தியா இலங்கை மூன்றாம் டி20: சுத்த ஸ்வீப்
-[திருத்தம்] டிவிகே நிற விவகாரம்; முதல்வர் படைப்பாகம் → தவெக நிற விவகாரம்; முதல்வர் அலுவலகக் கட்
-[image] களஞ்சியம் (3 சொல்): தவெக நிற விவகாரம்; முதல்வர் அலுவலக
-[publish] தவெக நிற விவகாரம்; முதல்வர் அலுவலகக் கட்டிடத்தின் வண்ணம் மாற்ற அரசு உத்தரவு
-[image] களஞ்சியம் (2 சொல்): கோயம்புத்தூர் தொழில்நுட்பக் கலைஞர்
-[publish] கோயம்புத்தூர் தொழில்நுட்பக் கலைஞர் கொலை வழக்கு - கோவாவில் சந்தேக நபர் கைது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiSxJzme7ksfrUE4rhBpH'}
-[publish] வெற்றித் தமிழ்நாடு திருவிழாவுக்கு 38 கோடி செலவு தேவையற்றது: பெ.சண்முகம்
-[திருத்தம்] வீட்டு மின் மீட்டர் அளவீடு தானியங்கி முற → வீடுகளில் மின் மீட்டர் அளவீடு தானியங்கி 
-[தரம்] தமிழ் அல்லாத எழுத்து: ര → ஒரு திருத்தம்
-[publish] வீடுகளில் மின் மீட்டர் அளவீடு தானியங்கி முறைக்கு மாற்றம்
-[publish] வறட்சி இழப்பீடு அனைத்து விவசாயிகளுக்கும் வழங்க வைகோ வலியுறுத்தல்
-[comic] கதை: சக்கரவர்த்தியிடம் விடை பெறுதல்
-[comic] பலகை 1 தயார்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-28.png · நாள் 110
-[rasi] ராசிபலன் தயார்
-[market] தங்கம் 22K ₹11201 · சென்செக்ஸ் 82179
+[திருத்தம்] எல்லை நிர்ணயம் அரசியலமைப்புக்கு எதிரானது → எல்லை நிர்ணயம் அரசியலமைப்புக்கு எதிரானது
+[tts-edge] 979e4c8cecfe: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] எல்லை நிர்ணயம் அரசியலமைப்புக்கு எதிரானது; பிராந்தியக் கட்சிகள் மறைந்துவிடும்: தொல்.திருமாவளவன்
+[publish] மதம் மாறியோர் இடஒதுக்கீடு தீர்ப்பை தடுக்க கோரிக்கை
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; செய்தியை உறுதியாக எழுத போத
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான உரை இல்லை; ஐந்து உ
+[திருத்தம்] தொகுதி மறுவரையறை சட்டம் தீங்கு விளைவிக்க → தொகுதி மறுவரையறை சட்டம் தீங்கு விளைவிக்க
+[publish] தொகுதி மறுவரையறை சட்டம் தீங்கு விளைவிக்கும்: தொல்.திருமாவளவன்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] வெற்றித் திருவிழாவை ரத்து செய்ய சிபிஐஎம் → வெற்றித் திருவிழாவை ரத்து செய்ய இந்திய க
+[தரம்] தமிழ் அல்லாத எழுத்து: আইএম → ஒரு திருத்தம்
+[publish] வெற்றித் திருவிழாவை ரத்து செய்ய இந்திய கம்யூனிஸ்ட் கட்சி (சிபிஐஎம்) கோரிக்கை
+[publish] விழுப்புரத்தில் குடிநீர் பற்றாக்குறை புகார்களுக்கு கட்டுப்பாட்டு அறை
+[publish] கட்சி தனிநபர்களை விட பெரியது என பழனிசாமி கருத்து
+[skip] இரண்டு மூலங்களும் ஆந்திரப் பிரதேசத்தில் உள்ள கல்வி நிறுவனங்க
+[skip] திரிபுரா மாநிலத்தின் உள்ளூர் கட்சி அரசியல் செய்தி; தமிழ்நாட்
+[skip] இது மகாராஷ்டிரா மாநிலத்தின் மராட்டா இடஒதுக்கீடு போராட்டம் தொ
+[publish] எம்.பி. அமிர்தபால் சிங்கின் பரோல் உத்தரவை உயர் நீதிமன்றம் ரத்து செய்தது
+[skip] தெலங்கானாவின் உள்ளூர் இயற்கை ஆர்வலர் நிகழ்வு - தமிழ்நாடு தொட
+[skip] அமெரிக்கா உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வாசகரைப் பாத
+[skip] வெளிநாட்டுப் பத்திரிகை, மதக் கட்டுரை — செய்தி அல்ல. தமிழ்நாட
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: GCC plans feasibility studies for two flyovers
+[தரம்] தமிழ் அல்லாத எழுத்து: এডযলি → ஒரு திருத்தம்
+[publish] கௌல் ஷுப்மனைக் கடந்து டாட்டா ஓபன் வெற்றி
+[skip] உலக நிகழ்வுகளுக்கும் தமிழ்நாட்டு வாசகர் தொடர்பு தேவை. ஈரான்-
+[skip] வெளிநாட்டுச் சுகாதாரக் கொள்கை — தமிழ்நாடு அல்லது இந்திய வாசக
+[skip] நயன்தாரா நடிப்பு என்றாலும் சல்மான் கான் முன்னிணை நடிகர். இது
+[skip] த்ரிபுரா மாநிலத்தின் உள்ளூர் கட்சிக் கூட்டுறவு விவரம். தமிழ்
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Air Serbia operates flight with repatriated work
+[skip] வெளிநாட்டுத் திறந்த சதுரங்கப் போட்டி — தமிழ்நாட்டு வாசகரின் 
+[skip] யேமனில் உள்ளூர் மோதல் — தமிழ்நாடு அல்லது இந்திய வாசகரைப் பாத
+[skip] உत्तर प्रदेश மாநிலத்தின் உள்ளூர் வேலைவாய்ப்பு அறிவிப்பு; தமி
+[skip] வெளிநாட்டுச் செய்திக்கு தமிழ்நாட்டுடன் நேரடித் தொடர்பு இல்லை
+[skip] தெலுங்கு சினிமா — தமிழ்நாட்டு வாசகரின் முதல் முன்னுரிமை அல்ல
+[திருத்தம்] 2027ல் இந்திய ரூபாய் மேலும் வலுப்பெறும்  → 2027ல் இந்திய ரூபாய் உலகச் சூறாவளிகளை மீ
+[publish] 2027ல் இந்திய ரூபாய் உலகச் சூறாவளிகளை மீறி வலுவாக செயல்படும் என ஆய்வாளர் கணிப்பு
+[brief] காலை brief தயார்
+[jobs] தொகுப்பு 8
+[cartoon] gemini-2.5-flash-image: படம் தயார்
+[editorial] தராசில் இன்று: வறட்சிக் காலத்தில் விழாச் செலவு குறித்த கேள்வி
+[தரம்] பழையவை: 1 திருத்தம், 0 நீக்கம்
+[market] தங்கம் 22K ₹11110 · சென்செக்ஸ் 82179
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] subs=7 sent=0 skipped=1 failed=0
-[done] feed 300 · pending 1 · எழுதியவை 10
+[push] subs=7 sent=6 skipped=1 failed=0
+[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
+[done] feed 300 · pending 0 · எழுதியவை 10
