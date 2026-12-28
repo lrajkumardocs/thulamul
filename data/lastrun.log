@@ -1,21 +1,21 @@
 [fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 20 புதியவை
+[fetch] ET Markets: 28 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 14 புதியவை
-[fetch] Dinamani TN: 25 புதியவை
-[fetch] BBC Tamil: 10 புதியவை
-[fetch] BBC World: 11 புதியவை
-[fetch] Al Jazeera: 24 புதியவை
-[fetch] ESPNcricinfo: 17 புதியவை
+[fetch] The Hindu TN: 23 புதியவை
+[fetch] Dinamani TN: 29 புதியவை
+[fetch] BBC Tamil: 11 புதியவை
+[fetch] BBC World: 13 புதியவை
+[fetch] Al Jazeera: 25 புதியவை
+[fetch] ESPNcricinfo: 21 புதியவை
 [fetch] The Hindu Sport: 27 புதியவை
-[fetch] The Hindu Cinema: 4 புதியவை
-[fetch] Cinema Express: 19 புதியவை
+[fetch] The Hindu Cinema: 5 புதியவை
+[fetch] Cinema Express: 21 புதியவை
 [fetch] The Hindu Tech: 12 புதியவை
-[fetch] Wired: 23 புதியவை
+[fetch] Wired: 26 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 7 புதியவை
-[fetch] The Hindu Agriculture: 0 புதியவை
+[fetch] The Hindu Health: 6 புதியவை
+[fetch] The Hindu Agriculture: 1 புதியவை
 [fetch] FreeJobAlert: 30 புதியவை
 [fetch] Sarkari Result: 10 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
@@ -28,15 +28,15 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 6 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] Bar and Bench: 1 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
-[fetch] Dinamani Sports: 26 புதியவை
+[fetch] Dinamani Sports: 29 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
-[fetch] TechCrunch: 14 புதியவை
-[fetch] The Verge: 7 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] TechCrunch: 19 புதியவை
+[fetch] The Verge: 10 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 30 புதியவை
@@ -56,66 +56,83 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7fb460fa4090>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 30 புதியவை
-[fetch] Dinamani Govt: 25 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f6af9c9a490>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
+[fetch] Dinamani Govt: 29 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 10 புதியவை
+[fetch] TN Police News: 22 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 640 → நிகழ்வுகள் 570
-[triage] 570 → 49 | காலி: india:4, world:3, health:3, cinema:3, economy:2
-[skip] வெளிநாட்டுச் செய்தி — தமிழ்நாடு அல்லது இந்திய வாசகரைப் பாதிக
-[திருத்தம்] ஆபரேஷன் ட்ரால் டிரெய்லர்: ஜயசூர்யா, ரிதி → ஆபரேஷன் ட்ரால் டிரெய்லர்: ஜயசூர்யா, ரிதி
-[tts-edge] 59f26d3aad29: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] ஆபரேஷன் ட்ரால் டிரெய்லர்: ஜயசூர்யா, ரிதிகா சிங் நடித்த விசாரணை திரில்லர்
-[திருத்தம்] கியூபா மீது அமெரிக்கா தாக்குதல் நடத்தியத → கியூபா மீது அமெரிக்கா ராணுவத் தாக்குதல் 
-[tts-edge] 75a13e115717: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] கியூபா மீது அமெரிக்கா ராணுவத் தாக்குதல் நடத்தியதாக டிரம்ப் அறிவிப்பு
-[publish] கியூபா மீது அமெரிக்கத் தாக்குதல்? வெடிப்புகள், புகை பரவல்
-[திருத்தம்] ஹவானா துறைமுகத்தில் கியூபா மீது அமெரிக்க → ஹவானா துறைமுகத்தில் கியூபா மீது அமெரிக்க
-[நகல்] ஏற்கனவே வெளியானது: கியூபா மீது அமெரிக்கா ராணுவத் தாக்குதல் நடத்தியதாக டிரம்ப் அ
-[திருத்தம்] கியூபா தலைநகர் ஹவானாவில் அமெரிக்கா தாக்க → கியூபாவின் தலைநகர் ஹவானாவில் அமெரிக்கா த
-[image] களஞ்சியம் (2 சொல்): கியூபாவின் தலைநகர் ஹவானாவில் அமெரி
-[publish] கியூபாவின் தலைநகர் ஹவானாவில் அமெரிக்கா தாக்குதல் நடத்தியதாக அதிபர் ட்ரம்ப் அறிவிப்பு
-[திருத்தம்] வங்காளதேச முன்னாள் பிரதமர் ஷேக் ஹசீனா இந → வங்காளதேச முன்னாள் பிரதமர் শেख் হাসিনা இ
-[தரம்] தமிழ் அல்லாத எழுத்து: खনশসহািে → ஒரு திருத்தம்
-[publish] வங்காளதேச முன்னாள் பிரதமர் ஷேக் ஹசீனா இந்திய எல்லையை அடைந்தார்
-[திருத்தம்] பெய்ரூத் தெற்குப் புறநகரில் மூன்று வெடிப → பெய்ரூத் தெற்குப் புறநகரில் மூன்று வெடிப
-[publish] பெய்ரூத் தெற்குப் புறநகரில் மூன்று வெடிப்புகள்
-[திருத்தம்] நாட்டில் நுழைய அனுமதி இல்லை என ஷேக் ஹசீன → நாட்டில் நுழைய அனுமதி இல்லை என শেख் হাসি
-[தரம்] தமிழ் அல்லாத எழுத்து: खनलािংখদ → ஒரு திருத்தம்
-[publish] நாட்டில் நுழைய அனுமதி இல்லை என ஷேக் ஹசீனா தெரிவிப்பு
-[skip] IIT கரக்பூர் மேற்கு வங்காளத்தில் அமைந்துள்ளது; தமிழ்நாட்டுடன
-[skip] இந்திய வானியற்பியல் கழகம் (பெங்களூரு) மற்றும் ஐஐடி பிலாய் (ச
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: நாடாளுமன்ற குளிர்கால கூட்டத்தொடர் 
-[publish] நாடாளுமன்ற குளிர்கால கூட்டத்தொடர் ஐந்தாம் நாள், பழங்குடியினர் பிரச்சினையில் வாக்குவாதம்
-[skip] கேரளாவின் உள்ளூர் பள்ளிச் சம்பவம் - தமிழ்நாடு/இந்தியா தொடர்ப
-[skip] ஆந்திரப் பிரதேசத்தின் உள்ளூர்க் கட்சி உறுப்பினர் சேர்க்கை பற
-[skip] இது கேரள மாநிலத்தின் உள்ளூர் அரசியல் சர்ச்சை தொடர்பான செய்தி
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiTs2FSds91i3xGC7NyH9'}
-[skip] மேற்கு வங்காள மாநிலத்தின் உள்ளூர் நீதிமன்ற விவகாரம் - தமிழ்ந
-[skip] நாடாளுமன்றத்தின் வெளிநாட்டுத் தொடர்பு இல்லாத அன்றாட விவாதம்.
-[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Three killed, 34 injured as two T.N. govt. buses
-[skip] நিউசிலாந்து அணির வெளிநாட்டுத் தொடர் — தமிழ்நாட்டு/இந்திய வாச
-[skip] कांगो में इबोला प्रकोप एक अफ्रीकी देश की स्थानीय स्वास्थ्य आ
-[skip] கன್னட சினிமாவின் உள்ளூர் நிலை — தமிழ்நாட்டு வாசகரின் அறிய வே
-[skip] இது பங்குச் சந்தை தொழில்நுட்ப பகுப்பாய்வு பட்டியல் (stock sc
-[திருத்தம்] பேங்க் ஆஃப் பரோடா வாடிக்கையாளர்களுக்கு 7 → பேங்க் ஆஃப் பரோடாவுக்கு 70 லட்சம் நஷ்டஈட
-[publish] பேங்க் ஆஃப் பரோடாவுக்கு 70 லட்சம் நஷ்டஈடு கட்டளை
-[skip] வெளிநாட்டுத் தயாரிப்பு அறிவிப்பு — தமிழ்நாட்டு/இந்திய வாசகரி
-[skip] മലയാളം സിനിമാ നിർമാതാവിന്റെ മരണം - തമിഴ്നാട്ടിലെ വായനക്കാരെ 
-[filler] health கட்டுரை
-[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11144 · சென்செக்ஸ் 82348
-[weather] புதுப்பிக்கப்பட்டது
+[run] புதியவை 694 → நிகழ்வுகள் 624
+[triage] 624 → 65 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[skip] இது ஜம்மு காஷ்மீர் மாநில அரசியல்/சட்ட தகராறு தொடர்பான மனு தா
+[skip] AIIMS நாக்பூர் மற்றும் ஜம்மு காஷ்மீர் JKSSB ஆகியவை தமிழ்நாட்
+[skip] பொது சுகாதார ஆலோசனை — தமிழ்நாட்டு வாசகரைத் தরவு பாதிக்கும் ந
+[skip] கன്னட திரைப்படம் — தமிழ்நாட்டு வாசகரின் முதல் முன்னுரிமை அல்
+[திருத்தம்] இந்திய கிரிக்கெட் வாரியத்தில் விளையாட்டு → இந்திய கிரிக்கெட் வாரியத்தில் விளையாட்டு
+[image] களஞ்சியம் (2 சொல்): இந்திய கிரிக்கெட் வாரியத்தில் விளை
+[tts-edge] 5dd6c8ee349f: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] இந்திய கிரிக்கெட் வாரியத்தில் விளையாட்டு அறிவியல் மற்றும் மருத்துவத் துறைத் தலைவராக பென் லாங்லி நியமனம்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiUiVPwZz2oJwV3SdvFy2'}
+[திருத்தம்] இருசக்கர வாகனம் பழகும்போது கிணற்றில் விழ → இருசக்கர வாகனம் ஓட்டப் பழகும்போது கிணற்ற
+[image] களஞ்சியம் (2 சொல்): இருசக்கர வாகனம் ஓட்டப் பழகும்போது 
+[tts-edge] 3c36c971a687: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] இருசக்கர வாகனம் ஓட்டப் பழகும்போது கிணற்றில் விழுந்து இரு சிறுவர்கள் பலி
+[image] களஞ்சியம் (2 சொல்): ஸ்ரீபெரும்புதூரில் பேருந்து விபத்த
+[publish] ஸ்ரீபெரும்புதூரில் பேருந்து விபத்தில் மூவர் பலி
+[image] களஞ்சியம் (2 சொல்): மேகதாது அணைக்கு எதிராக தமிழக அனைத்
+[publish] மேகதாது அணைக்கு எதிராக தமிழக அனைத்துக் கட்சிக் கூட்டத்தில் தீர்மானம்
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; உள்ளடக்கம் இல்லை, முதல்வர்
+[skip] கர்நாடகாவின் உள்நாட்டு நீர்ப் பங்கீடு சிக்கல். தமிழ்நாட்டு வ
+[skip] கேமருனில் நடந்த இசை நிகழ்வில் ஏற்பட்ட கூட்டத்தில் உயிரிழப்பு
+[skip] வெளிநாட்டுத் தகவல் — கিউபாவிலிருந்து அமெரிக்கா தொடர்பான ராணு
+[skip] வெளிநாட்டுப் உள்நாட்டு அரசியல். குபா-அமெரிக்கா ஒப்பந்தம் / இ
+[skip] வெளிநாட்டுத் தகவல் — ரஷ்யா-உக்ரைன் யுத்தம் மற்றும் ஃபின்லாந்
+[skip] வெளிநாட்டுக் குறிப்பாக இருந்தாலும், தமிழ்நாடு அல்லது இந்திய 
+[திருத்தம்] கிறிஸ்தவ மதம் மாறியோர் இடஒதுக்கீடு ரத்து → கிறிஸ்தவ மதம் மாறியோர் இட ஒதுக்கீடு ரத்த
+[image] களஞ்சியம் (3 சொல்): கிறிஸ்தவ மதம் மாறியோர் இட ஒதுக்கீட
+[publish] கிறிஸ்தவ மதம் மாறியோர் இட ஒதுக்கீடு ரத்து உத்தரவை எதிர்த்து மேல்முறையீடு
+[தரம்] தமிழ் அல்லாத எழுத்து: ി → ஒரு திருத்தம்
+[publish] மெக்கடாட்டு அணை தொடர்பாக பேச தயார் என கர்நாடக முதல்வர் அறிவிப்பு
+[திருத்தம்] கோயம்புத்தூர் தொழில்நுட்ப பணியாளர் கொலை  → கோயம்புத்தூர் தொழில்நுட்ப பணியாளர் கொலை 
+[image] களஞ்சியம் (3 சொல்): கோயம்புத்தூர் தொழில்நுட்ப பணியாளர்
+[publish] கோயம்புத்தூர் தொழில்நுட்ப பணியாளர் கொலை வழக்கில் சஞ்சயக்கு மூன்று நாள் காவல் விசாரணை அனுமதி
+[திருத்தம்] மேகதாது அணை பிரச்சினை - பிரதமரை சந்திக்க → மேகதாது அணை பிரச்சினை — பிரதமரைச் சந்திக
+[தரம்] தமிழ் அல்லாத எழுத்து: जনািോ → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): மேகதாது அணை பிரச்சினை — பிரதமரைச் 
+[publish] மேகதாது அணை பிரச்சினை — பிரதமரைச் சந்திக்க அனைத்துக் கட்சி பிரதிநிதிகள் நியமனம்.
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] சுவாதி கொலை வழக்கு: கைதான சஞ்சய்க்கு மூன → சுவாதி கொலை வழக்கு: கைதான சஞ்சய்க்கு மூன
+[image] களஞ்சியம் (3 சொல்): சுவாதி கொலை வழக்கு: கைதான சஞ்சய்க்
+[publish] சுவாதி கொலை வழக்கு: கைதான சஞ்சய்க்கு மூன்று நாள் போலீஸ் காவல்
+[skip] வங்கதேசின் உள்நாட்டு அரசியல் நিকழ்வு — தமிழ்நாடு/இந்தியதுடன்
+[skip] தமிழ்நாட்டு உள் அரசியல் — நீதிபதி பதவி நீக்கம் முறையீடு. பிற
+[skip] বাংলাদেশের অভ্যন্তরীণ রাজনীতি — তমিল नादु/भारत वाचकलाई प्रत्
+[skip] உலக அளவிலான தகவல் என்றாலும், தமிழ்நாட்டு/இந்திய வாசகரின் அன்
+[skip] வெளிநாட்டுக் குற்றச் செய்தி — தமிழ்நாட்டு/இந்திய வாசகரைப் பா
+[skip] BBC அறிக்கையில் அமெரிக்கா குபாவுக்கு எதிரான தாக்குதல் பற்றிய
+[publish] உதயநிதி ஸ்டாலின் மீது சிறப்புரிமை மீறல் புகார் - பேரவைத் தலைவருக்கு மனு
+[comic] கதை: வழி மறித்த சந்தேகப் பார்வை
+[comic] பலகை 1 தயார்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.89) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2: பலகை 1-ஐப் போலவே உள்ளது (0.95) — மீண்டும் வரைகிறேன்
+[comic] பலகை 2 தயார்
+[comic] பலகை 3: பலகை 2-ஐப் போலவே உள்ளது (0.98) — மீண்டும் வரைகிறேன்
+[comic] பலகை 3: பலகை 2-ஐப் போலவே உள்ளது (0.83) — மீண்டும் வரைகிறேன்
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2026-12-29.png · நாள் 111
+[rasi] ராசிபலன் தயார்
+[market] தங்கம் 22K ₹11113 · சென்செக்ஸ் 82479
+[weather] பிழை 'current'
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] subs=7 sent=0 skipped=1 failed=0
-[done] feed 300 · pending 0 · எழுதியவை 9
+[done] feed 300 · pending 0 · எழுதியவை 10
