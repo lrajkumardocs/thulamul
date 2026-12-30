@@ -1,5 +1,97 @@
 [
  {
+  "id": "jobs_20261230",
+  "headline": "இன்றைய வேலை அறிவிப்புகள் — 5 · அரசு & தனியார்",
+  "lines": [
+   "ஹைதராபாத் பல்கலைக்கழகம் (UoH) — திட்ட உதவியாளர் (2 இடங்கள்) · கடைசி நாள் 2027-01-15.",
+   "CSIR-நுண்ணுயிரியல் தொழில்நுட்ப நிறுவனம் (IMTECH) — திட்ட ஆய்வு விஞ்ஞானி-II · கடைசி நாள் 2027-01-03.",
+   "மாவட்ட திட்ட அலுவலர் அலுவலகம், பாராபங்கி (உ.பி) — அங்கன்வாடி உதவியாளர் (439 இடங்கள்) · கடைசி நாள் 2026-12-31.",
+   "மாவட்ட திட்ட அலுவலர் அலுவலகம், ஷாம்லி (உ.பி) — அங்கன்வாடி பணியாளர் / உதவியாளர் (176 இடங்கள்) · கடைசி நாள் 2027-01-05.",
+   "பஞ்சாப் மாநில மின் பரிமாற்ற கழகம் (PSTCL) — உதவி துணை நிலைய பணியாளர்."
+  ],
+  "closing": "விண்ணப்பிக்கும் முன் அதிகாரப்பூர்வ அறிவிப்பை சரிபார்க்கவும். பணம் கேட்கும் எந்த அறிவிப்பையும் நாங்கள் இதில் பட்டியலிடவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "FreeJobAlert",
+    "doc": null,
+    "date": "2026-12-30"
+   },
+   {
+    "name": "FreeJobAlert",
+    "doc": null,
+    "date": "2026-12-30"
+   },
+   {
+    "name": "FreeJobAlert",
+    "doc": null,
+    "date": "2026-12-30"
+   },
+   {
+    "name": "FreeJobAlert",
+    "doc": null,
+    "date": "2026-12-30"
+   }
+  ],
+  "topic": "jobs",
+  "topic_ta": "வேலை · தேர்வு",
+  "entities": [
+   "ஹைதராபாத் பல்கலைக்கழகம் (UoH)",
+   "CSIR-நுண்ணுயிரியல் தொழில்நுட்ப நிறுவனம் (IMTECH)",
+   "மாவட்ட திட்ட அலுவலர் அலுவலகம், பாராபங்கி (உ.பி)",
+   "மாவட்ட திட்ட அலுவலர் அலுவலகம், ஷாம்லி (உ.பி)"
+  ],
+  "confidence": 0.8,
+  "flags": [],
+  "jobs": [
+   {
+    "org": "ஹைதராபாத் பல்கலைக்கழகம் (UoH)",
+    "post": "திட்ட உதவியாளர்",
+    "count": "2",
+    "last_date": "2027-01-15",
+    "type": "அரசு",
+    "link": "https://www.freejobalert.com/articles/uoh-project-assistants-recruitment-2026-3095279"
+   },
+   {
+    "org": "CSIR-நுண்ணுயிரியல் தொழில்நுட்ப நிறுவனம் (IMTECH)",
+    "post": "திட்ட ஆய்வு விஞ்ஞானி-II",
+    "count": null,
+    "last_date": "2027-01-03",
+    "type": "அரசு",
+    "link": "https://www.freejobalert.com/articles/csir-imtech-project-research-scientist-ii-recruitment-2026-apply-online-3095277"
+   },
+   {
+    "org": "மாவட்ட திட்ட அலுவலர் அலுவலகம், பாராபங்கி (உ.பி)",
+    "post": "அங்கன்வாடி உதவியாளர்",
+    "count": "439",
+    "last_date": "2026-12-31",
+    "type": "அரசு",
+    "link": "https://www.freejobalert.com/articles/up-anganwadi-barabanki-anganwadi-sahayika-recruitment-2026-3095275"
+   },
+   {
+    "org": "மாவட்ட திட்ட அலுவலர் அலுவலகம், ஷாம்லி (உ.பி)",
+    "post": "அங்கன்வாடி பணியாளர் / உதவியாளர்",
+    "count": "176",
+    "last_date": "2027-01-05",
+    "type": "அரசு",
+    "link": "https://www.freejobalert.com/articles/district-programme-officer-shamli-recruitment-2026-anganwadi-helper-3095273"
+   },
+   {
+    "org": "பஞ்சாப் மாநில மின் பரிமாற்ற கழகம் (PSTCL)",
+    "post": "உதவி துணை நிலைய பணியாளர்",
+    "count": null,
+    "last_date": null,
+    "type": "அரசு",
+    "link": ""
+   }
+  ],
+  "image": null,
+  "status": "published",
+  "published_at": "2026-12-30T17:20+05:30",
+  "created_ts": 1798631400.985219,
+  "audio": "data/audio/jobs_20261230.mp3"
+ },
+ {
   "id": "jobs_20261229",
   "headline": "இன்றைய வேலை அறிவிப்புகள் — 7 · அரசு & தனியார்",
   "lines": [
@@ -1203,264 +1295,5 @@
   "published_at": "2026-12-23T11:40+05:30",
   "created_ts": 1798006238.5306916,
   "audio": "data/audio/jobs_20261223.mp3"
- },
- {
-  "headline": "ஐஐடி இந்தூர்: 4 ஆதரவு பணியாளர் பதவிகளுக்கு விண்ணப்பம் அழைப்பு",
-  "lines": [
-   "இந்திய தொழில்நுட்ப நிறுவனம் இந்தூர் (ஐஐடி இந்தூர்) விடுதி ஒருங்கிணைப்பு அலுவலத்தில் 4 ஆதரவு பணியாளர் பதவிக்கு விண்ணப்பம் கேட்டுள்ளது.",
-   "விண்ணப்பிக்கவேண்டிய நபர் உயர்நிலைக் கல்வியையாவது முடித்திருக்க வேண்டும்.",
-   "ஐஐடி இந்தூர் நிர்வாகம் விண்ணப்பிதர்களை நேர்காணல் மூலம் தேர்ந்தெடுக்கும் என்று அறிவித்துள்ளது.",
-   "பணி விவரம் மற்றும் விண்ணப்பப் படிவம் gad-hrms.frevo.co.in தளத்தில் கிடைக்கும்.",
-   "விண்ணப்பம் அளிப்பதற்கான இறுதி நாள் 24 டிசம்பர் 2026 ஆகும்."
-  ],
-  "closing": "வயது, தகுதி, சிறப்புத் தேவைப்பாடு பற்றிய விவரம் பெற விண்ணப்பதாரர் ஐஐடி இந்தூர் நிர்வாக அலுவலத்தை அணுகி அறியலாம்.",
-  "closing_type": "watch",
-  "sources": [
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-22"
-   }
-  ],
-  "topic": "jobs",
-  "entities": [
-   "ஐஐடி இந்தூர்",
-   "விடுதி ஒருங்கிணைப்பு அலுவலம்",
-   "ஆதரவு பணியாளர்"
-  ],
-  "confidence": 0.75,
-  "en": {
-   "headline": "IIT Indore: Recruitment for 4 Support Staff Positions",
-   "lines": [
-    "Indian Institute of Technology Indore (IIT Indore) has invited applications for 4 support staff positions in its hostel coordination unit.",
-    "Applicants must have completed at least senior secondary education.",
-    "IIT Indore administration will select candidates through interview process.",
-    "Job details and application form are available on gad-hrms.frevo.co.in portal.",
-    "The final date to submit applications is 24 December 2026."
-   ],
-   "closing": "Candidates can contact IIT Indore administration office for details on age, qualifications, and special requirements."
-  },
-  "front_cat": "exam_jobs_deadline",
-  "image_query": "",
-  "wiki_subject": "Indian Institute of Technology Indore",
-  "person_en": "",
-  "urgent": true,
-  "affected": "சிலர்",
-  "flags": [
-   "single_source"
-  ],
-  "id": "e43acbaed0a5",
-  "topic_ta": "வேலை · தேர்வு",
-  "published_at": "2026-12-22T17:57+05:30",
-  "links": [
-   "https://www.freejobalert.com/articles/iit-indore-attendant-hostel-coordination-unit-recruitment-2026-3093114"
-  ],
-  "image": {
-   "url": "data/bank/jobs03.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/e43acbaed0a5.mp3",
-  "created_ts": 1797942460.6978524,
-  "status": "published"
- },
- {
-  "headline": "ஐசிஎம்ஆர், அமலாக்கத் துறையில் நூற்றுக்கும் மேற்பட்ட பணியிடங்கள்",
-  "lines": [
-   "இந்திய மருத்துவ ஆராய்ச்சி கவுன்சில் மற்றும் அமலாக்கத் துறை ஆகியவை புதிய பணியிடங்களுக்கு விண்ணப்பங்களை வரவேற்றுள்ளன.",
-   "ஐசிஎம்ஆர் மூத்த ஆலோசகர் மற்றும் ஆலோசகர் உள்ளிட்ட பத்து பணியிடங்களுக்கும், அமலாக்கத் துறை நூற்றிருபத்து நான்கு சட்ட ஆலோசகர் பணியிடங்களுக்கும் அறிவிப்பு வெளியிடப்பட்டுள்ளது.",
-   "ஐசிஎம்ஆர் பணியிடங்களுக்கு தபால் வழியாகவும், அமலாக்கத் துறை பணியிடங்களுக்கு மின்னஞ்சல் வழியாகவும் விண்ணப்பிக்க வேண்டும் என அறிவிக்கப்பட்டுள்ளது.",
-   "ஐசிஎம்ஆர் விண்ணப்பிக்க கடைசி நாள் ஜனவரி ஆறு என்றும், அமலாக்கத் துறைக்கு ஜனவரி இருபது என்றும் தெரிவிக்கப்பட்டுள்ளது.",
-   "மேலும் விவரங்களுக்கு முறையே icmr.gov.in மற்றும் enforcementdirectorate.gov.in இணையதளங்களைப் பார்வையிடலாம் என அறிவுறுத்தப்பட்டுள்ளது."
-  ],
-  "closing": "இரண்டு அறிவிப்புகளும் மத்திய அரசுத் துறைகளால் வெளியிடப்பட்டவை; தகுதி, வயது விவரங்களுக்கு அந்தந்த இணையதளத்தைப் பார்வையிடலாம்.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "FreeJobAlert",
-    "doc": "D-11016/IFD Extramural/2026-27 (E-300443)",
-    "date": null
-   },
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "jobs",
-  "entities": [
-   "ஐசிஎம்ஆர்",
-   "அமலாக்கத் துறை",
-   "மத்திய நிதி அமைச்சகம்",
-   "சட்ட ஆலோசகர்",
-   "மூத்த ஆலோசகர்"
-  ],
-  "confidence": 0.75,
-  "en": {
-   "headline": "ICMR, Enforcement Directorate announce over 130 job vacancies",
-   "lines": [
-    "The Indian Council of Medical Research and the Directorate of Enforcement have invited applications for new vacancies.",
-    "ICMR has notified 10 posts including Senior Consultant and Consultant, while the Enforcement Directorate has notified 124 Legal Consultant posts.",
-    "Applications for ICMR posts must be submitted offline, while Enforcement Directorate applications must be sent by email.",
-    "The last date to apply for ICMR posts is January 6, while for the Enforcement Directorate it is January 20.",
-    "Candidates have been advised to visit icmr.gov.in and enforcementdirectorate.gov.in respectively for further details."
-   ],
-   "closing": "Both notifications were issued by central government departments, and eligibility details can be checked on the respective websites."
-  },
-  "id": "d770c23ab516",
-  "flags": [
-   "single_source"
-  ],
-  "topic_ta": "வேலை · தேர்வு",
-  "published_at": "2026-12-22T17:54+05:30",
-  "links": [
-   "https://www.freejobalert.com/articles/icmr-recruitment-2026-senior-consultant-3093116",
-   "https://www.freejobalert.com/articles/ed-legal-consultant-recruitment-2026-3093057",
-   "https://www.freejobalert.com/articles/madurai-forest-division-nature-conservation-recruitment-2026-3093096",
-   "https://www.freejobalert.com/articles/iit-indore-recruitment-2026-electrician-plumber-carpenter-3093094",
-   "https://www.freejobalert.com/articles/district-court-barabanki-recruitment-2026-apply-offline-for-95-junior-assistant-senior-assistant-and-more-posts-3093083"
-  ],
-  "image": {
-   "url": "data/bank/jobs02.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/d770c23ab516.mp3",
-  "created_ts": 1797942247.4152799,
-  "front_cat": "routine",
-  "image_query": "",
-  "person_en": "",
-  "wiki_subject": "",
-  "urgent": false,
-  "affected": "",
-  "status": "published"
- },
- {
-  "id": "jobs_20261222",
-  "headline": "இன்றைய வேலை அறிவிப்புகள் — 9 · அரசு & தனியார்",
-  "lines": [
-   "அகில இந்திய மருத்துவ அறிவியல் நிறுவனம், பாட்னா (AIIMS Patna) — சீனியர் ரெசிடென்ட் (Non-Academic) (128 இடங்கள்) · கடைசி நாள் 2027-01-20.",
-   "தெலங்கானா பொது சேவை ஆணையம் (TGPSC) — டெக்னிக்கல் அசிஸ்டன்ட், டிரேசர் மற்றும் பிற பதவிகள் (235 இடங்கள்) · கடைசி நாள் 2027-01-20.",
-   "மகாராஷ்டிரா மாநில மின்சார பரிமாற்ற நிறுவனம் (MAHATRANSCO) — நிர்வாக பொறியாளர் (சிவில்) (2 இடங்கள்) · கடைசி நாள் 2027-01-29.",
-   "மகாராஷ்டிரா மாநில மின்சார பரிமாற்ற நிறுவனம் (MAHATRANSCO) — நிர்வாக பொறியாளர் (பரிமாற்றம்) (16 இடங்கள்) · கடைசி நாள் 2027-01-29.",
-   "கர்நாடகா தேர்வு ஆணையம் (KEA) — கன்னட ஆசிரியர், ஆங்கில ஆசிரியர் மற்றும் பிற பதவிகள் (13 இடங்கள்) · கடைசி நாள் 2027-01-20."
-  ],
-  "closing": "விண்ணப்பிக்கும் முன் அதிகாரப்பூர்வ அறிவிப்பை சரிபார்க்கவும்; கட்டணம் கேட்கும் எந்த அறிவிப்பையும் இங்கே பட்டியலிடவில்லை.",
-  "closing_type": "watch",
-  "sources": [
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-22"
-   },
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-22"
-   },
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-22"
-   },
-   {
-    "name": "FreeJobAlert",
-    "doc": null,
-    "date": "2026-12-22"
-   }
-  ],
-  "topic": "jobs",
-  "topic_ta": "வேலை · தேர்வு",
-  "entities": [
-   "அகில இந்திய மருத்துவ அறிவியல் நிறுவனம், பாட்னா (AIIMS Patna)",
-   "தெலங்கானா பொது சேவை ஆணையம் (TGPSC)",
-   "மகாராஷ்டிரா மாநில மின்சார பரிமாற்ற நிறுவனம் (MAHATRANSCO)",
-   "மகாராஷ்டிரா மாநில மின்சார பரிமாற்ற நிறுவனம் (MAHATRANSCO)"
-  ],
-  "confidence": 0.8,
-  "flags": [],
-  "jobs": [
-   {
-    "org": "அகில இந்திய மருத்துவ அறிவியல் நிறுவனம், பாட்னா (AIIMS Patna)",
-    "post": "சீனியர் ரெசிடென்ட் (Non-Academic)",
-    "count": "128",
-    "last_date": "2027-01-20",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/aiims-patna-senior-resident-non-academic-recruitment-2026-3092798"
-   },
-   {
-    "org": "தெலங்கானா பொது சேவை ஆணையம் (TGPSC)",
-    "post": "டெக்னிக்கல் அசிஸ்டன்ட், டிரேசர் மற்றும் பிற பதவிகள்",
-    "count": "235",
-    "last_date": "2027-01-20",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/tgpsc-technical-recruitment-2026-3092735"
-   },
-   {
-    "org": "மகாராஷ்டிரா மாநில மின்சார பரிமாற்ற நிறுவனம் (MAHATRANSCO)",
-    "post": "நிர்வாக பொறியாளர் (சிவில்)",
-    "count": "2",
-    "last_date": "2027-01-29",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/mahatransco-executive-engineer-civil-recruitment-2027-3092795"
-   },
-   {
-    "org": "மகாராஷ்டிரா மாநில மின்சார பரிமாற்ற நிறுவனம் (MAHATRANSCO)",
-    "post": "நிர்வாக பொறியாளர் (பரிமாற்றம்)",
-    "count": "16",
-    "last_date": "2027-01-29",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/mahatransco-executive-engineer-transmission-recruitment-2027-3092793"
-   },
-   {
-    "org": "கர்நாடகா தேர்வு ஆணையம் (KEA)",
-    "post": "கன்னட ஆசிரியர், ஆங்கில ஆசிரியர் மற்றும் பிற பதவிகள்",
-    "count": "13",
-    "last_date": "2027-01-20",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/kea-recruitment-2026-kannada-teacher-english-teacher-3092789"
-   },
-   {
-    "org": "சிக்கிம் உயர் நீதிமன்றம்",
-    "post": "IT அசிஸ்டன்ட், டெவலப்பர் மற்றும் பிற பதவிகள்",
-    "count": "6",
-    "last_date": "2026-11-20",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/sikkim-high-court-recruitment-2026-apply-offline-for-6-it-assistant-developer-and-more-posts-3074281"
-   },
-   {
-    "org": "இந்திய பதிவாளர் அலுவலகம் (RGI), உள்துறை அமைச்சகம்",
-    "post": "ஸ்டெனோகிராஃபர் தரம் I",
-    "count": "23",
-    "last_date": "2027-01-11",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/rgi-stenographer-grade-i-recruitment-2026-3092775"
-   },
-   {
-    "org": "தேசிய சுகாதார பணி, கிருஷ்ணா மாவட்டம் (NHM)",
-    "post": "ஆஷா பணியாளர்",
-    "count": "28",
-    "last_date": "2026-12-24",
-    "type": "அரசு",
-    "link": "https://www.freejobalert.com/articles/nhm-krishna-district-asha-recruitment-2026-3092771"
-   },
-   {
-    "org": "மாவட்ட ஆணையர் அலுவலகம், தெற்கு சல்மாரா மன்காச்சர்",
-    "post": "அசிஸ்டன்ட் கம் DEO",
-    "count": "",
-    "last_date": "",
-    "type": "அரசு",
-    "link": ""
-   }
-  ],
-  "image": null,
-  "status": "published",
-  "published_at": "2026-12-22T10:21+05:30",
-  "created_ts": 1797915078.5845127,
-  "audio": "data/audio/jobs_20261222.mp3"
  }
 ]
