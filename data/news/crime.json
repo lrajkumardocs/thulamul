@@ -1,5 +1,132 @@
 [
  {
+  "headline": "மதுரை மத்திய சிறையில் கைதிகள் போராட்டம், இருவருக்குக் காயம்",
+  "lines": [
+   "மதுரை மத்திய சிறையில் கைதிகள் சிலர் மருத்துவ வசதிக் குறைபாடுகளைக் கண்டித்து போராட்டத்தில் ஈடுபட்டனர்.",
+   "இந்தப் போராட்டத்தின்போது ஏற்பட்ட சச்சரவில் இருவர் காயமடைந்தனர்.",
+   "காயமடைந்த இருவரும் அரசு மருத்துவமனையில் சிகிச்சைக்காக அனுமதிக்கப்பட்டுள்ளனர் என்று ஏ.என்.ஐ. செய்தி நிறுவனம் தெரிவித்துள்ளது.",
+   "சிறையில் போதிய மருத்துவ வசதிகள் இல்லை என்பதே கைதிகளின் முக்கியக் குறையாகக் கூறப்படுகிறது.",
+   "இந்தச் சம்பவம் தொடர்பாக சிறை நிர்வாகத்திடமிருந்து அல்லது காவல் துறையிடமிருந்து அதிகாரப்பூர்வ விளக்கம் இதுவரை வெளியாகவில்லை."
+  ],
+  "closing": "இந்தச் சம்பவம் தொடர்பாக சிறை நிர்வாகத்தின் அதிகாரப்பூர்வ விளக்கம் எப்போது வெளியாகும் என்பதைக் கவனிக்க வேண்டும்.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "BBC Tamil",
+    "doc": null,
+    "date": "2026-12-31"
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "மதுரை மத்திய சிறை",
+   "கைதிகள்",
+   "அரசு மருத்துவமனை",
+   "ஏ.என்.ஐ்."
+  ],
+  "confidence": 0.5,
+  "en": {
+   "headline": "Two injured as inmates protest at Madurai Central Jail",
+   "lines": [
+    "Some inmates at Madurai Central Jail staged a protest condemning deficiencies in medical facilities.",
+    "Two people were injured during the protest.",
+    "The injured were admitted to a government hospital for treatment, according to news agency ANI.",
+    "The lack of adequate medical facilities in the jail is said to be the inmates' main grievance.",
+    "No official statement has been issued so far by the jail administration or police regarding the incident."
+   ],
+   "closing": "It remains to be seen when the jail administration will issue an official statement on the incident."
+  },
+  "front_cat": "routine",
+  "image_query": "indian prison generic",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "86f838e54064",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-31T00:25+05:30",
+  "links": [
+   "https://www.bbc.com/tamil/articles/c69qqwve1prno?at_medium=RSS&at_campaign=rss"
+  ],
+  "image": {
+   "url": "data/bank/crime22.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/86f838e54064.mp3",
+  "created_ts": 1798656939.9693506,
+  "status": "published"
+ },
+ {
+  "headline": "தஞ்சாவூர் அருகே ட்ராக்டர் கிணற்றில் விழுந்து நால்வர் உயிரிழப்பு",
+  "lines": [
+   "தஞ்சாவூர் மாவட்டத்தில் ட்ராக்டர் ஒன்று கிணற்றில் விழுந்ததில் விவசாயி ஒருவரும் மூன்று சிறுவர்களும் உயிரிழந்தனர்.",
+   "மொத்தம் நான்கு பேர் இந்த விபத்தில் பலியானதாகத் தெரிகிறது.",
+   "சம்பவம் குறித்து காவல்துறையினர் விசாரணை நடத்தி வருகின்றனர்.",
+   "விபத்து ஏற்பட்ட விதம் குறித்த முழு விவரங்கள் இன்னும் வெளியாகவில்லை.",
+   "மேலும் விவரங்கள் வெளியாகும் வரை இச்செய்தி குறித்த தெளிவு எதிர்பார்க்கப்படுகிறது."
+  ],
+  "closing": "சம்பவம் தொடர்பான முழு விவரங்களும் அதிகாரிகளின் விசாரணை முடிவில் தெரிய வரும் என எதிர்பார்க்கப்படுகிறது.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "தஞ்சாவூர்",
+   "ட்ராக்டர் விபத்து",
+   "விவசாயி"
+  ],
+  "confidence": 0.4,
+  "en": {
+   "headline": "Farmer and three boys die as tractor falls into well near Thanjavur",
+   "lines": [
+    "A tractor fell into a well in Thanjavur district, killing a farmer and three young boys.",
+    "A total of four people are reported to have died in the accident.",
+    "Police have launched an investigation into the incident.",
+    "Full details of how the accident occurred have not yet been released.",
+    "Further clarity on the incident is expected once the police investigation concludes."
+   ],
+   "closing": "Complete details of the incident are expected to emerge once the official investigation is completed."
+  },
+  "front_cat": "mass_casualty",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "dc56e3ee64fc",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-31T00:24+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/farmer-three-boys-die-as-tractor-falls-into-well-near-thanjavur/article71873897.ece"
+  ],
+  "image": {
+   "url": "data/bank/crime02.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/dc56e3ee64fc.mp3",
+  "created_ts": 1798656865.7182062,
+  "status": "published"
+ },
+ {
   "headline": "கோயம்புத்தூர் தொழில்நுட்பப் பணியாளர் கொலை வழக்கில் திட்டமிட்ட சூழ்ச்சி வெளிப்பாடு",
   "lines": [
    "கோயம்புத்தூர் ராமானுஜ நகர் அருகே உள்ள மயானத்தில் ஓர் இளம் பெண் டிசம்பர் 24 ஆம் தேதி காலை உயிரிழந்த நிலையில் கண்டுபிடிக்கப்பட்டார்.",
