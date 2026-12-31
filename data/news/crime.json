@@ -1,5 +1,132 @@
 [
  {
+  "headline": "மதுரை சிறையில் கைதிகள் ரகளை: எட்டு பிரிவுகளில் வழக்குப் பதிவு",
+  "lines": [
+   "மதுரை மத்திய சிறையில் கைதிகள் சிலர் ரகளையில் ஈடுபட்டதாகத் தகவல் வெளியாகியுள்ளது.",
+   "இந்த விவகாரம் தொடர்பாக காவல்துறை எட்டு பிரிவுகளின் கீழ் வழக்குப் பதிவு செய்துள்ளது.",
+   "வழக்கில் நான்கு கைதிகளின் பெயர்கள் முதல் தகவல் அறிக்கையில் சேர்க்கப்பட்டுள்ளன.",
+   "சம்பவம் குறித்த முழு விவரங்கள் இன்னும் அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை.",
+   "வழக்கு தொடர்பாக காவல்துறை மேலும் விசாரணை நடத்தி வருகிறது."
+  ],
+  "closing": "சிறையில் ரகளை ஏற்பட்டதற்கான காரணம் குறித்து இன்னும் தெளிவான தகவல் வெளியாகவில்லை.",
+  "closing_type": "watch",
+  "sources": [
+   {
+    "name": "Dinamani TN",
+    "doc": null,
+    "date": null
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "மதுரை மத்திய சிறை",
+   "கைதிகள்",
+   "காவல்துறை",
+   "வழக்கு"
+  ],
+  "confidence": 0.4,
+  "en": {
+   "headline": "Madurai prison unrest: Case registered under eight sections",
+   "lines": [
+    "Some inmates at Madurai Central Prison reportedly indulged in unrest inside the jail.",
+    "Police have registered a case under eight sections in connection with the incident.",
+    "The names of four inmates have been included in the First Information Report.",
+    "Complete official details about the incident have not yet been released.",
+    "Police are continuing their investigation into the case."
+   ],
+   "closing": "The exact reason behind the unrest inside the prison has not yet been officially clarified."
+  },
+  "front_cat": "routine",
+  "image_query": "",
+  "wiki_subject": "",
+  "person_en": "",
+  "urgent": false,
+  "affected": "ஊர்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "8708f04df572",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-31T13:12+05:30",
+  "links": [
+   "https://www.dinamani.com/tamilnadu/2026/Dec/31/disturbance-at-madurai-prison-case-registered-under-8-sections-4-inmates-named-in-the-fir"
+  ],
+  "image": {
+   "url": "data/bank/crime16.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/8708f04df572.mp3",
+  "created_ts": 1798702941.4494593,
+  "status": "published"
+ },
+ {
+  "headline": "மதுரை மத்தியச் சிறையில் கலவரத்திற்குப் பிறகு இயல்பு நிலை திரும்பியது, ரிமாண்ட் அறைகள் திறக்கப்பட்டன",
+  "lines": [
+   "மதுரையில் உள்ள மத்தியச் சிறையில் ஏற்பட்ட கலவரத்திற்குப் பிறகு, சிறை வளாகத்தில் இயல்பு நிலை படிப்படியாகத் திரும்பியுள்ளது.",
+   "பாதுகாப்புக் காரணங்களுக்காகப் பூட்டப்பட்டிருந்த ரிமாண்ட் தொகுதி அறைகளை, டிசம்பர் 31 காலை சிறை அதிகாரிகள் திறந்துவிட்டனர்.",
+   "இந்த நடவடிக்கைக்கு உதவியாக மதுரை நகர காவல்துறை கூடுதல் படையினரை சிறைக்கு அனுப்பி வைத்தது.",
+   "கலவரத்தின் தீவிரம் கருதி, முன்னெச்சரிக்கை நடவடிக்கையாக அறைகள் பல நாட்களாகப் பூட்டப்பட்டிருந்ததாகத் தெரிகிறது.",
+   "நிலைமையை நிலைநிறுத்தும் வகையில், சிறையில் பாதுகாப்பு கண்காணிப்பு தற்போதும் தொடர்கிறது."
+  ],
+  "closing": "மதுரை மத்தியச் சிறையில் ஏற்பட்ட கலவரம் தொடர்பான முழு விவரங்கள் இதுவரை அதிகாரப்பூர்வமாக வெளியிடப்படவில்லை.",
+  "closing_type": "background",
+  "sources": [
+   {
+    "name": "The Hindu TN",
+    "doc": null,
+    "date": "2026-12-31"
+   }
+  ],
+  "topic": "crime",
+  "entities": [
+   "மதுரை மத்தியச் சிறை",
+   "மதுரை நகர காவல்துறை",
+   "ரிமாண்ட் தொகுதி"
+  ],
+  "confidence": 0.55,
+  "en": {
+   "headline": "Normality returns at Madurai Central Prison after riot",
+   "lines": [
+    "Normality has gradually returned to Madurai Central Prison following a riot that occurred inside the premises.",
+    "Jail authorities unlocked cells in the remand block this morning, which had been sealed as a precaution.",
+    "Madurai City Police sent additional personnel to reinforce jail authorities during the reopening process.",
+    "The cells were reportedly kept locked for a few days as a security measure due to the severity of the unrest.",
+    "Security monitoring inside the prison continues as authorities work to fully stabilise the situation."
+   ],
+   "closing": "Full details regarding the circumstances of the riot at Madurai Central Prison have not yet been officially released."
+  },
+  "front_cat": "routine",
+  "image_query": "indian prison exterior gate",
+  "wiki_subject": "Madurai Central Prison",
+  "person_en": "",
+  "urgent": false,
+  "affected": "மாவட்டம்",
+  "flags": [
+   "single_source",
+   "unverified_claim"
+  ],
+  "id": "9ee29eb03d4f",
+  "topic_ta": "சட்டம் ஒழுங்கு",
+  "published_at": "2026-12-31T13:09+05:30",
+  "links": [
+   "https://www.thehindu.com/news/national/tamil-nadu/madurai-central-prison-riot-normality-returns-cells-unlocked-in-remand-blocks/article71875151.ece"
+  ],
+  "image": {
+   "url": "data/bank/crime14.jpg",
+   "credit": "துலாமுள் AI ஓவியம்",
+   "license": "சொந்தப் படைப்பு",
+   "symbolic": true,
+   "bank": true
+  },
+  "audio": "data/audio/9ee29eb03d4f.mp3",
+  "created_ts": 1798702760.5137408,
+  "status": "published"
+ },
+ {
   "headline": "புத்தாண்டு கொண்டாட்டங்களுக்கு தமிழகத்தில் பாரிய போலீஸ் பாதுகாப்பு",
   "lines": [
    "ஆங்கிலப் புத்தாண்டு கொண்டாட்டங்களை முன்னிட்டு தமிழகம் முழுவதும் காவல்துறை கடும் பாதுகாப்பு ஏற்பாடுகளைச் செய்துள்ளது.",
@@ -3105,127 +3232,6 @@
   },
   "audio": "data/audio/bb2a3727d14c.mp3",
   "created_ts": 1798009243.629668,
-  "front_cat": "routine",
-  "image_query": "",
-  "person_en": "",
-  "wiki_subject": "",
-  "urgent": false,
-  "affected": "",
-  "status": "published"
- },
- {
-  "headline": "காரைக்கால் விவசாயக் கல்லூரி வங்கிக் கணக்கில் இருந்து ₹2.3 கோடி மோசடி",
-  "lines": [
-   "புதுச்சேரி ஆட்சிப் பகுதியான காரைக்காலில் உள்ள ஒரு விவசாயக் கல்லூரியின் வங்கிக் கணக்கிலிருந்து பெரும் தொகை மறைந்துள்ளது.",
-   "கல்லூரியின் வங்கிக் கணக்கிலிருந்து ₹2.3 கோடி ரூபாய் மோசடி செய்யப்பட்டுள்ளதாகத் தெரியவந்துள்ளது.",
-   "இந்த விவகாரம் தொடர்பாக காவல்துறையினர் வழக்குப் பதிவு செய்து விசாரணையைத் தொடங்கியுள்ளனர்.",
-   "தொகை எவ்வாறு திருடப்பட்டது என்பது குறித்து இதுவரை உறுதியான தகவல் வெளியாகவில்லை.",
-   "வங்கி அதிகாரிகளும் கல்லூரி நிர்வாகமும் இந்த நிகழ்வு தொடர்பாக கூடுதல் விசாரணையில் ஈடுபட்டுள்ளனர்."
-  ],
-  "closing": "காவல்துறை விசாரணை முடிந்தபின் மோசடி எவ்வாறு நடந்தது என்பது குறித்த விரிவான தகவல்கள் வெளியாக வாய்ப்புள்ளது.",
-  "closing_type": "watch",
-  "sources": [
-   {
-    "name": "The Hindu TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "crime",
-  "entities": [
-   "காரைக்கால்",
-   "புதுச்சேரி",
-   "விவசாயக் கல்லூரி",
-   "வங்கி",
-   "காவல் துறை"
-  ],
-  "confidence": 0.45,
-  "en": {
-   "headline": "Rupees 2.3 crore siphoned off from Karaikal agriculture college bank account",
-   "lines": [
-    "A large sum has gone missing from the bank account of an agriculture college in Karaikal, a part of Puducherry territory.",
-    "It has come to light that rupees two crore thirty lakh was fraudulently withdrawn from the college's bank account.",
-    "Police have registered a case and begun investigating the matter.",
-    "No confirmed details have yet emerged on how the amount was siphoned off.",
-    "Bank officials and the college administration are also conducting further inquiries into the incident."
-   ],
-   "closing": "Detailed information on how the fraud occurred is expected once the police investigation concludes."
-  },
-  "front_cat": "scam_expose",
-  "image_query": "",
-  "wiki_subject": "",
-  "person_en": "",
-  "urgent": false,
-  "affected": "ஊர்",
-  "flags": [
-   "single_source",
-   "unverified_claim"
-  ],
-  "id": "c2575e94a7e1",
-  "topic_ta": "சட்டம் ஒழுங்கு",
-  "published_at": "2026-12-23T05:45+05:30",
-  "links": [
-   "https://www.thehindu.com/news/cities/puducherry/23-crore-wiped-out-from-bank-account-of-agriculture-college-in-karaikal/article71845676.ece"
-  ],
-  "image": {
-   "url": "data/bank/crime16.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/c2575e94a7e1.mp3",
-  "created_ts": 1797984957.5822067,
-  "status": "published"
- },
- {
-  "headline": "தஞ்சாவூரில் பயிர் நாசத்தால் விவசாயி உயிரிழப்பு, கவலை",
-  "lines": [
-   "தஞ்சாவூர் மாவட்டத்தில் சம்பா மற்றும் தாளடி நெற்பயிர்கள் வாடிப் போனதால் ஒரு விவசாயி உயிரிழந்த சம்பவம் கவலையை ஏற்படுத்தியுள்ளது.",
-   "வடகிழக்குப் பருவமழை குறைவாகப் பெய்ததாலும், மேட்டூர் ஸ்டான்லி நீர்த்தேக்கத்திலிருந்து தண்ணீர் திறக்கப்படாததாலும் காவிரி டெல்டாவில் பயிர் நிலைமை மோசமடைந்துள்ளது.",
-   "இந்த உயிரிழப்பு தொடர்பாக விவசாயிகள் மற்றும் அரசியல் கட்சிகளிடையே கவலையும் அதிருப்தியும் எழுந்துள்ளன.",
-   "சம்பா, தாளடி சாகுபடிக்கு மேட்டூரிலிருந்து முறையான நீர் வரத்து இன்றியமையாதது என விவசாயிகள் தெரிவிக்கின்றனர்.",
-   "நீர் வெளியீடு தொடர்பாக உடனடி நடவடிக்கை கோரி விவசாய அமைப்புகள் அரசிடம் குரல் கொடுத்துள்ளன."
-  ],
-  "closing": "மன அழுத்தத்தில் உள்ளவர்கள் உதவிக்காக மாநில மனநல உதவி எண் 104 அல்லது 14416-ஐ தொடர்பு கொள்ளலாம்.",
-  "closing_type": "background",
-  "sources": [
-   {
-    "name": "The Hindu TN",
-    "doc": null,
-    "date": null
-   }
-  ],
-  "topic": "crime",
-  "entities": [
-   "தஞ்சாவூர்",
-   "காவிரி டெல்டா",
-   "மேட்டூர் அணை",
-   "சம்பா பயிர்",
-   "தாளடி பயிர்"
-  ],
-  "confidence": 0.6,
-  "en": {
-   "headline": "Farmer Dies as Crop Failure"
-  },
-  "id": "186ea920005c",
-  "flags": [
-   "single_source"
-  ],
-  "topic_ta": "சட்டம் ஒழுங்கு",
-  "published_at": "2026-12-23T05:45+05:30",
-  "links": [
-   "https://www.thehindu.com/news/national/tamil-nadu/crop-failure-pushes-farmer-to-end-life-in-thanjavur-district/article71844036.ece"
-  ],
-  "image": {
-   "url": "data/bank/crime14.jpg",
-   "credit": "துலாமுள் AI ஓவியம்",
-   "license": "சொந்தப் படைப்பு",
-   "symbolic": true,
-   "bank": true
-  },
-  "audio": "data/audio/186ea920005c.mp3",
-  "created_ts": 1797984905.0168889,
   "front_cat": "routine",
   "image_query": "",
   "person_en": "",
