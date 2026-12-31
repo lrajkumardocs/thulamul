@@ -1,5 +1,82 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "வளையும் வலை, தப்பும் வழி",
+  "book": 1,
+  "book_ta": "புது வெள்ளம்",
+  "arc": "தஞ்சைக் கோட்டைக்குள்",
+  "day": 114,
+  "file": "data/comic/2027-01-01.png",
+  "summary": "கைது அச்சுறுத்தலில் சிக்கிய வந்தியத்தேவன் தப்பிக்க வழி தேடி கூர்ந்து சுற்றும் நிலையில், வாயில் பக்கம் அசைவு கண்டான்.",
+  "next_hint": "வாயிலில் வந்து நிற்பது என்ன?",
+  "hidden": false,
+  "script": {
+   "title_ta": "வளையும் வலை, தப்பும் வழி",
+   "panels": [
+    {
+     "scene_en": "extreme wide shot of the courtyard inside Pazhuvur mansion compound, vandiyathevan surrounded by soldiers as in reference image, chinna_pazhuvettaraiyar standing at distance giving orders, tense afternoon light, high angle showing the whole enclosed yard with walls",
+     "characters": [
+      "vandiyathevan",
+      "chinna_pazhuvettaraiyar"
+     ],
+     "caption_ta": "சூழ்ந்து நின்ற வீரர்களிடையே வந்தியத்தேவன் சிக்கினான்",
+     "bubbles": [
+      {
+       "speaker": "chinna_pazhuvettaraiyar",
+       "side": "R",
+       "text_ta": "இவனைப் பிடியுங்கள், தப்பிவிடக் கூடாது!"
+      }
+     ]
+    },
+    {
+     "scene_en": "wide shot of vandiyathevan standing near a stone pillar in the mansion courtyard as in reference image, eyes scanning side walls and narrow passage, soldiers closing in from left, evening shadows lengthening, eye-level angle",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "வந்தியத்தேவன் விரைவாகச் சுற்றிலும் கண் ஓட்டினான்",
+     "bubbles": [
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "இந்தச் சுவர்க் கோடியில் ஏதேனும் வழி இருக்குமா?"
+      }
+     ]
+    },
+    {
+     "scene_en": "medium shot of vandiyathevan half-turned towards a narrow shadowed corridor at the mansion's side wall as in reference image, soldiers approaching with spears visible in background blur, tense focused expression, side angle, dusk light",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "இடுக்கான பாதை ஒன்றை அவன் கண்டுபிடித்தான்",
+     "bubbles": [
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "இப்போதே நகர வேண்டும், தாமதிக்கக் கூடாது!"
+      }
+     ]
+    },
+    {
+     "scene_en": "extreme close-up of vandiyathevan's sharp alert eyes reflecting the courtyard entrance as in reference image, a faint glimpse of gate movement at the edge of frame, sweat on brow, dramatic low angle, torchlight flicker of early night",
+     "characters": [
+      "vandiyathevan"
+     ],
+     "caption_ta": "அந்நேரம் வாயில் பக்கம் ஏதோ அசைவு தெரிந்தது",
+     "bubbles": [
+      {
+       "speaker": "vandiyathevan",
+       "side": "L",
+       "text_ta": "அதோ... அங்கே என்ன வருகிறது?"
+      }
+     ]
+    }
+   ],
+   "summary_ta": "கைது அச்சுறுத்தலில் சிக்கிய வந்தியத்தேவன் தப்பிக்க வழி தேடி கூர்ந்து சுற்றும் நிலையில், வாயில் பக்கம் அசைவு கண்டான்.",
+   "tomorrow_ta": "வாயிலில் வந்து நிற்பது என்ன?",
+   "story_so_far_ta": "கடம்பூர் சூழ்ச்சியைக் கண்ட வந்தியத்தேவன் நந்தினியின் மோதிரத்துடன் தஞ்சைக் கோட்டைக்குள் நுழைந்து பழுவூர் மாளிகைக்கு அழைத்துச் செல்லப்பட்டான். நந்தினியின் கூர்மையான வினாக்களைத் தப்பித்து, சக்கரவர்த்தியிடம் சென்ற அவன் ஆதித்த கரிகாலனின் ஓலையை ஒப்படைத்தான். மைந்தர் பிரிவை எண்ணி கலங்கிய சக்கரவர்த்தி, தாயார் செம்பியன் மாதேவி பழையாறையில் இருப்பதைத் தெரிவிக்க, வந்தியத்தேவன் அங்கு செல்ல வேண்டும் என்ற எண்ணம் வலுத்தது. பொன் மாளிகையை விட்டு வெளியேறிய அவனை சின்ன பழுவேட்டரையார் வழி மறித்து நிறுத்தி, மோதிரத்தின் மூலம் குறித்து சந்தேகம் கொண்டு வீரர்களுக்குக் கைது உத்தரவிட்டார். இன்று, சூழ்ந்து நின்ற வீரர்களிடையே சிக்கிய வந்தியத்தேவன் தப்பிக்க வழி தேடி சுற்றிலும் கூர்ந்து பார்த்தான்; இருண்ட இடைகழி ஒன்றைக் கண்டு நகர முயன்றான். அப்போது மாளிகை வாயில் பக்கம் ஏதோ அசைவு கண்டு அவன் கவனம் திரும்பியது."
+  }
+ },
+ {
   "date": "2026-12-31",
   "title": "கைது உத்தரவு பிறக்கிறது",
   "book": 1,

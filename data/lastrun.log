@@ -1,18 +1,17 @@
-[expire] 13ee7364bb42
-[fetch] RBI: 10 புதியவை
-[fetch] ET Markets: 28 புதியவை
+[fetch] RBI: 0 புதியவை
+[fetch] ET Markets: 27 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 23 புதியவை
-[fetch] Dinamani TN: 28 புதியவை
-[fetch] BBC Tamil: 13 புதியவை
-[fetch] BBC World: 22 புதியவை
+[fetch] The Hindu TN: 22 புதியவை
+[fetch] Dinamani TN: 26 புதியவை
+[fetch] BBC Tamil: 12 புதியவை
+[fetch] BBC World: 17 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
-[fetch] ESPNcricinfo: 21 புதியவை
-[fetch] The Hindu Sport: 29 புதியவை
+[fetch] ESPNcricinfo: 20 புதியவை
+[fetch] The Hindu Sport: 30 புதியவை
 [fetch] The Hindu Cinema: 12 புதியவை
 [fetch] Cinema Express: 30 புதியவை
 [fetch] The Hindu Tech: 24 புதியவை
-[fetch] Wired: 27 புதியவை
+[fetch] Wired: 25 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 0 புதியவை
 [fetch] The Hindu Health: 13 புதியவை
@@ -29,15 +28,15 @@
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 7 புதியவை
-[fetch] The Hindu Legal: 30 புதியவை
+[fetch] Bar and Bench: 0 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 20 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 30 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
@@ -57,52 +56,71 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f95e6af6c10>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 30 புதியவை
-[fetch] Dinamani Govt: 28 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f2a2ca37210>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
+[fetch] Dinamani Govt: 26 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 24 புதியவை
+[fetch] TN Police News: 25 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 714 → நிகழ்வுகள் 644
-[triage] 644 → 68 | காலி: india:4, sports:3, court:2, jobs:2, health:2
-[skip] 2028 ஒலிம்பிக் தகுதிப் பட்டியல் — தமிழ்நாட்டு/இந்திய ক্রিকেট
-[தரம்] தமிழ் அல்லாத எழுத்து: र → ஒரு திருத்தம்
-[tts-edge] 3107503c5639: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[hold] காஷ்மீரில் பனிச்சரிவு, பலர் பலி, பலர் காணாமல்
-[tts-edge] 91cf39b6d049: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] காஷ்மீரில் பனிச்சரிவு: 31 பேர் உயிரிழப்பு, 25 பேர் காணாமல்
-[image] களஞ்சியம் (3 சொல்): துருக்கியில் சுற்றுலா பேருந்து விப
-[publish] துருக்கியில் சுற்றுலா பேருந்து விபத்து, இருபத்து மூன்று பேர் பலி
-[image] களஞ்சியம் (2 சொல்): மதுரை மத்திய சிறையில் ரகளை, காவல்த
-[publish] மதுரை மத்திய சிறையில் ரகளை, காவல்துறை துப்பாக்கிச் சூடு
-[publish] ஈரான் மீது அமெரிக்கா புதிய தாக்குதல் யோசனை, எண்ணெய் விலை உயர்வு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cia5euWmyE8Hdztaf5hwj'}
-[image] களஞ்சியம் (2 சொல்): இலங்கை கடற்படை கைது செய்த 26 மீனவர
-[publish] இலங்கை கடற்படை கைது செய்த 26 மீனவர் விடுவிக்க முதல்வர் கடிதம்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cia5nCkZVoycL6M78AvVz'}
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cia5qKVhgprXmLaHJLMyf'}
-[publish] டெபாசிட்டரி எம்டி பதவிக்கு எட்டு ஆண்டு வரம்பு விதித்த செபி
-[image] களஞ்சியம் (2 சொல்): சிறு நிறுவன பங்கு வெளியீட்டில் குற
-[publish] சிறு நிறுவன பங்கு வெளியீட்டில் குறைந்தபட்ச முதலீடு ஒரு லட்சமாகக் குறைப்பு
-[skip] இது ஒரு பகுப்பாய்வு/கருத்துக் கட்டுரை (Explained) ஆகும்; குற
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011Cia5zovEmfh887iTV8PdY'}
-[image] களஞ்சியம் (3 சொல்): மதுரை சிறை கலவரம்: முதல்வர் பதவி வ
-[publish] மதுரை சிறை கலவரம்: முதல்வர் பதவி விலக வேண்டும் - நயினார் நாகேந்திரன் கோரிக்கை
-[திருத்தம்] வில்லுப்புரத்தில் கொலை வழக்கு குற்றம் சா → விழுப்புரம் அருகே கொலை வழக்கு குற்றம் சா
-[image] களஞ்சியம் (3 சொல்): விழுப்புரம் அருகே கொலை வழக்கு குற்
-[publish] விழுப்புரம் அருகே கொலை வழக்கு குற்றம் சாட்டப்பட்டவர் காலில் துப்பாக்கிச் சூடு
-[filler] sports கட்டுரை
-[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
-[market] தங்கம் 22K ₹11130 · சென்செக்ஸ் 82115
+[run] புதியவை 681 → நிகழ்வுகள் 620
+[triage] 620 → 82 | காலி: tn:6, india:4, govt:4, crime:4, world:3
+[தரம்] தமிழ் அல்லாத எழுத்து: ে → ஒரு திருத்தம்
+[tts-edge] 48e872660bd0: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] திருவண்ணாமலையில் 31 சுகாதாரப் பணியிடங்கள் விண்ணப்பிக்க கடைசி நாள் ஜனவரி 13
+[திருத்தம்] ப.ம். 2.5 குறைப்பதே சுத்த காற்றுத் திட்ட → சுத்த காற்றுத் திட்டத்தில் பொது சுகாதாரத
+[tts-edge] ef75b608d0b6: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] சுத்த காற்றுத் திட்டத்தில் பொது சுகாதாரத்தை முன்னுரிமையாக வைக்க வேண்டும்
+[skip] வெளிநாட்டுத் திரையுலக விமர்சனம். தமிழ்நாட்டு வாசகரின் அன்றாட
+[skip] பாகிஸ்தான் அணியின் அயல்நாட்டுத் தொழிற்சாலை நியமனம். தமிழ்நாட
+[image] களஞ்சியம் (2 சொல்): மதுரை மைய சிறையில் மீண்டும் கலவரம்
+[publish] மதுரை மைய சிறையில் மீண்டும் கலவரம், காவல்துறை துப்பாக்கிச் சூடு
+[தரம்] முடிவு வரி முற்றுப்புள்ளி இல்லை → ஒரு திருத்தம்
+[hold] பாகிஸ்தானில் மோதல்களில் 23 ராணுவ வீரர்கள், 45 போராளிகள் பலி
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[நகல்] ஏற்கனவே வெளியானது: மதுரை மைய சிறையில் மீண்டும் கலவரம், காவல்துறை துப்பாக்கிச் ச
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiaYJVdvj7u3cgAcKsZkH'}
+[publish] எண்ணெய் விலை உயர்வு, வட்டி விகித உயர்வால் இந்திய கடன் பத்திரங்களுக்கு மோசமான ஆண்டு
+[skip] இந்திய அரசின் உள்நாட்டு நிர்வாக அறிவிப்பு — தமிழ்நாட்டு வாசக
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[skip] தமிழ்நாட்டு உள்ளூர் அரசியல் பின்னணி — உலக வாசகரின் அக்கறைக்க
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiaYUoLpQQfyrqJm2m7Ue'}
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiaYXNXuDFBzKXrThCSgN'}
+[திருத்தம்] சென்னையில் புத்தாண்டு கொண்டாட்டம், பலத்த → சென்னையில் புத்தாண்டு கொண்டாட்டம், பலத்த
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: சென்னையில் புத்தாண்டு கொண்டாட்டம்,
+[publish] சென்னையில் புத்தாண்டு கொண்டாட்டம், பலத்த காவல்துறை பாதுகாப்பு ஏற்பாடு
+[skip] கொலம்பியாவின் உள்நாட்டு ராணுவ மோதல் — தமிழ்நாட்டு/இந்திய வாச
+[image] களஞ்சியம் (3 சொல்): தமிழ்நாட்டில் 32 தேசிய நெடுஞ்சாலைத
+[publish] தமிழ்நாட்டில் 32 தேசிய நெடுஞ்சாலைத் திட்டங்கள் தாமதம்: நிதின் கட்கரி
+[skip] வெளிநாட்டுத் தகவல் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக்கவில்
+[திருத்தம்] தமிழகம், புதுச்சேரி மீனவர்கள் 26 பேர் கை → தமிழ்நாடு, புதுச்சேரி மீனவர்கள் 26 பேர் 
+[image] களஞ்சியம் (3 சொல்): தமிழ்நாடு, புதுச்சேரி மீனவர்கள் 26
+[publish] தமிழ்நாடு, புதுச்சேரி மீனவர்கள் 26 பேர் கைது - மனிக்கம் தாகூர் விமர்சனம்
+[skip] வெளிநாட்டுத் தகவல் — கியூபா, அமெரிக்கா இடையிலான இருதரப்பு வி
+[skip] மூலத்தில் தலைப்பு மட்டுமே கொடுக்கப்பட்டுள்ளது, முழு விவரம் இ
+[skip] வெளிநாட்டுள் நாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் அ
+[திருத்தம்] நீர்வழங்கல் துறையை விஜய் விட்டது தவறு மற → நீர்வழங்கல் துறையை விஜய் விட்டது குற்றங்
+[hold] நீர்வழங்கல் துறையை விஜய் விட்டது குற்றங்களை மறைக்கவே என ஸ்டாலின் குற்றச்சாட்டு
+[publish] புத்தாண்டு பாதுகாப்பிற்கு தமிழகத்தில் எழுபதாயிரம் காவலர் நியமனம்
+[comic] கதை முயற்சி 1 தோல்வி: Expecting ',' delimiter: line 34 column 4 (char 2322)
+[comic] கதை முயற்சி 2 தோல்வி: Expecting ',' delimiter: line 7 column 437 (char 2129)
+[comic] கதை: வளையும் வலை, தப்பும் வழி
+[comic] பலகை 1 தயார்
+[comic] பலகை 2 தயார்
+[comic] பலகை 3 தயார்
+[comic] பலகை 4 தயார்
+[comic] பக்கம் தயார்: 2027-01-01.png · நாள் 114
+[rasi] ராசிபலன் தயார்
+[market] தங்கம் 22K ₹11073 · சென்செக்ஸ் 82115
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
 [push] subs=7 sent=0 skipped=1 failed=0
-[done] feed 300 · pending 1 · எழுதியவை 10
+[done] feed 300 · pending 3 · எழுதியவை 10
