@@ -1,22 +1,22 @@
 [fetch] RBI: 5 புதியவை
-[fetch] ET Markets: 29 புதியவை
+[fetch] ET Markets: 28 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 23 புதியவை
-[fetch] Dinamani TN: 21 புதியவை
-[fetch] BBC Tamil: 8 புதியவை
+[fetch] The Hindu TN: 19 புதியவை
+[fetch] Dinamani TN: 25 புதியவை
+[fetch] BBC Tamil: 7 புதியவை
 [fetch] BBC World: 25 புதியவை
 [fetch] Al Jazeera: 25 புதியவை
 [fetch] ESPNcricinfo: 26 புதியவை
 [fetch] The Hindu Sport: 29 புதியவை
-[fetch] The Hindu Cinema: 13 புதியவை
+[fetch] The Hindu Cinema: 12 புதியவை
 [fetch] Cinema Express: 30 புதியவை
-[fetch] The Hindu Tech: 23 புதியவை
+[fetch] The Hindu Tech: 24 புதியவை
 [fetch] Wired: 25 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
-[fetch] The Hindu Faith: 0 புதியவை
-[fetch] The Hindu Health: 18 புதியவை
+[fetch] The Hindu Faith: 1 புதியவை
+[fetch] The Hindu Health: 17 புதியவை
 [fetch] The Hindu Agriculture: 1 புதியவை
-[fetch] FreeJobAlert: 30 புதியவை
+[fetch] FreeJobAlert: 23 புதியவை
 [fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
@@ -24,7 +24,7 @@
 [fetch] Times Health: 0 புதியவை
 [fetch] Dinamani Health: 1 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
-[fetch] ICAR: 1 புதியவை
+[fetch] ICAR: பிழை HTTPSConnectionPool(host='icar.org.in', port=443): Read timed out. (read timeout=10)
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
@@ -41,7 +41,7 @@
 [fetch] India Today: 20 புதியவை
 [fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
-[fetch] Dinamani India: 29 புதியவை
+[fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
 [fetch] Indian Express Cinema: 0 புதியவை
@@ -56,73 +56,92 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f7627366fd0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f9d3ca5c2d0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
 [fetch] The Hindu Govt Policy: 30 புதியவை
-[fetch] Dinamani Govt: 21 புதியவை
+[fetch] Dinamani Govt: 25 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
-[fetch] Sarkari Yojana: 0 புதியவை
+[fetch] Sarkari Yojana: பிழை HTTPSConnectionPool(host='www.mygov.in', port=443): Read timed out. (read timeout=20)
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
 [fetch] TN Police News: 26 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 696 → நிகழ்வுகள் 632
-[triage] 632 → 60 | காலி: tn:6, india:4, govt:4, crime:4, world:3
-[தரம்] மூலத்தில் இல்லாத எண்: 208 → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): என்ஹெச்ஐடிசிஎல், வாப்கோஸ் நிறுவனங்
-[tts-edge] b3991890c7c8: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] என்ஹெச்ஐடிசிஎல், வாப்கோஸ் நிறுவனங்களில் பல்வேறு பணியிடங்களுக்கு விண்ணப்பம்
-[skip] வேறு மாநிலம் அல்லாது இந்திய மத்திய அரசின் அறிவிப்பு; தமிழ்நா
-[skip] சீனத் தொலைக்காட்சிப் பதிவுகளின் (C-dramas) பொதுவான ஆண்டு மறு
-[skip] தென்னாப்பிரிக்கா-இந்தியா T20 தொடர் — இந்தியா அணிக்கும் பொருத
-[தரம்] தமிழ் அல்லாத எழுத்து: कि → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): தஞ்சாவூர் அருகே ட்ராக்டர் கிணற்றில
-[tts-edge] dc56e3ee64fc: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] தஞ்சாவூர் அருகே ட்ராக்டர் கிணற்றில் விழுந்து நால்வர் உயிரிழப்பு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYREiND7EvKDdhVNisU7'}
-[image] களஞ்சியம் (2 சொல்): மதுரை மத்திய சிறையில் கைதிகள் போரா
-[publish] மதுரை மத்திய சிறையில் கைதிகள் போராட்டம், இருவருக்குக் காயம்
-[திருத்தம்] ரஷ்யா உக்ரைன் இடையே புத்தாண்டு போர்நிறுத → ரஷ்யா உக்ரைன் இடையே புத்தாண்டு போர்நிறுத
-[publish] ரஷ்யா உக்ரைன் இடையே புத்தாண்டு போர்நிறுத்தத்திற்கு முன் கொடிய தாக்குதல்கள்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYRNDBGG3A9JNUjnoj3y'}
-[திருத்தம்] மொசாம்பிக்கில் 30க்கும் மேற்பட்ட கிறிஸ்த → மொசாம்பிக்கில் 30க்கும் மேற்பட்ட கிறிஸ்த
-[publish] மொசாம்பிக்கில் 30க்கும் மேற்பட்ட கிறிஸ்தவர்கள் தலை துண்டிக்கப்பட்டதாக பிஷப் தெரிவித்தார்
-[நகல்] ஏற்கனவே வெளியானது: மதுரை மத்திய சிறையில் கைதிகள் போராட்டம், இருவருக்குக் காயம்
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYRVcmXauGkq5Vi47QHH'}
-[திருத்தம்] ஜனவரி பத்தொன்பது வரை காவிரி நீரை திறக்க  → ஜனவரி 19 வரை காவிரி நீரை திறக்க கர்நாடகா
-[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: ஜனவரி 19 வரை காவிரி நீரை திறக்க கர
-[publish] ஜனவரி 19 வரை காவிரி நீரை திறக்க கர்நாடகாவுக்கு உத்தரவு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYRa5rp97x4S3ADarSdc'}
+[run] புதியவை 691 → நிகழ்வுகள் 629
+[triage] 629 → 51 | காலி: india:4, govt:4, tn:3, court:3, health:3
+[skip] கோलকத்தா நிகழ்வு — மேற்கு வங்கம் உள்ளூர் செய்தி. தமிழ்நாட்டு
+[skip] शरद पवार हा महाराष्ट्राचा राजकीय नेता आहे आणि या चित्रपटाचा 
+[skip] வெளிநாட்டுத் தொடர் — மகளிர் ஓடிআই தொடர் (தேசிய அணிகள் ஆனாலும
+[திருத்தம்] உக்ரைன் ரஷ்யா இடையே இரண்டாவது இருபத்தி ந → உக்ரைன், ரஷ்யா இடையே இரண்டாவது 48 மணி நே
+[tts-edge] 201de138a446: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] உக்ரைன், ரஷ்யா இடையே இரண்டாவது 48 மணி நேர போர் நிறுத்தம் நடைமுறைக்கு வந்தது
+[tts-edge] c6bcadcfaaa7: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] உக்ரைன் அமைதி பேச்சு ஜனவரியில் சாத்தியம் என க்ரெம்ளின் தகவல்
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] மூலத்தில் ஒரு வரித் தலைப்பு மட்டுமே உள்ளது; எந்தத் துறைகள் ஒ
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYRtuegDhrUpQbkTC3SP'}
-[image] களஞ்சியம் (2 சொல்): யெஸ் வங்கியில் ஜப்பான் எஸ்எம்பிசி 
-[publish] யெஸ் வங்கியில் ஜப்பான் எஸ்எம்பிசி நிறுவனம் 69,928 கோடி முதலீடு
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYS118FQVXhxqLPp4aDK'}
-[திருத்தம்] பாக் நீரிணை மீனவர் பிரச்சினைக்கு இந்தியா → பாக் நீரிணை மற்றும் மன்னார் வளைகுடாவில் 
-[image] களஞ்சியம் (2 சொல்): பாக் நீரிணை மற்றும் மன்னார் வளைகுட
-[publish] பாக் நீரிணை மற்றும் மன்னார் வளைகுடாவில் இந்தியா-இலங்கை மீன்பிடி ஒப்பந்தம் வேண்டும் என கமல்ஹாசன் கோரிக்கை
-[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[skip] தலைப்பு மட்டுமே உள்ளது, 10 ஐபிஎஸ் அதிகாரிகள் யார், எந்தப் பத
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; பொங்கல் பரிசுத் தொகை எவ்வள
-[image] களஞ்சியம் (2 சொல்): தங்கப் பதக்கம் வென்ற கூடைப்பந்து அ
-[publish] தங்கப் பதக்கம் வென்ற கூடைப்பந்து அணிகளுக்கு முதல்வர் தலா முப்பது லட்சம் பரிசு
-[comic] கதை: கைது உத்தரவு பிறக்கிறது
-[comic] பலகை 1 தயார்
-[comic] பலகை 2 தயார்
-[comic] பலகை 3 தயார்
-[comic] பலகை 4 தயார்
-[comic] பக்கம் தயார்: 2026-12-31.png · நாள் 113
-[rasi] ராசிபலன் தயார்
-[market] தங்கம் 22K ₹10910 · சென்செக்ஸ் 81643
+[publish] ஆதவ் அர்ஜுனாவுக்கு நகராட்சி நிர்வாகத் துறைப் பொறுப்பு வழங்கிய முதல்வர் விஜய்
+[திருத்தம்] சென்னை போலீஸ் ஆணையர் அமல்ராஜ் உள்ளிட்ட ப → சென்னை போலீஸ் ஆணையர் அமல்ராஜ் உள்ளிட்ட ப
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: சென்னை போலீஸ் ஆணையர் அமல்ராஜ் உள்ள
+[publish] சென்னை போலீஸ் ஆணையர் அமல்ராஜ் உள்ளிட்ட பத்து ஐபிஎஸ் அதிகாரிகள் டிஜிபி பதவியில் உயர்வு
+[skip] வெளிநாட்டுள் உள் அரசியல் — தமிழ்நாட்டு/இந்திய வாசகரைப் பாதிக
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYrEW1ySwTJaerzKqC2t'}
+[skip] நைஜீரியாவின் உள்நாட்டு விபத்து — தமிழ்நாடு அல்லது இந்திய வாச
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYrJ9QbRp8XuWWSoKpYX'}
+[skip] வெளிநாட்டுத் தந்திரோபாயம் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்ற
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiYrMYpLro5uL5JrXaMU9'}
+[skip] வெளிநாட்டுக் সামরிక மோதல் — தமிழ்நாட்டு/இந்திய வாசகரின் அன்ற
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான உரை இல்லை — ஐந்து 
+[skip] 2028 அமெரிக்க தேர்தলுக்கான உள்நாட்டு அரசியல். தமிழ்நாடு அல்ல
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விரிவான தகவல் இல்லை; மேலும
+[skip] வெளிநாட்டு உள்ளூர் விபத்து — ஜெர்மனியின் ஒரு கட்டிடச் சரிவு.
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, செய்தியை விரிவாக எழுத போதி
+[skip] வெளிநாட்டுத் உள்நாட்டு குற்றவியல் — தமிழ்நாட்டு/இந்திய வாசகர
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது, விவரங்கள் (யார் எம்.பி.க்க
+[skip] நைஜீரிய பாடகரின் ஐரோப்பிய நிகழ்வு — தமிழ்நாடு/இந்திய வாசகரைப
+[image] தேடல் பொருந்தவில்லை → களஞ்சியம்: காவிரி, வைகை, தாமிரவருணி கரைகளில் 
+[publish] காவிரி, வைகை, தாமிரவருணி கரைகளில் ரூ.53 கோடி சுற்றுலா மேம்பாட்டுத் திட்டம்
+[skip] இது இஸ்ரேல்-பலஸ்தீன் உள்நாட்டு அரசியல். தமிழ்நாட்டு/இந்திய வ
+[publish] கோயில் சொத்து மீட்பில் அலட்சியம்: அறநிலையத் துறைக்கு உயர்நீதிமன்றம் அதிருப்தி
+[skip] வெளிநாட்டுத் தகராறு — தமிழ்நாட்டு/இந்திய வாசகரின் அன்றாட வாழ
+[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; வழக்கு விவரம், தீர்ப்பின் 
+[skip] வெளிநாட்டுத் தரப்பிலான ভূ-அரசியல் ஊகம்; தமிழ்நாடு அல்லது இந்
+[தரம்] மூலத்தில் இல்லாத எண்: 70000 → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): புத்தாண்டு கொண்டாட்டங்களுக்கு தமிழ
+[publish] புத்தாண்டு கொண்டாட்டங்களுக்கு தமிழகத்தில் பாரிய போலீஸ் பாதுகாப்பு
+[skip] வெளிநாட்டுத் தகராறு — கொலம்பியா-கியூபா அரசியல் முரண்பாடு. தம
+[skip] மத்திய பிரதேசம் மற்றும் திரிபுரா மாநிலங்களின் உள்ளூர் அரசு வ
+[skip] ராய்கஞ்ச் பல்கலைக்கழகம் (மேற்கு வங்காளம்) மற்றும் மோர்முகாவ்
+[skip] உத்தரகாண்ட் மாநிலத்தின் கார்பெட் சஃபாரி நிர்வாகிகளுக்கான கடன
+[skip] தெலங்கானா மாநிலத்தின் உள்ளூர் நீதிமன்ற வழக்கு - தமிழ்நாட்டுட
+[skip] கர்நாடகா மாநில காங்கிரஸ் கட்சியின் உள்ளூர் அமைப்பு தொடர்பான 
+[skip] போதிய தகவல் இல்லை — யார் ஜெயக்குமார், எப்போது காலமானார், என்
+[skip] அரசு அறிவிப்பு அல்ல, மதச் சிந்தனை கட்டுரை — செய்திக்கான தகவல
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: 19,000 police personnel to be deployed for New Y
+[skip] தெலங்கானா மாநிலத்தின் உள்ளூர் அரசு அறிவிப்பு. தமிழ்நாட்டுக்க
+[skip] பொதுவான மருத்துவ தகவல் — குறிப்பிட்ட நிகழ்வு, நபர், அரசு அறி
+[திருத்தம்] இருவம்: ভার்ஷா பொள்ளம்மா நடித்த ஊடாடும்  → 'இருவம்': வர்ஷா பொள்ளம்மாவின் ஊடாடும் தி
+[தரம்] தமிழ் அல்லாத எழுத்து: टनलি → ஒரு திருத்தம்
+[publish] 'இருவம்': வர்ஷா பொள்ளம்மாவின் ஊடாடும் திரில்லர் விளையாட்டு வெளியீடு
+[skip] வெளிநாட்டு விளையாட்டு — ஆஸ்திரேலிய வீரர் நிலை குறித்த ব்যক্ত
+[மூலம்] ஒரே ஊடகம் (crime) — வெளியிடப்படவில்லை: Chief Minister Vijay allocates Municipal Adminis
+[skip] உத்தரபிரதேசத்தின் உள்ளூர் அரசு விஷயம்; தமிழ்நாட்டு வாசகரைப் 
+[skip] பொதுவான சுகாதாரக் கட்டுரை — குறிப்பிட்ட நிகழ்வு, தேதி, இந்தி
+[skip] வெளிநாட்டுத் திரையுலக மதிப்பீடு — தமிழ்நாட்டு வாசகர்க்கு நேர
+[skip] வெளிநாட்டு அணிகளின் T20I/Test தரம் மாற்றம் — தமிழ்நாட்டு/இந்
+[skip] தெலங்கானா உচ்ச நீதிமன்றத்தின் பிரமாண உத்தரவு — தெலங்கானா மாந
+[திருத்தம்] நிஃப்டி ஐம்பது பட்டியலில் அதானி போர்ட்ஸ் → நிஃப்டி ஐம்பது பட்டியலில் அதானி போர்ட்ஸ்
+[தரம்] தமிழ் அல்லாத எழுத்து: ইনরি → ஒரு திருத்தம்
+[publish] நிஃப்டி ஐம்பது பட்டியலில் அதானி போர்ட்ஸ் முன்னிலை, ஐடிசி, டிசிஎஸ் இழப்பு
+[skip] அமெரிக்கப் பங்குச் சந்தையின் ஒரு நாள் ஏற்ற இறக்கம் பற்றிய செ
+[brief] காலை brief தயார்
+[cartoon] gemini-2.5-flash-image: படம் திரும்பவில்லை
+[cartoon] gemini-2.0-flash-preview-image-generation: models/gemini-2.0-flash-preview-image-generation is not found for API version v1beta, or is not supported for generateCo
+[editorial] தராசில் இன்று: காவிரி நீர்: கட்டளை ஒன்று, நிலைப்பாடு வேறு
+[market] தங்கம் 22K ₹10915 · சென்செக்ஸ் 81643
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] subs=7 sent=0 skipped=1 failed=0
+[push] subs=7 sent=6 skipped=1 failed=0
+[image] 1 பொருந்தாத பொதுப் படங்கள் நீக்கப்பட்டன
 [done] feed 300 · pending 0 · எழுதியவை 9
