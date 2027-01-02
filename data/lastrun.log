@@ -1,50 +1,51 @@
+[expire] 6fcca62ff033
 [fetch] RBI: 0 புதியவை
 [fetch] ET Markets: 24 புதியவை
 [fetch] MoneyControl: 0 புதியவை
-[fetch] The Hindu TN: 20 புதியவை
-[fetch] Dinamani TN: 25 புதியவை
+[fetch] The Hindu TN: 18 புதியவை
+[fetch] Dinamani TN: 24 புதியவை
 [fetch] BBC Tamil: 10 புதியவை
-[fetch] BBC World: 14 புதியவை
+[fetch] BBC World: 13 புதியவை
 [fetch] Al Jazeera: 22 புதியவை
 [fetch] ESPNcricinfo: 17 புதியவை
 [fetch] The Hindu Sport: 30 புதியவை
-[fetch] The Hindu Cinema: 17 புதியவை
+[fetch] The Hindu Cinema: 16 புதியவை
 [fetch] Cinema Express: 30 புதியவை
-[fetch] The Hindu Tech: 29 புதியவை
-[fetch] Wired: 29 புதியவை
+[fetch] The Hindu Tech: 28 புதியவை
+[fetch] Wired: 28 புதியவை
 [fetch] Employment News: பிழை HTTPSConnectionPool(host='www.employmentnews.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.employmentnews.gov.in'. (_ssl.c:1018)")))
 [fetch] The Hindu Faith: 1 புதியவை
-[fetch] The Hindu Health: 17 புதியவை
+[fetch] The Hindu Health: 11 புதியவை
 [fetch] The Hindu Agriculture: 0 புதியவை
-[fetch] FreeJobAlert: 14 புதியவை
-[fetch] Sarkari Result: 10 புதியவை
+[fetch] FreeJobAlert: 27 புதியவை
+[fetch] Sarkari Result: 0 புதியவை
 [fetch] The Hindu Jobs: 0 புதியவை
 [fetch] WHO News: 0 புதியவை
 [fetch] ICMR: 0 புதியவை
 [fetch] Times Health: 0 புதியவை
-[fetch] Dinamani Health: 1 புதியவை
+[fetch] Dinamani Health: 0 புதியவை
 [fetch] TNAU Agritech: 0 புதியவை
 [fetch] ICAR: 0 புதியவை
 [fetch] Dinamani Agri: 0 புதியவை
 [fetch] Krishi Jagran: 0 புதியவை
 [fetch] Live Law: 0 புதியவை
-[fetch] Bar and Bench: 0 புதியவை
-[fetch] The Hindu Legal: 26 புதியவை
+[fetch] Bar and Bench: 14 புதியவை
+[fetch] The Hindu Legal: 29 புதியவை
 [fetch] Dinamalar Aanmeegam: 0 புதியவை
 [fetch] Dinamani Cinema: 28 புதியவை
 [fetch] Dinamani Sports: 30 புதியவை
 [fetch] Dinamani Tech: 0 புதியவை
 [fetch] TechCrunch: 14 புதியவை
 [fetch] The Verge: 10 புதியவை
-[fetch] The Hindu National: 26 புதியவை
+[fetch] The Hindu National: 29 புதியவை
 [fetch] NDTV India: 20 புதியவை
 [fetch] India Today: 20 புதியவை
-[fetch] Indian Express India: 30 புதியவை
+[fetch] Indian Express India: 0 புதியவை
 [fetch] Business Standard India: 0 புதியவை
 [fetch] Dinamani India: 30 புதியவை
 [fetch] Hindu Tamil India: 0 புதியவை
 [fetch] Behindwoods: 0 புதியவை
-[fetch] Indian Express Cinema: 7 புதியவை
+[fetch] Indian Express Cinema: 0 புதியவை
 [fetch] Hindu Tamil Cinema: 0 புதியவை
 [fetch] Hindu Tamil Sports: 0 புதியவை
 [fetch] Sportstar: 30 புதியவை
@@ -56,62 +57,72 @@
 [fetch] PIB Chennai: 0 புதியவை
 [fetch] Press Information Bureau: 0 புதியவை
 [fetch] India Gov Announcements: 0 புதியவை
-[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f12e32978d0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
-[fetch] The Hindu Govt Policy: 26 புதியவை
-[fetch] Dinamani Govt: 25 புதியவை
+[fetch] TN Gov Orders: பிழை HTTPSConnectionPool(host='cms.tn.gov.in', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='cms.tn.gov.in', port=443) at 0x7f9e31b445d0>, 'Connection to cms.tn.gov.in timed out. (connect timeout=10)'))
+[fetch] The Hindu Govt Policy: 29 புதியவை
+[fetch] Dinamani Govt: 24 புதியவை
 [fetch] Times Govt Schemes: 20 புதியவை
 [fetch] TNPSC Notifications: 0 புதியவை
 [fetch] Sarkari Yojana: 0 புதியவை
 [fetch] Dinamalar Crime: 0 புதியவை
 [fetch] Hindu Tamil Crime: 0 புதியவை
 [fetch] Dinamani Crime: 0 புதியவை
-[fetch] TN Police News: 25 புதியவை
+[fetch] TN Police News: 24 புதியவை
 [fetch] Times Chennai Crime: 20 புதியவை
-[run] புதியவை 697 → நிகழ்வுகள் 635
-[triage] 635 → 50 | காலி: tn:4, world:3, court:3, govt:3, crime:3
-[skip] உத்தரப் பிரதேசம் ஜான்பூரில் உள்ள பல்கலைக்கழகத்தின் உள்ளூர் வ
-[skip] வெளிநாட்டுத் தாய்மை-தந்தை விடுப்பு கொள்கை பற்றிய பொதுவான ஆய்
-[skip] திரை விமர்சனம் — தமிழ்ப் பத்திரிகையில் வாரமலருக்கு உரியது; ச
-[skip] வெளிநாட்டுத் தொடர் (ஆஸ்திரேலிய உள்நாட்டு விளையாட்டு விருது அ
-[tts-edge] b66063ef195f: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] ஈரான் மீது அமெரிக்கா, இஸ்ரேல் புதிய வான் தாக்குதல்கள்
-[tts-edge] 48ac70c1c111: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
-[publish] ஈரான் மீது அமெரிக்கா, இஸ்ரேல் தாக்குதல் மீண்டும் தொடங்கியதாக டிரம்ப் தகவல்
-[திருத்தம்] அமெரிக்கா, இஸ்ரேல் கூட்டுத் தாக்குதல், ஈ → அமெரிக்கா, இஸ்ரேல் கூட்டுத் தாக்குதல்; ஈ
-[publish] அமெரிக்கா, இஸ்ரேல் கூட்டுத் தாக்குதல்; ஈரான் ஏவுகணை பதிலடி
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiceNmcvShTcDD6M9C51V'}
-[image] களஞ்சியம் (2 சொல்): மதுரை மத்திய சிறையில் கலவரம்: 27 ப
-[publish] மதுரை மத்திய சிறையில் கலவரம்: 27 போலீஸார், 2 கைதிகளுக்குக் காயம்
-[skip] மூலத்தில் தலைப்பு மட்டுமே உள்ளது; சம்பவம், தேதி, விசாரணை நில
-[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CiceVF1NYG4bKUFThCGSg'}
-[publish] நீர் வழங்கல் துறை மாற்றம் தொடர்பாக முதலமைச்சர் மீது எல்.முருகன் குற்றச்சாட்டு
-[image] களஞ்சியம் (2 சொல்): மருத்துவக் கல்விக்கு நான்கு மண்டல 
-[publish] மருத்துவக் கல்விக்கு நான்கு மண்டல இயக்குநரகங்கள் அமைக்க தமிழக அரசு உத்தரவு
-[skip] தமிழ்நாட்டுச் செய்தி — world துறைக்கு பொருந்தாது। தமிழ்நாட்ட
-[திருத்தம்] விவசாயக் கடன் தவணை ஓராண்டுக்கு ஒத்திவைப் → விவசாயக் கடன் தவணை 12 மாதங்களுக்கு ஒத்தி
-[image] களஞ்சியம் (2 சொல்): விவசாயக் கடன் தவணை 12 மாதங்களுக்கு
-[publish] விவசாயக் கடன் தவணை 12 மாதங்களுக்கு ஒத்திவைப்பு, தமிழக அரசு அறிவிப்பு
+[run] புதியவை 670 → நிகழ்வுகள் 605
+[triage] 605 → 61 | காலி: court:3, jobs:3, health:3, cinema:3, sports:3
+[skip] இது ஒரு பகுப்பாய்வுக் கட்டுரை (CCI போட்டிச் சட்ட அமலாக்கம் ப
+[skip] உத்தரப்பிரதேச மாநிலத்தில் உள்ள கான்பூர் வேளாண் பல்கலைக்கழகத்
+[திருத்தம்] தமிழ்நாட்டில் நாய்咬injury வழக்குகள் அதிக → தமிழ்நாட்டில் நாய்咬டிப்பு வழக்குகள் அதிக
+[தரம்] தமிழ் அல்லாத எழுத்து: 咬 → ஒரு திருத்தம்
+[image] களஞ்சியம் (2 சொல்): தமிழ்நாட்டில் நாய் கடிப்பு வழக்குக
+[tts-edge] 6021fa082336: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] தமிழ்நாட்டில் நாய் கடிப்பு வழக்குகள் அதிகரிப்பு; சேலம் முன்னணியில்
+[tts-edge] bce3d8138a0c: 403, message='Invalid response status', url='wss://speech.platform.bing.com/cons
+[publish] சூர்யாவின் புதிய படம் 'அரசு மருத்துவர்'
+[skip] வெளிநாட்டு உள்நாட்டுக் கிரிக்கெட் (ஆஸ்திரேலிய BBL) — தமிழ்நா
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CidC4BDwRgg25TiofLLxk'}
 [validate] தவறான வடிவம், தவிர்க்கப்பட்டது
-[திருத்தம்] ஈரான் பதற்றத்தால் எண்ணெய் விலை உயர்வு, ர → ஈரான் பதற்றத்தால் எண்ணெய் விலை உயர்வு, ர
-[தரம்] தமிழ் அல்லாத எழுத்து: া → ஒரு திருத்தம்
-[publish] ஈரான் பதற்றத்தால் எண்ணெய் விலை உயர்வு, ரூபாய் 93.90ஆக சரிவு
-[திருத்தம்] அமெரிக்க வட்டி வீத உயர்வைத் தொடர்ந்து இந → அமெரிக்க கருவூலப் பத்திரங்களின் வட்டி வீ
-[தரம்] மூலத்தில் இல்லாத எண்: 36000 → ஒரு திருத்தம்
-[image] களஞ்சியம் (2 சொல்): அமெரிக்க கருவூலப் பத்திரங்களின் வட
-[publish] அமெரிக்க கருவூலப் பத்திரங்களின் வட்டி வீத உயர்வைத் தொடர்ந்து இந்திய அரசுப் பத்திரங்கள் சரிவு
-[skip] 2026-ல் 'வெப்பமான ஆண்டு' என்ற கூற்று பிழையாகவுள்ளது (2026 ஏற
-[skip] தெக்சாஸ் (அமெரிக்கா) உள்ளூர் விபத்து. தமிழ்நாடு/இந்தியாவுக்க
-[திருத்தம்] திருவண்ணாமலையில் குப்பநாதம் அணை நீர் திற → திருவண்ணாமலையில் குப்பநாதம் அணையிலிருந்த
-[image] களஞ்சியம் (2 சொல்): திருவண்ணாமலையில் குப்பநாதம் அணையில
-[publish] திருவண்ணாமலையில் குப்பநாதம் அணையிலிருந்து நீர் திறக்க விவசாயிகள் கோரிக்கை
-[brief] காலை brief தயார்
-[cartoon] gemini-2.5-flash-image: படம் தயார்
-[editorial] தராசில் இன்று: நீர்த்துறைப் பொறுப்பு மாற்றம்: நிர்வாக முடிவா, தப்பிக்கும் உத்தியா?
+[நகல்] ஏற்கனவே வெளியானது: ஈரான் மீது அமெரிக்கா, இஸ்ரேல் புதிய வான் தாக்குதல்கள்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] ஈரான் மீது அமெரிக்கா, இஸ்ரேல் கூட்டு தாக → ஈரான் மீது அமெரிக்கா, இஸ்ரேல் கூட்டுத் த
+[நகல்] ஏற்கனவே வெளியானது: அமெரிக்கா, இஸ்ரேல் கூட்டுத் தாக்குதல்; ஈரான் ஏவுகணை பதிலடி
+[skip] மூலத்தில் ஒரு தலைப்பும் ஒரு வாக்கியமும் மட்டுமே உள்ளது; சம்ப
+[திருத்தம்] ஈரான் உச்சத் தலைவரை குறிவைத்து அமெரிக்கா → ஈரான் உச்சத் தலைவரைக் குறிவைத்து அமெரிக்
+[தரம்] தமிழ் அல்லாத எழுத்து: না → ஒரு திருத்தம்
+[நகல்] ஏற்கனவே வெளியானது: அமெரிக்கா, இஸ்ரேல் கூட்டுத் தாக்குதல்; ஈரான் ஏவுகணை பதிலடி
+[திருத்தம்] இராக் தலைநகர் பாக்தாத்தில் பாதுகாப்புப்  → பாக்தாதின் கிரீன் மண்டலத்தில் வெடிப்புகள
+[தரம்] தமிழ் அல்லாத எழுத்து: এম → ஒரு திருத்தம்
+[publish] பாக்தாதின் கிரீன் மண்டலத்தில் வெடிப்புகள்; பிஎம்எஃப் தலைமையகம் மீது தாக்குதல்
+[skip] மூலம் மிகக் குறைவான தகவலுடன் ஒரே வாக்கியமாக உள்ளது; தேதி, உற
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] தெல் அவீவ், எருசலேம் நகரங்களில் வெடிச்சத → தெல் அவீவ், எருசலேம் நகரங்களில் வெடிச்சத
+[publish] தெல் அவீவ், எருசலேம் நகரங்களில் வெடிச்சத்தம்; அமெரிக்கா, இஸ்ரேல் ஈரான் மீதான தாக்குதல் மீண்டும் தொடங்கின
+[publish] முதல்வர் விஜய் நாளை சிவகங்கை வருகை: பாதுகாப்பில் 4,800 போலீஸார்
+[திருத்தம்] தஞ்சையில் சிறுமி மீது கூட்டு பாலியல் வன் → தஞ்சாவூரில் சிறுமி மீது கூட்டு பாலியல் வ
+[தரம்] தமிழ் அல்லாத எழுத்து: य → ஒரு திருத்தம்
+[image] களஞ்சியம் (4 சொல்): தஞ்சாவூரில் சிறுமி மீது கூட்டு பால
+[publish] தஞ்சாவூரில் சிறுமி மீது கூட்டு பாலியல் வன்கொடுமை புகார்
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] ஈரான், கியூபா மீது அமெரிக்க இராணுவ நடவடி → ஈரான், கியூபா மீது அமெரிக்க இராணுவ நடவடி
+[தரம்] தமிழ் அல்லாத எழுத்து: ি → ஒரு திருத்தம்
+[publish] ஈரான், கியூபா மீது அமெரிக்க இராணுவ நடவடிக்கை — டிரம்ப்
+[திருத்தம்] புழல் சிறையில் ரூ.8.8 லட்சம் ஊழல்: ஆறு அ → புழல் சிறையில் ₹8.8 லட்சம் ஊழல்: ஆறு அதி
+[image] களஞ்சியம் (2 சொல்): புழல் சிறையில் ₹8.8 லட்சம் ஊழல்: ஆ
+[publish] புழல் சிறையில் ₹8.8 லட்சம் ஊழல்: ஆறு அதிகாரிகள் மீது வழக்கு
+[claude] பிழை Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'messages.0: user messages must have non-empty content'}, 'request_id': 'req_011CidCvP8Sj8GNuVvdv4NKN'}
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[validate] தவறான வடிவம், தவிர்க்கப்பட்டது
+[திருத்தம்] பெரம்பூர், வியாசர்பாடியில் 22 சாலைகள் பு → பெரம்பூர், வியாசர்பாடியில் 22 சாலைகள் ₹4
+[image] களஞ்சியம் (3 சொல்): பெரம்பூர், வியாசர்பாடியில் 22 சாலை
+[publish] பெரம்பூர், வியாசர்பாடியில் 22 சாலைகள் ₹42 கோடியில் மேம்படுத்தப்படும்
+[filler] court கட்டுரை
+[jobs] பிழை 'post'
+[image] 1 பொருந்தாத படம் மாற்றப்பட்டது
 [market] தங்கம் 22K ₹11082 · சென்செக்ஸ் 82229
 [weather] புதுப்பிக்கப்பட்டது
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
   warnings.warn(message, FutureWarning)
 /opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.18) which Google will stop supporting in new releases of google.cloud.firestore_v1 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.firestore_v1 past that date.
   warnings.warn(message, FutureWarning)
-[push] subs=7 sent=6 skipped=1 failed=0
-[done] feed 300 · pending 1 · எழுதியவை 10
+[push] subs=7 sent=0 skipped=1 failed=0
+[done] feed 300 · pending 0 · எழுதியவை 9
